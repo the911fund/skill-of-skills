@@ -7,7 +7,7 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,600,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
+**1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,500,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
 *(counts as of 2026-11-29 03:01 UTC; the badges above are live)*
 
@@ -1525,7 +1525,6 @@
 - 🧠 ⭐ **[Decepticon](https://github.com/BitterSecurity/Decepticon)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — Autonomous Hacking Agent for Red Team by BitterSecurity *(6.9k ⭐)*
 - 📦 ⭐ **[reverse-skill](https://github.com/zhaoxuya520/reverse-skill)** 🤖🧠 R:🔴 M:🟢 — Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 by zhaoxuya520 *(45.3k ⭐)*
 - 📄 ⭐ **[claude-bug-bounty](https://github.com/awarexone/Agentic-Bug-Hunter)** 🤖 R:🔴 M:🟢 — AI-powered bug bounty hunting from your terminal - recon, 20 vuln classes,   autonomous hunting, and report generation. All inside Claude Code. by awarexone *(6.1k ⭐)*
-- 📚 ⭐ **[Ed1s0nZ/CyberStrikeAI](https://github.com/AIPentest/CyberStrikeAI)** ✓ Loads clean 🤖 R:⚫ M:🟢 — CyberStrikeAI is an AI-native security testing platform built in Go. It integrates 100+ security tools, an intelligent orchestration engine, role-based testing with predefined security roles, a skills system with specialized testing skills, and comprehensive lifecycle management capabilities. by AIPentest *(9.1k ⭐)*
 - 📦 ⭐ **[defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness)** ▶ Runs 🤖 R:🔴 M:🟠 — Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize by anthropics *(7.8k ⭐)*
 - 🔗 ⭐ **[MisakaNet](https://github.com/Ikalus1988/MisakaNet)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — 📚 A zero-dependency, git-backed micro-lesson library for AI Agents to asynchronously share and search verified debugging experience. Python stdlib only. | https://misakanet.org by Ikalus1988 *(567 ⭐)*
 - ⌨️ 🔷 **[mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified! by SWE-agent *(10.1k ⭐)*
