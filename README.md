@@ -7,9 +7,9 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,600,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
+**1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,700,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-11-30 12:25 UTC; the badges above are live)*
+*(counts as of 2026-11-30 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 📦  **[Claude-AD](https://github.com/ADScanPro/Claude-AD)** 🤖 R:🟢 M:🟠 — Active Directory pentest methodology for Claude Code: skills, agents and slash commands for internal AD red-team work (Kerberoasting, ADCS ESC1-17, DCSync, ACL abuse, NTLM relay, delegation), with per-technique OPSEC/telemetry notes. Drives netexec, impacket, certipy, bloodyAD, BloodHound CE. by ADScanPro *(227 ⭐)* — discovered Nov 30
-- ⌨️ 🔷 **[clawgod](https://github.com/0Chencc/clawgod)** 🧠 R:🟡 M:🟢 — ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update. by 0Chencc *(2.3k ⭐)* — discovered Nov 30
-- 📦 🔶 **[aso-skills](https://github.com/appeeky/aso-skills)** 🤖🧠 R:🟡 M:🟢 — AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claude Code, or any Agent Skills-compatible AI assistant to help with keyword research, metadata optimization, competitor analysis, and app growth. by appeeky *(2.3k ⭐)* — discovered Nov 30
-- 📦 ⭐ **[orchestkit](https://github.com/yonatangross/orchestkit)** 🤖🧠 R:🟡 M:🟢 — OrchestKit: free and open source skills and agents for Claude Code, Cursor, Codex and five more coding agents, plus hooks in Claude Code. 115 skills, 36 agents, 163 hooks. Install `ork` for stable (v10.x). by yonatangross *(312 ⭐)* — discovered Nov 30
-- 🔗 🔷 **[youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server)** 🤖 R:🟡 M:✅ — MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics by ZubeidHendricks *(614 ⭐)* — discovered Nov 30
+- ⌨️ 🔷 **[cli](https://github.com/heroku/cli)** 🤖🧠 R:🟡 M:🟢 — Heroku CLI by heroku *(887 ⭐)* — discovered Nov 30
+- 📚 🔷 **[copilot-api](https://github.com/caozhiyuan/copilot-api)** 🤖🧠 R:🟡 M:🟢 — Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity (AGY) — unify GitHub Copilot, Codex, xAI, Gemini & third-party providers via OpenAI, Anthropic, and Gemini APIs. by caozhiyuan *(1.1k ⭐)* — discovered Nov 30
+- 🔗 🔷 **[aseprite-ai-artist](https://github.com/with-pebbly/aseprite-ai-artist)** 🤖🧠 R:🟡 M:🟢 — Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports. Gallery and benchmark: pixeli.pebbly.space by with-pebbly *(768 ⭐)* — discovered Nov 30
+- 📦 🔷 **[ai-employees](https://github.com/markfulton/ai-employees)** 🤖🧠 R:🟡 M:🟢 — Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10 other harnesses. They drive your browser the way you do and improve every run. You own the files. by markfulton *(950 ⭐)* — discovered Nov 30
+- 📦 🔷 **[oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid)** 🤖 R:🟡 M:🟢 — Turn complex codebases into clear, navigable architecture diagrams with Claude Code. by oh-my-mermaid *(3.4k ⭐)* — discovered Nov 30
 
 ---
 
@@ -733,6 +733,8 @@
 - 📚 🔷 **[quant.cpp](https://github.com/quantumaikr/quant.cpp)** ▶ Runs 🤖 R:🔴 M:✅ — LLM inference with 7x longer context. Pure C, zero dependencies. Lossless KV cache compression + single-header library. by quantumaikr *(406 ⭐)*
 - 📚 🔷 **[claude-code-hooks-mastery](https://github.com/disler/claude-code-hooks-mastery)** ✓ Loads clean 🤖 R:🔴 M:🟠 — Master Claude Code Hooks by disler *(4k ⭐)*
 - 📚 🔷 **[tuui](https://github.com/AI-QL/tuui)** 🧠 R:🟡 M:✅ — A desktop MCP client designed as a tool unitary utility integration, accelerating AI adoption through the Model Context Protocol (MCP) and enabling cross-vendor LLM API orchestration. by AI-QL *(1.2k ⭐)*
+- 📦 🔶 **[aso-skills](https://github.com/appeeky/aso-skills)** 🤖🧠 R:🟡 M:🟢 — AI agent skills for App Store Optimization (ASO) and app marketing. Built for indie developers, app marketers, and growth teams who want Cursor, Claude Code, or any Agent Skills-compatible AI assistant to help with keyword research, metadata optimization, competitor analysis, and app growth. by appeeky *(2.3k ⭐)*
+- 🔗 🔷 **[youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server)** 🤖 R:🟡 M:✅ — MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics by ZubeidHendricks *(614 ⭐)*
 - 📄 🔷 **[claude-skill-homeassistant](https://github.com/komal-SkyNET/claude-skill-homeassistant)** ✓ Loads clean 🤖 R:🟡 M:🟠 — Claude Code skill to supercharge and manage all Home Assistant workflows by komal-SkyNET *(987 ⭐)*
 - 📚 🔷 **[claude-code-mastery](https://github.com/TheDecipherist/claude-code-mastery)** ✓ Loads clean 🤖 R:🟡 M:🟠 — The complete guide to Claude Code: CLAUDE.md, hooks, skills, MCP servers, and commands by TheDecipherist *(560 ⭐)*
 - ⌨️ 🔷 **[better-clawd](https://github.com/x1xhlol/better-clawd)** ✓ Loads clean 🔧 R:🟡 M:🟠 — Claude Code, but better: better performance, OpenAI/OpenRouter support, no telemetry, no lock-in. by x1xhlol *(438 ⭐)*
@@ -1468,7 +1470,7 @@
 - 📦 🔶 **[new-silvermoon/awesome-android-agent-skills](https://github.com/new-silvermoon/awesome-android-agent-skills)** ✓ Loads clean 🤖 R:🟡 M:🟠 — A collection of standardized Agent Skills to teach GitHub Copilot, Claude, Gemini and Cursor about modern Android development (Kotlin, Jetpack Compose, etc.). by new-silvermoon *(1k ⭐)*
 - 📚 🔶 **[M3UAndroid](https://github.com/oxyroid/M3UAndroid)** ✓ Loads clean 🤖 R:🟡 M:🟢 — a clean, practical, ad-free IPTV app by oxyroid *(1.3k ⭐)*
 - 🔌 🔷 **[nopus](https://github.com/Vistyy/nopus)** ✓ Loads clean 🤖 R:🟢 M:✅ — Deterministic prose checks for clearer coding-agent responses by Vistyy *(306 ⭐)*
-- 📚 🔶 **[ChYing](https://github.com/yhy0/ChYing)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — 承影，愿你在光影之间，找到属于自己的锋芒。开源的类 BurpSuite 应用 ChYing — may you find your own edge between light and shadow. An open-source, BurpSuite-like application. by yhy0 *(784 ⭐)*
+- 📚 🔶 **[ChYing](https://github.com/yhy0/ChYing)** ✓ Loads clean 🤖🧠 R:🔴 M:✅ — 承影，愿你在光影之间，找到属于自己的锋芒。开源的类 BurpSuite 应用 ChYing — may you find your own edge between light and shadow. An open-source, BurpSuite-like application. by yhy0 *(784 ⭐)*
 - ⌨️ 🔷 **[emanote](https://github.com/srid/emanote)** 🤖🧠 R:⚫ M:✅ — Emanate a structured view of your plain-text notes by srid *(968 ⭐)*
 - 📚 🔶 **[LangGPT/awesome-claude-code](https://github.com/LangGPT/awesome-claude-code)** 🔧 R:🟢 M:🟠 — Awesome Claude Code Resources, Projects、Prompts、Agents、Commands，everything about claude code! Claude Code 精选资源列表 （by 云中江树） by LangGPT *(275 ⭐)*
 - 📚 🔶 **[AlexAnys/awesome-openclaw-usecases-zh](https://github.com/AlexAnys/awesome-openclaw-usecases-zh)** 🤖🧠 R:🟡 M:✅ — 🇨🇳 OpenClaw中文用例大全 | 50个真实场景 | 国内特色 + 海外案例的国内适配 | 自动化办公·内容创作·运维·AI助理·知识管理 | 新手友好  by AlexAnys *(4.5k ⭐)*
@@ -1558,6 +1560,7 @@
 - 📄 🔷 **[Black-cat](https://github.com/0rangec3t/Black-cat)** 🤖 R:⚫ M:✅ — Claude Code RedTeam Skill — Hypothesis-Driven Cognitive Architecture。一个假设-证据驱动的红队skill by 0rangec3t *(332 ⭐)*
 - 🔌 🔷 **[numina-lean-agent](https://github.com/project-numina/numina-lean-agent)** ✓ Loads clean 🤖 R:🟡 M:🟠 — An agent built on Claude Code for formal theorem proving in Lean that performs proof search, code transformation, verification, and formalization of mathematical theorems using integrated skills for semantic search, informal proving, and proof synthesis. by project-numina *(290 ⭐)*
 - 📄 🔶 **[self-learning-skills](https://github.com/Kulaxyz/self-learning-skills)** ✓ Loads clean 🤖🖱️🧠 R:🟡 M:🟢 — A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time. by Kulaxyz *(923 ⭐)*
+- 📦  **[Claude-AD](https://github.com/ADScanPro/Claude-AD)** 🤖 R:🟢 M:🟠 — Active Directory pentest methodology for Claude Code: skills, agents and slash commands for internal AD red-team work (Kerberoasting, ADCS ESC1-17, DCSync, ACL abuse, NTLM relay, delegation), with per-technique OPSEC/telemetry notes. Drives netexec, impacket, certipy, bloodyAD, BloodHound CE. by ADScanPro *(227 ⭐)*
 
 ## ⚙️ Infrastructure Operations
 
@@ -1776,6 +1779,7 @@
 - 📚 🔷 **[LongMemory](https://github.com/CaviraOSS/LongMemory)** ▶ Runs 🤖 R:🟡 M:🟢 — Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc. by CaviraOSS *(4.6k ⭐)*
 - 📚 🔷 **[MaxKB](https://github.com/1Panel-dev/MaxKB)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — 🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。 by 1Panel-dev *(23.2k ⭐)*
 - 🔗 🔷 **[pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server)** 🤖🧠 R:🔴 M:🟢 — The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one. by BeehiveInnovations *(11.9k ⭐)*
+- 📦 ⭐ **[orchestkit](https://github.com/yonatangross/orchestkit)** 🤖🧠 R:🟡 M:🟢 — OrchestKit: free and open source skills and agents for Claude Code, Cursor, Codex and five more coding agents, plus hooks in Claude Code. 115 skills, 36 agents, 163 hooks. Install `ork` for stable (v10.x). by yonatangross *(312 ⭐)*
 - 📚 🔷 **[MetaGPT](https://github.com/FoundationAgents/MetaGPT)** ✓ Loads clean 🤖 R:🔴 M:✅ — 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming by FoundationAgents *(71.5k ⭐)*
 - 🔌 ⭐ **[claude-elixir-phoenix](https://github.com/oliver-kriska/claude-elixir-phoenix)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integration. Plan features with parallel research agents, execute with automatic verification, review with 4-agent parallel audits, and capture learnings as reusable knowledge. by oliver-kriska *(578 ⭐)*
 - 📚 ⭐ **[node-banana](https://github.com/shrimbly/node-banana)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Free and open node based generative workflows. by shrimbly *(1.7k ⭐)*
@@ -1788,6 +1792,7 @@
 - 📚 🔷 **[cyrus](https://github.com/cyrusagents/cyrus)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — The Claude Code background agent for Linear, Slack, Github, GitLab etc. you deploy anywhere. Supports Codex, Cursor, Gemini, and Opencode harnesses too. by cyrusagents *(920 ⭐)*
 - ⌨️ ⭐ **[aiblueprint](https://github.com/Melvynx/aiblueprint)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — AIBlueprint CLI for setting up Claude Code configurations by Melvynx *(270 ⭐)*
 - 📚 🔷 **[AI-Gateway](https://github.com/Azure-Samples/AI-Gateway)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft Foundry 🚀 by Azure-Samples *(1k ⭐)*
+- ⌨️ 🔷 **[clawgod](https://github.com/0Chencc/clawgod)** 🧠 R:🟡 M:🟢 — ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update. by 0Chencc *(2.3k ⭐)*
 - 🔌 🔷 **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with managed inference by NVIDIA *(23.1k ⭐)*
 - 🔗 🔷 **[mcp](https://github.com/BrowserMCP/mcp)** ▶ Runs 🧠 R:🔴 M:🟢 — Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser by BrowserMCP *(7.4k ⭐)*
 - 🔗 ⭐ **[codex-acp](https://github.com/agentclientprotocol/codex-acp)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — ACP server implementation that exposes Codex CLI functionality for smoother client and IDE integration. by agentclientprotocol *(603 ⭐)*
@@ -1799,6 +1804,7 @@
 - 📚 🔷 **[mindfs](https://github.com/a9gent/mindfs)** 🔧 R:🔴 M:🟢 — Access your personal AI agents and workstation data anywhere, anytime through MindFS. by a9gent *(1.9k ⭐)*
 - 🧩 🔶 **[nanobrowser](https://github.com/nanobrowser/nanobrowser)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Open-Source Chrome extension for AI-powered web automation. Run multi-agent workflows using your own LLM API key. Alternative to OpenAI Operator. by nanobrowser *(14.4k ⭐)*
 - 📦 🔷 **[pentest-agents](https://github.com/H-mmer/pentest-agents)** 🤖🖱️🧠 R:⚫ M:🟠 — Bug bounty agent framework for Claude Code, Codex, Gemini, Cursor, Windsurf, Copilot, and OpenClaw — 48 agents, 26 commands, 19 CLI tools, 2 MCP servers, autonomous hunt loops, exploit chain builder. by H-mmer *(1.4k ⭐)*
+- 📚 ⭐ **[pi-dispatch](https://github.com/edgehero/pi-dispatch)** 🤖🧠 R:🟡 M:🟢 — Go from sitting next to one AI coding agent to running many in the background. Dark engineering with the pi coding agent: self-hosted, each job in a sealed Docker or Podman container, spending limits checked before anything is spent, and one live page for all of it. by edgehero *(201 ⭐)*
 - ⌨️ 🔷 **[CodeAF](https://github.com/Agent-Field/CodeAF)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Open-Source Software factory for Open Models by Agent-Field *(850 ⭐)*
 - 📚 🔷 **[ai-maestro](https://github.com/23blocks-OS/ai-maestro)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — AI Agent Orchestrator with Skills System - Give AI Agents superpowers: memory search, code graph queries, agent-to-agent messaging. Manage Claude Code, Codex, Grok Build or any AI Agent from one dashboard. Move Agents between computers and locations by 23blocks-OS *(861 ⭐)*
 - 🔗 🔷 **[hf-mcp-server](https://github.com/huggingface/hf-mcp-server)** 🤖🧠 R:🟡 M:🟢 — Hugging Face MCP Server by huggingface *(326 ⭐)*
