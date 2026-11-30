@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,700,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-11-30 18:25 UTC; the badges above are live)*
+*(counts as of 2026-11-30 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📚 🔷 **[ardia](https://github.com/ardia-browser/ardia)** 🤖🧠 R:🟡 M:🟢 — Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. by ardia-browser *(3.4k ⭐)* — discovered Nov 30
 - ⌨️ 🔷 **[cli](https://github.com/heroku/cli)** 🤖🧠 R:🟡 M:🟢 — Heroku CLI by heroku *(887 ⭐)* — discovered Nov 30
 - 📚 🔷 **[copilot-api](https://github.com/caozhiyuan/copilot-api)** 🤖🧠 R:🟡 M:🟢 — Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity (AGY) — unify GitHub Copilot, Codex, xAI, Gemini & third-party providers via OpenAI, Anthropic, and Gemini APIs. by caozhiyuan *(1.1k ⭐)* — discovered Nov 30
 - 🔗 🔷 **[aseprite-ai-artist](https://github.com/with-pebbly/aseprite-ai-artist)** 🤖🧠 R:🟡 M:🟢 — Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports. Gallery and benchmark: pixeli.pebbly.space by with-pebbly *(768 ⭐)* — discovered Nov 30
 - 📦 🔷 **[ai-employees](https://github.com/markfulton/ai-employees)** 🤖🧠 R:🟡 M:🟢 — Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10 other harnesses. They drive your browser the way you do and improve every run. You own the files. by markfulton *(950 ⭐)* — discovered Nov 30
-- 📦 🔷 **[oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid)** 🤖 R:🟡 M:🟢 — Turn complex codebases into clear, navigable architecture diagrams with Claude Code. by oh-my-mermaid *(3.4k ⭐)* — discovered Nov 30
 
 ---
 
@@ -1278,6 +1278,7 @@
 - 📚 🔷 **[Amagine3D](https://github.com/amagine-ai/Amagine3D)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Amagine3D: From hardware requirements to editable 3D designs by amagine-ai *(6k ⭐)*
 - 📚 🔷 **[1Panel-Appstore](https://github.com/arch3rPro/1Panel-Appstore)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — 1Panel-第三方应用商店(运维监控、免费大模型API、Nas工具、容器管理) by arch3rPro *(239 ⭐)*
 - 📚 ⭐ **[claude-code](https://github.com/timothywarner-org/claude-code)** 🤖🧠 R:🟡 M:🟠 — Claude Code and Large-Context Reasoning (O'Reilly Live Learning) by timothywarner-org *(225 ⭐)*
+- 📦 🔷 **[oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid)** 🤖 R:🟡 M:🟢 — Turn complex codebases into clear, navigable architecture diagrams with Claude Code. by oh-my-mermaid *(3.4k ⭐)*
 - 📚 🔷 **[VengenceUI](https://github.com/Ashutoshx7/VengeanceUI)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — VengeanceUI helps you to build  your landing page by providing you animated beautiful components out of the box which you can copy and paste  and  make your landing page Awesome ,Subtle and of course Tasteful. by Ashutoshx7 *(1.3k ⭐)*
 - 🔄 🔷 **[SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and maintains a persistent interlinked wiki. Works with Claude Code, Codex, OpenCode, Gemini CLI. No API key needed. by SamurAIGPT *(3.7k ⭐)*
 - 📦 🔷 **[research-writing-skill](https://github.com/Norman-bury/research-writing-skill)** ✓ Loads clean 🤖🧠 R:🟡 M:🟠 — 科研写作助手 (Research Writing Assistant) by Norman-bury *(3.7k ⭐)*
