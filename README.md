@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,600,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-11-30 00:25 UTC; the badges above are live)*
+*(counts as of 2026-11-30 03:01 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 🔗 🔷 **[autopentest-ai](https://github.com/bhavsec/autopentest-ai)** 🤖 R:🟡 M:🟠 — Agentic Pentesting MCP server that discovers, exploits, and reports web application vulnerabilities. by bhavsec *(257 ⭐)* — discovered Nov 29
+- 🔗 🔷 **[youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server)** 🤖 R:🟡 M:🟠 — MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics by ZubeidHendricks *(614 ⭐)* — discovered Nov 30
+- 📄 🔷 **[image2_UI](https://github.com/zhu-guli326/image2_UI)** 🤖 R:🟡 M:🟢 — Image2 UI by ONDesign — open-source UI generation toolkit for OpenAI Codex. Turn screenshots and ideas into editable frontend code.｜基于 OpenAI Codex 的开源 UI 生成工具，将截图或想法变成可编辑、可交互的前端界面，支持断点续跑、视觉检查与图片素材复用。 by zhu-guli326 *(368 ⭐)* — discovered Nov 30
 - 📚 ⭐ **[temps](https://github.com/gotempsh/temps)** 🤖🖱️🧠 R:🟡 M:🟢 — AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with drop-in skills for Claude Code, Codex & OpenCode — deployments, analytics, session replay, error tracking, OpenTelemetry, email, sandboxes & AI gateway in one self-hosted Rust binary. by gotempsh *(948 ⭐)* — discovered Nov 29
-- 🔗 🔷 **[resend-mcp](https://github.com/resend/resend-mcp)** 🤖🧠 R:🟡 M:🟢 — The official MCP server to send emails and interact with Resend by resend *(588 ⭐)* — discovered Nov 29
 - 🔗 ⭐ **[ripwire](https://github.com/redhat-et/ripwire)** 🤖🧠 R:🟡 M:🟢 — The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss published. Paddle out with a map. by redhat-et *(2.6k ⭐)* — discovered Nov 29
-- 📄 🔷 **[youtube-to-ebook](https://github.com/zarazhangrui/youtube-to-ebook)** 🤖 R:🟡 M:🟠 — Claude skill for turning YouTube transcripts from your favorite channels into EPUB ebooks, delivered to your email inbox regularly by zarazhangrui *(592 ⭐)* — discovered Nov 28
+- 🔗 🔷 **[resend-mcp](https://github.com/resend/resend-mcp)** 🤖🧠 R:🟡 M:🟢 — The official MCP server to send emails and interact with Resend by resend *(588 ⭐)* — discovered Nov 29
 
 ---
 
@@ -604,7 +604,6 @@
 - ⌨️ 🔷 **[OpenKB](https://github.com/VectifyAI/OpenKB)** ▶ Runs 🤖 R:🟢 M:✅ — OpenKB: Open LLM Knowledge Base by VectifyAI *(5k ⭐)*
 - ⌨️ ⭐ **[termly-cli](https://github.com/termly-dev/termly-cli)** ▶ Runs 🤖 R:🔴 M:✅ — Mobile companion for Claude Code, Gemini CLI & OpenCode. Encrypted, remote by termly-dev *(321 ⭐)*
 - ⌨️ 🔷 **[bashunit](https://github.com/TypedDevs/bashunit)** ▶ Runs 🤖 R:🔴 M:🟢 — A simple yet powerfull testing library for bash scripts. by TypedDevs *(443 ⭐)*
-- 🔗 🔷 **[mcp-local-rag](https://github.com/shinpr/mcp-local-rag)** ▶ Runs 🤖 R:🟢 M:🟢 — Local-first RAG server for developers. Semantic + keyword search for code and technical docs. Works with MCP or CLI. Fully private, zero setup. by shinpr *(439 ⭐)*
 - 🔗 🔷 **[mcp-server-neon](https://github.com/neondatabase/mcp-server-neon)** 🤖🧠 R:🟡 M:🟢 — MCP server for interacting with Neon Management API and databases by neondatabase *(666 ⭐)*
 - 📚 🔷 **[whisplay-ai-chatbot](https://github.com/PiSugar/whisplay-ai-chatbot)** ▶ Runs 🧠 R:🟡 M:🟢 — Pocket-sized AI chatbot built using a RPI Zero 2w / 5 by PiSugar *(547 ⭐)*
 - 📄 🔷 **[eze-is/web-access](https://github.com/eze-is/web-access)** ✓ Loads clean 🤖 R:🟡 M:🟢 — 给 Claude Code 装上完整联网能力的 skill：三层通道调度 + 浏览器 CDP + 并行分治 by eze-is *(9.5k ⭐)*
@@ -627,6 +626,7 @@
 - 📚 ⭐ **[vercel-labs/open-agents](https://github.com/vercel-labs/open-agents)** ✓ Loads clean 🤖🧠 R:🟡 M:🟠 — An open source template for building cloud agents. by vercel-labs *(5.9k ⭐)*
 - 📚 🔷 **[criterium](https://github.com/hugoduncan/criterium)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Benchmarking library for clojure by hugoduncan *(1.2k ⭐)*
 - 📦 🔷 **[nuxt-skills](https://github.com/onmax/nuxt-skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Vue, Nuxt, and NuxtHub skills for AI coding assistants. by onmax *(731 ⭐)*
+- 🔗 🔷 **[mcp-local-rag](https://github.com/shinpr/mcp-local-rag)** ▶ Runs 🤖 R:🟢 M:🟢 — Local-first RAG server for developers. Semantic + keyword search for code and technical docs. Works with MCP or CLI. Fully private, zero setup. by shinpr *(439 ⭐)*
 - 📦 🔷 **[butterbase-skills](https://github.com/butterbase-ai/butterbase-skills)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Plugin for Butterbase.ai by butterbase-ai *(536 ⭐)*
 - 📚 🔷 **[amp.dev](https://github.com/ampproject/amp.dev)** ✓ Loads clean 🔧 R:🟢 M:🟢 — The AMP Project Website. by ampproject *(602 ⭐)*
 - ⌨️ 🔷 **[MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — Kimi Code CLI is your next CLI agent. by MoonshotAI *(11.4k ⭐)*
@@ -875,7 +875,7 @@
 - 📄 🔷 **[last30days-skill](https://github.com/mvanhorn/last30days-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill that researches any topic across Reddit + X from the last 30 days, then writes copy-paste-ready prompts by mvanhorn *(76.9k ⭐)*
 - 📚 ⭐ **[dozzle](https://github.com/amir20/dozzle)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Realtime log viewer for containers.  Supports Docker, Swarm and K8s. by amir20 *(15k ⭐)*
 - 🔗 ⭐ **[mcp-grafana](https://github.com/grafana/mcp-grafana)** 🤖 R:🟢 M:🟢 — MCP server for Grafana by grafana *(3.7k ⭐)*
-- ⌨️ ⭐ **[seo-audit-skill](https://github.com/seo-skills/seo-audit-skill)** 🤖🧠 R:🟡 M:🟢 — A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more. by seo-skills *(1k ⭐)*
+- ⌨️ ⭐ **[seo-audit-skill](https://github.com/seo-skills/seo-audit-skill)** 🤖🧠 R:🟢 M:🟢 — A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more. by seo-skills *(1k ⭐)*
 - 📚 🔷 **[Vibe-Research](https://github.com/simonlin1212/Vibe-Research)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Vibe-Research: Your Personal Trading Research Agent · A股/美股/港股 的个人投研 Agent：每日复盘、资讯雷达、个股数据、板块中心、我的持仓、研究记录、回测。Vibe-Research 把数据和功能配齐，由你自己的 Agent 驱动投资研究。基于开源的 Codex Harness 打造。 by simonlin1212 *(4k ⭐)*
 - 📚 🔷 **[playwright](https://github.com/microsoft/playwright)** ▶ Runs 🤖 R:🟡 M:🟢 — Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. by microsoft *(101.3k ⭐)*
 - 📚 🔷 **[666ghj/MiroFish](https://github.com/666ghj/MiroFish)** ✓ Loads clean 🔧 R:🟡 M:🟢 — A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 by 666ghj *(87k ⭐)*
@@ -946,7 +946,7 @@
 - 🔌 🔷 **[insane-research](https://github.com/fivetaku/insane-research)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Multi-agent deep research for Claude Code — 7-phase pipeline with source triangulation and quality ratings by fivetaku *(300 ⭐)*
 - 📚 🔷 **[sourcebot](https://github.com/sourcebot-dev/sourcebot)** 🤖🖱️🧠 R:🟡 M:🟢 — Sourcebot is a self-hosted tool that helps humans and agents understand your codebase. by sourcebot-dev *(4k ⭐)*
 - 📚 ⭐ **[maestro](https://github.com/its-maestro-baby/maestro)** ▶ Runs 🧠 R:🔴 M:✅ — The Bloomberg Terminal for CLI Agents, its Maestro Baby! by its-maestro-baby *(1.2k ⭐)*
-- 🔗 🔷 **[aktools](https://github.com/akfamily/aktools)** ▶ Runs 🤖 R:🟡 M:🟢 — HTTP API and MCP server for AKShare: fetch financial data from any programming language or AI assistant (Claude, Cursor) by akfamily *(1.6k ⭐)*
+- 🔗 🔷 **[aktools](https://github.com/akfamily/aktools)** ▶ Runs 🤖 R:🟢 M:🟢 — HTTP API and MCP server for AKShare: fetch financial data from any programming language or AI assistant (Claude, Cursor) by akfamily *(1.6k ⭐)*
 - 🔗 🔷 **[world-intel-mcp](https://github.com/marc-shade/world-intel-mcp)** ▶ Runs 🤖 R:🟡 M:🟢 — 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys. by marc-shade *(1.1k ⭐)*
 - 🔗 🔷 **[jxnxts/mcp-brasil](https://github.com/Mcp-Brasil/mcp-brasil)** ▶ Runs 🔧 R:🟡 M:🟢 — MCP Server para 70 APIs públicas brasileiras by Mcp-Brasil *(1.9k ⭐)*
 - 📚 🔶 **[LobsterBoard](https://github.com/Curbob/LobsterBoard)** 🔧 R:🟢 M:🟢 — OpenClaw Dashboard Builder - Create custom dashboards by Curbob *(984 ⭐)*
@@ -1083,6 +1083,7 @@
 - 📚 🔷 **[collaborator-ai/collab-public](https://github.com/collabs-inc/collab-public)** 🤖 R:🟡 M:✅ — Collaborator is a place to create with agents. by collabs-inc *(3.1k ⭐)*
 - 📦 🔷 **[shinkoku](https://github.com/kazukinagata/shinkoku)** ▶ Runs 🤖 R:🟡 M:🟢 — 確定申告自動化 AI エージェントプラグイン — 帳簿管理から e-Tax 入力代行まで by kazukinagata *(373 ⭐)*
 - 🔌 🔷 **[ralph-wiggum-marketer](https://github.com/muratcankoylan/ralph-wiggum-marketer)** ✓ Loads clean 🤖 R:🔴 M:🟠 — A Claude Code Plugin that provides an autonomous AI copywriter. by muratcankoylan *(782 ⭐)*
+- 📄 🔷 **[youtube-to-ebook](https://github.com/zarazhangrui/youtube-to-ebook)** 🤖 R:🟡 M:🟠 — Claude skill for turning YouTube transcripts from your favorite channels into EPUB ebooks, delivered to your email inbox regularly by zarazhangrui *(592 ⭐)*
 - 📄 🔷 **[Wechat-ggGitHub/wechat-claude-code](https://github.com/Wechat-ggGitHub/wechat-claude-code)** ✓ Loads clean 🤖 R:🔴 M:🟠 — Chat with Claude Code from WeChat - a Claude Code Skill by Wechat-ggGitHub *(699 ⭐)*
 - ⌨️ 🔷 **[jezweb/roo-commander](https://github.com/jezweb/roo-commander)** ▶ Runs 🤖🧠 R:🟡 M:🔴 — Think of it like having a virtual, specialized software development team right inside your editor, orchestrated by the 👑 Roo Commander, powered by Roo Code on VS Code by jezweb *(718 ⭐)*
 - 🔌 🔷 **[obsidian-knowledge-agent](https://github.com/Michael-OvO/obsidian-knowledge-agent)** ✓ Loads clean 🤖🧠 R:🟡 M:🟠 — Agent-driven pipeline that turns raw material (PDFs, slides, syllabi, papers, URLs) into structured, teaching-quality Obsidian notes: ingest, compile, distribute. by Michael-OvO *(203 ⭐)*
@@ -1547,6 +1548,7 @@
 - ⌨️ 🔷 **[virattt/dexter](https://github.com/virattt/dexter)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — An autonomous agent for deep financial research by virattt *(28k ⭐)*
 - 🔗 🔷 **[AdStrike](https://github.com/capture0x/AdStrike)** 🔧 R:⚫ M:🟢 — AI-powered modular Active Directory red-team framework for authorized penetration testing, AD enumeration, attack-path analysis,   Kerberos/ADCS workflows, reporting, operator automation, and MCP server integration. by capture0x *(506 ⭐)*
 - 📦 🔷 **[Xcode-Build-Optimization-Agent-Skill](https://github.com/AvdLee/Xcode-Build-Optimization-Agent-Skill)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An Agent Skill helping you to optimize Xcode incremental and clean builds by running benchmarks and optimizing build settings. by AvdLee *(1.3k ⭐)*
+- 🔗 🔷 **[autopentest-ai](https://github.com/bhavsec/autopentest-ai)** 🤖 R:🟡 M:🟠 — Agentic Pentesting MCP server that discovers, exploits, and reports web application vulnerabilities. by bhavsec *(257 ⭐)*
 - 📚 🔷 **[hexo-ai/sia](https://github.com/hexo-ai/sia)** ▶ Runs 🔧 R:🔴 M:🟠 — SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task. by hexo-ai *(2.2k ⭐)*
 - 🔌 🔷 **[FableCodex](https://github.com/baskduf/FableCodex)** ✓ Loads clean 🤖🧠 R:🟡 M:✅ — 🗿 FableCodex is a Codex-style coding agent workflow that plans like Fable. by baskduf *(435 ⭐)*
 - 📄 🔷 **[Black-cat](https://github.com/0rangec3t/Black-cat)** 🤖 R:⚫ M:✅ — Claude Code RedTeam Skill — Hypothesis-Driven Cognitive Architecture。一个假设-证据驱动的红队skill by 0rangec3t *(332 ⭐)*
@@ -1654,7 +1656,7 @@
 - 📦 ⭐ **[elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Open-source plugin for designing and reviewing software with agents by google *(23.7k ⭐)*
 - ⌨️ ⭐ **[ruflo](https://github.com/ruvnet/ruflo)** 🤖 R:⚫ M:🟢 — 🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features    enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code / Codex Integration by ruvnet *(82.6k ⭐)*
 - ⌨️ ⭐ **[xerj](https://github.com/xerj-org/xerj)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — XERJ is the new way for AI to search data. Its autoindex capability activates agents to know your data without the token waste of grep and sed. One command indexes code, docs, logs and PDFs for search, RAG, security audits and agent memory, using 40x fewer tokens than grep. Elasticsearch compatible, so existing clients just work. by xerj-org *(22.6k ⭐)*
-- 📚 ⭐ **[Orkas](https://github.com/Orkas-AI/Orkas)** ✓ Loads clean 🤖 R:⚫ M:🟢 — Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys. by Orkas-AI *(8.1k ⭐)*
+- 📚 ⭐ **[Orkas](https://github.com/Orkas-AI/Orkas)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys. by Orkas-AI *(8.1k ⭐)*
 - 🔌 ⭐ **[treg](https://github.com/superdesigndev/treg)** 🤖🧠 R:🔴 M:🟢 — OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn by superdesigndev *(9.9k ⭐)*
 - 📚 ⭐ **[AgentTeams](https://github.com/agentscope-ai/AgentTeams)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms. by agentscope-ai *(6.2k ⭐)*
 - 📚 ⭐ **[harvey](https://github.com/ethanplusai/sellbird)** 🤖 R:🔴 M:🟢 — Autonomous AI sales agent powered by Claude Code or Codex. Finds prospects, writes cold emails, sends campaigns, handles replies, books meetings. No API keys needed — runs on your Claude or Codex subscriptions. by ethanplusai *(7.6k ⭐)*
@@ -1678,13 +1680,13 @@
 - 🔗 ⭐ **[ClawMem](https://github.com/yoloshii/ClawMem)** 🤖🧠 R:🟡 M:🟢 — On-device memory layer for AI agents. Claude Code, OpenClaw and Hermes. Hooks + MCP server + hybrid RAG search. by yoloshii *(212 ⭐)*
 - 📚 🔷 **[ax](https://github.com/google/ax)** ✓ Loads clean 🔧 R:🔴 M:🟢 — Google's open agentic orchestration runtime by google *(14.9k ⭐)*
 - 📦 ⭐ **[AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** 🤖🖱️🧠 R:🟡 M:🟢 — Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files. by Marker-Inc-Korea *(6.1k ⭐)*
+- 📚 ⭐ **[doop](https://github.com/doop-design/doop)** 🤖 R:🟡 M:🟢 — The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in. by doop-design *(2.4k ⭐)*
 - ⌨️ ⭐ **[pdd](https://github.com/promptdriven/pdd)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output. by promptdriven *(1.1k ⭐)*
 - 📚 🔷 **[switch](https://github.com/sandbox-quantum/switch)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with any agent harness and any model. by sandbox-quantum *(4.9k ⭐)*
 - 📚 ⭐ **[CompanyOS](https://github.com/kortix-ai/CompanyOS)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Kortix CompanyOS – the open-source operating system for your company. Multiplayer AI agents, your company as code, sovereign on your infrastructure or ours. by kortix-ai *(20.8k ⭐)*
 - 📚 🔷 **[a2ui](https://github.com/a2ui-project/a2ui)** 🤖🧠 R:🟡 M:🟢 — Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose. by a2ui-project *(19k ⭐)*
 - 📚 ⭐ **[PanWatch](https://github.com/TNT-Likely/PanWatch)** ✓ Loads clean 🧠 R:🟡 M:🟢 — 盯盘侠 PanWatch · 自托管 AI 盯盘助手，集成 TradingAgents 多 Agent 投资决策 | A股/港股/美股实时监控、持仓管理、智能分析、全渠道推送 by TNT-Likely *(2.6k ⭐)*
 - 📦 ⭐ **[AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research. by Orchestra-Research *(14.9k ⭐)*
-- 📚 ⭐ **[doop](https://github.com/doop-design/doop)** 🤖 R:🟡 M:🟢 — The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in. by doop-design *(2.4k ⭐)*
 - 🔌 🔷 **[autoharness](https://github.com/tigerless-labs/autoharness)** ▶ Runs 🤖 R:🔴 M:🟢 — Autoharness — a self-learning skill layer for Claude Code — distills skills from your real sessions, updates them as you work, and prunes the ones that stop getting used. No daemon, no benchmark. by tigerless-labs *(10.3k ⭐)*
 - 🔌 🔷 **[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)** ▶ Runs 🤖 R:⚫ M:🟢 — Multi-agent orchestration for Claude Code with 5 execution modes: Autopilot (autonomous), Ultrapilot (3-5x parallel), Swarm (coordinated agents), Pipeline (sequential chains), Ecomode (token-efficient). 31+ skills, 32 specialized agents, zero learning curve. by Yeachan-Heo *(41.1k ⭐)*
 - 📚 🔷 **[open-dots](https://github.com/Anil-matcha/suparagent)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Open-source, self-hosted AI agent workspace and alternative to OpenAI Dots, Meta Muse, Grok Bot, Instinct, Manus Cue, Claude Cowork, and ChatGPT agent. MIT-licensed; includes chat, connectors, approvals, and optional computer use. Early prototype. by Anil-matcha *(7.2k ⭐)*
@@ -1765,7 +1767,7 @@
 - 📦 🔷 **[skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go. by AlpacaLabsLLC *(445 ⭐)*
 - 📚 🔷 **[Lody](https://github.com/LodyAI/Lody)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — Share coding agents with your team on phone and desktop by LodyAI *(1.9k ⭐)*
 - 📚 🔷 **[ai-maestro](https://github.com/23blocks-OS/ai-maestro)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — AI Agent Orchestrator with Skills System - Give AI Agents superpowers: memory search, code graph queries, agent-to-agent messaging. Manage Claude Code, Codex, Grok Build or any AI Agent from one dashboard. Move Agents between computers and locations by 23blocks-OS *(861 ⭐)*
-- 📚 ⭐ **[veritas-kanban](https://github.com/BradGroux/veritas-kanban)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Lightweight orchestration harness built for your AI agents. The unfiltered truth about where your project stands. by BradGroux *(851 ⭐)*
+- 📚 ⭐ **[veritas-kanban](https://github.com/BradGroux/veritas-kanban)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Lightweight orchestration harness built for your AI agents. The unfiltered truth about where your project stands. by BradGroux *(852 ⭐)*
 - 🔌 🔷 **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with managed inference by NVIDIA *(23.1k ⭐)*
 - 📚 🔷 **[MaxKB](https://github.com/1Panel-dev/MaxKB)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — 🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。 by 1Panel-dev *(23.2k ⭐)*
 - 📦 🔷 **[claudex-loop](https://github.com/chaseai-yt/claudex-loop)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill: four-phase plan hardening (recon, interrogate, Codex adversarial review, cross-model build & inspection) — two AI models harden your plan before a line of code exists, then swap jobs to build it. Whoever built it never grades it. by chaseai-yt *(3.6k ⭐)*
@@ -1774,9 +1776,9 @@
 - 📦 🔷 **[ASPIRE](https://github.com/NVlabs/ASPIRE)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — ASPIRE: Agentic /Skills Discovery for Robotics by NVlabs *(1.1k ⭐)*
 - 📚 🔷 **[llm-d-router](https://github.com/llm-d/llm-d-router)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — llm-d Router: The intelligent entry point for inference requests by llm-d *(494 ⭐)*
 - 📦 ⭐ **[claude-ops](https://github.com/Lifecycle-Innovations-Limited/claude-ops)** 🤖🖱️🧠 R:⚫ M:🟢 — Business operating system for Claude Code — 57 skills, 21 agents, smart daemon. Unified inbox (WhatsApp/Email/Slack/Telegram), autonomous PR merge, full-AWS monitoring, revenue (Stripe+RevenueCat), e-commerce (Shopify), marketing (Klaviyo/Meta/GA4), voice (Bland/ElevenLabs), APM (Datadog/NewRelic/OTEL), YOLO mode. by Lifecycle-Innovations-Limited *(564 ⭐)*
+- ⌨️ 🔷 **[kero](https://github.com/egoist/kero)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — A cross-platform native terminal app optimized for agents by egoist *(1.5k ⭐)*
 - 🔗 🔷 **[anythingmcp](https://github.com/HelpCode-ai/anythingmcp)** 🤖 R:🟡 M:🟢 — Turn any REST, SOAP, GraphQL, OData or SQL API into MCP tools for Claude & ChatGPT. Self-hosted. 265 connectors: SAP S/4HANA & Business One, ERP, e-commerce. by HelpCode-ai *(849 ⭐)*
 - 📚 ⭐ **[dorabot](https://github.com/suitedaces/dorabot)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — macOS app for 24/7 AI agents in an IDE with memory, scheduled tasks, browser use + access to Whatsapp, Telegram, Slack. by suitedaces *(250 ⭐)*
-- ⌨️ 🔷 **[kero](https://github.com/egoist/kero)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — A cross-platform native terminal app optimized for agents by egoist *(1.5k ⭐)*
 - 📚 ⭐ **[forest](https://github.com/mikamikasuki/forest)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — FOREST is a research agent for long-horizon science, where evidence gets lost, errors compound, and goals drift. It explores ideas, reads literature, forms hypotheses, runs real experiments, analyzes results, revises paths, and builds a full paper—all in an editable graph you can inspect, branch, redirect, with claims and figures linked to evidence by mikamikasuki *(357 ⭐)*
 - ⌨️ ⭐ **[jinn](https://github.com/hristo2612/jinn)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Lightweight AI gateway daemon orchestrating Claude Code, Codex, Hermes, Grok and Antigravity CLI. by hristo2612 *(328 ⭐)*
 - 📚 🔷 **[AI-Gateway](https://github.com/Azure-Samples/AI-Gateway)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft Foundry 🚀 by Azure-Samples *(1k ⭐)*
