@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,800,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-02 04:30 UTC; the badges above are live)*
+*(counts as of 2026-12-02 06:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -63,9 +63,9 @@
 
 > Quality-gated momentum — what's genuinely gaining traction right now.
 
+- 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🟡 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(314.6k ⭐)*
 - 🔥 📦 🔷 **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(203.0k ⭐)*
 - 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(486.2k ⭐)*
-- 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🟡 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(314.6k ⭐)*
 - 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(337.3k ⭐)*
 - 🔥 📚 🔷 **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — DeepSeek Harness: Everything is a Plugin. by deepseek-ai *(289.8k ⭐)*
 - 🔥 📦 🔷 **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Taste-Skill - gives your AI good taste. stops the AI from generating boring, generic slop  by Leonxlnx *(124.2k ⭐)*
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 📄 ⭐ **[google-ai-mode-skill](https://github.com/PleasePrompto/google-ai-mode-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill for free Google AI Mode search with citations. Zero-config setup, persistent browser profile, query optimization. Token-efficient web research. by PleasePrompto *(294 ⭐)* — discovered Dec 1
+- 📚 🔷 **[BYO-LLM-WIKI](https://github.com/Lyra-stellAI/BYO-LLM-WIKI)** ▶ Runs 🔧 R:🟡 M:🟠 — Build your own LLM-native WIKI (knowledge library). Search, extract, summarize, Q&A with contextual RAG, layered knowledge graph, and reinforced memory. Importantly use selected context to automatically generate skills, empowered by Claude subagents + CodeAct pipeline and gated by human review. **Try Live Demo**:  https://byo-wiki-demo.vercel.app by Lyra-stellAI *(276 ⭐)* — discovered Dec 2
 - 📦 🔷 **[bdpan-storage](https://github.com/baidu-netdisk/bdpan-storage)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Agent Skill for Baidu Netdisk (百度网盘) — upload, download, transfer,    share, search files via natural language. Works with Claude Code,   Cursor, Codex, Gemini CLI, OpenClaw. by baidu-netdisk *(372 ⭐)* — discovered Dec 1
-- 🔗 🔶 **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** 🔧 R:🟡 M:✅ — MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs & code examples in Claude, Cursor & AI assistants by kimsungwhee *(1.4k ⭐)* — discovered Dec 1
 - 📦 🔷 **[Claude-Skills](https://github.com/borghei/Claude-Skills)** 🤖🖱️🧠🏄📟 R:🟡 M:🟢 — 403 AI skills, 76 expert agents, and 973 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants. by borghei *(1.3k ⭐)* — discovered Dec 1
-- 📚 🔷 **[ardia](https://github.com/ardia-browser/ardia)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. by ardia-browser *(3.5k ⭐)* — discovered Nov 30
+- 🔗 🔶 **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** 🔧 R:🟡 M:✅ — MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs & code examples in Claude, Cursor & AI assistants by kimsungwhee *(1.4k ⭐)* — discovered Dec 1
+- 📄 ⭐ **[google-ai-mode-skill](https://github.com/PleasePrompto/google-ai-mode-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill for free Google AI Mode search with citations. Zero-config setup, persistent browser profile, query optimization. Token-efficient web research. by PleasePrompto *(294 ⭐)* — discovered Dec 1
 
 ---
 
@@ -211,6 +211,7 @@
 - ⌨️ 🔷 **[ansible/ansible](https://github.com/ansible/ansible)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com. by ansible *(71.7k ⭐)*
 - ⌨️ ⭐ **[hcom](https://github.com/aannoo/hcom)** ✓ Loads clean 🤖 R:⚫ M:🟢 — Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi by aannoo *(685 ⭐)*
 - 📚 ⭐ **[plastic-labs/honcho](https://github.com/plastic-labs/honcho)** 🤖 R:🟡 M:🟢 —  Memory library for building stateful agents by plastic-labs *(8.4k ⭐)*
+- 📚 🔷 **[ardia](https://github.com/ardia-browser/ardia)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. by ardia-browser *(3.5k ⭐)*
 - 🔌 🔷 **[agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)** 🤖 R:🟢 M:🟢 — Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS by aws *(3.7k ⭐)*
 - 📚 🔷 **[llama_index](https://github.com/run-llama/llama_index)** ▶ Runs 🧠 R:🟢 M:🟢 — LlamaIndex is the leading document agent and OCR platform by run-llama *(53.1k ⭐)*
 - 📚 🔷 **[genoffice](https://github.com/genspark-ai/genoffice)** ▶ Runs 🤖 R:🟡 M:🟢 — Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. by genspark-ai *(13.2k ⭐)*
