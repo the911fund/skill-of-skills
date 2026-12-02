@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,800,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-02 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-02 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -63,9 +63,9 @@
 
 > Quality-gated momentum — what's genuinely gaining traction right now.
 
+- 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(486.2k ⭐)*
 - 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🟡 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(314.6k ⭐)*
 - 🔥 📦 🔷 **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(203.0k ⭐)*
-- 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(486.2k ⭐)*
 - 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(337.3k ⭐)*
 - 🔥 📚 🔷 **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — DeepSeek Harness: Everything is a Plugin. by deepseek-ai *(289.8k ⭐)*
 - 🔥 📦 🔷 **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Taste-Skill - gives your AI good taste. stops the AI from generating boring, generic slop  by Leonxlnx *(124.2k ⭐)*
@@ -607,7 +607,7 @@
 - 📚 🔷 **[NornicDB](https://github.com/orneryd/NornicDB)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Using Neo4j Bolt/Cypher and qdrant's gRPC means you can switch with no changes while adding intelligent features like schemas, managed embeddings, reranking+llm, GPU accel, Auto-TLP, Policy-based Memory Decay, and MCP server. by orneryd *(937 ⭐)*
 - 📚 🔷 **[vyper](https://github.com/vyperlang/vyper)** 🤖 R:🟢 M:🟢 — Pythonic Smart Contract Language for the EVM by vyperlang *(5.2k ⭐)*
 - 📚 🔷 **[chatmcp/mcpso](https://github.com/chatmcp/mcpso)** 🔧 R:🟢 M:🟢 — directory for Awesome MCP Servers by chatmcp *(2.1k ⭐)*
-- 🔗 🔷 **[js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp)** ▶ Runs 🔧 R:🔴 M:🟢 — AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。 by zhizhuodemao *(3.1k ⭐)*
+- 🔗 🔷 **[js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp)** ▶ Runs 🔧 R:🔴 M:✅ — AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。 by zhizhuodemao *(3.1k ⭐)*
 - 📚 🔷 **[vmprint](https://github.com/cosmiciron/vmprint)** ▶ Runs 🤖 R:🟢 M:🟢 — An alternative to React-PDF — render multi-page documents anywhere. Preview on canvas and export to PDF/SVG from the same layout — no PDF.js, no React, no server. Pure JS, no dependencies. ~1.7MB. https://cosmiciron.github.io/vmprint/examples/preview/ by cosmiciron *(682 ⭐)*
 - 📚 🔷 **[nativewind](https://github.com/nativewind/nativewind)** ✓ Loads clean 🤖 R:🟡 M:🟢 — The utility-first workflow you love from Tailwind CSS in your React Native applications. by nativewind *(8.1k ⭐)*
 - 🔗 🔷 **[domain-check](https://github.com/saidutt46/domain-check)** ▶ Runs 🔧 R:🟢 M:🟢 — Fast, universal domain availability checker - 1,200+ TLDs, pattern generation, RDAP with WHOIS fallback. CLI + Rust library + MCP server for AI agents. by saidutt46 *(310 ⭐)*
@@ -1271,7 +1271,6 @@
 - 📦 🔷 **[sf-skills](https://github.com/forcedotcom/sf-skills)** 🤖🧠 R:🟡 M:🟢 — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. by forcedotcom *(1.2k ⭐)*
 - 📦 🔷 **[flutter/skills](https://github.com/flutter/agent-plugins)** 🤖 R:🟢 M:🟢 — Provides agent plugins that bundle skills, MCP server configuration, and rules for Flutter development tasks including integration testing, widget previews and testing, responsive layouts, JSON serialization, architecture best practices, layout fixes, and declarative routing with go_router. by flutter *(3.2k ⭐)*
 - 📚 🔷 **[VengenceUI](https://github.com/Ashutoshx7/VengeanceUI)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — VengeanceUI helps you to build  your landing page by providing you animated beautiful components out of the box which you can copy and paste  and  make your landing page Awesome ,Subtle and of course Tasteful. by Ashutoshx7 *(1.3k ⭐)*
-- 📚 🔶 **[VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents)** 🤖 R:🟡 M:🟢 — A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases by VoltAgent *(26.9k ⭐)*
 - 📚 ⭐ **[spacedriveapp/spacebot](https://github.com/spacedriveapp/spacebot)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An AI agent for teams, communities, and multi-user environments. by spacedriveapp *(2.4k ⭐)*
 - 📚 🔷 **[penso/arbor](https://github.com/penso/arbor)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Run agentic coding workflows in a fully native desktop app for Git worktrees, terminals, and diffs. by penso *(850 ⭐)*
 - 📚 🔷 **[quiknode-labs/qn-guide-examples](https://github.com/quiknode-labs/qn-guide-examples)** ▶ Runs 🤖 R:🟡 M:🟢 — A collection of example applications from QuickNode's Technical Guides by quiknode-labs *(274 ⭐)*
@@ -1286,6 +1285,7 @@
 - 🔌 🔷 **[win-dev-skills](https://github.com/microsoft/win-dev-skills)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Agents and skills for building Windows apps with WinUI 3 and the Windows App SDK by microsoft *(521 ⭐)*
 - 📚 ⭐ **[claude-code](https://github.com/timothywarner-org/claude-code)** 🤖🧠 R:🟡 M:🟠 — Claude Code and Large-Context Reasoning (O'Reilly Live Learning) by timothywarner-org *(225 ⭐)*
 - 📚 🔷 **[liferay-portal](https://github.com/liferay/liferay-portal)** 🤖 R:🔴 M:🟢 — Source code for Liferay DXP, a Java-based digital experience platform. Supports building from source with Ant and Gradle, deploying OSGi modules, and running a Tomcat application server with Liferay DXP. by liferay *(2.3k ⭐)*
+- 📚 🔶 **[VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents)** 🤖 R:🟡 M:🟢 — A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases by VoltAgent *(26.9k ⭐)*
 - 📚 🔷 **[Nexvyn-ui](https://github.com/Nexvyn/Nexvyn-ui)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Animated UI components library built on shadcn/ui and Radix, providing bounce-sidebar, goo-dropdown, and other motion-based components using spring physics and fluid interactions installable via the shadcn registry. by Nexvyn *(320 ⭐)*
 - 📚 🔷 **[delibae/claude-prism](https://github.com/delibae/claude-prism)** ✓ Loads clean 🔧 R:🟡 M:🟢 — An offline-first scientific writing workspace powered by Claude. LaTeX + Python + 100+ scientific skills all running locally. by delibae *(1.9k ⭐)*
 - 🔌 🔷 **[claude-workflow-v2](https://github.com/CloudAI-X/claude-workflow-v2)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Universal Claude Code workflow plugin with agents, skills, hooks, and commands by CloudAI-X *(1.4k ⭐)*
@@ -1293,7 +1293,7 @@
 - 📦 🔷 **[turbo](https://github.com/tobihagemann/turbo)** ✓ Loads clean 🤖 R:🔴 M:🟢 — A composable dev process for agentic coding harnesses, packaged as modular skills. Turbo has sibling editions for Claude Code and Codex. by tobihagemann *(428 ⭐)*
 - 🧩 🔷 **[cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio)** 🤖 R:🔴 M:🟢 — CC Workflow Studio by breaking-brake *(5.5k ⭐)*
 - 📚 🔷 **[example-scripts](https://github.com/numerai/example-scripts)** 🤖🧠 R:🟡 M:🟢 — A collection of scripts and notebooks to help you get started quickly. by numerai *(1.2k ⭐)*
-- 📦 ⭐ **[sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge)** 🤖🧠 R:🔴 M:🟢 — Supercharge Claude Code with 11 AI agents, 36 commands & 15 skills — the claude-code plugin framework inspired by oh-my-zsh. 6-layer security hooks included. 5-min install. by sangrokjung *(888 ⭐)*
+- 📦 ⭐ **[sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge)** 🤖🧠 R:🔴 M:✅ — Supercharge Claude Code with 11 AI agents, 36 commands & 15 skills — the claude-code plugin framework inspired by oh-my-zsh. 6-layer security hooks included. 5-min install. by sangrokjung *(888 ⭐)*
 - ⌨️ 🔷 **[bruin-data/dac](https://github.com/bruin-data/dac)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — DaC is a dashboard-as-code tool. Build interactive dashboards using YAML and JSX. Built-in semantic layer. Get your agents to build standardized, reviewable dashboards. by bruin-data *(806 ⭐)*
 - 📚 🔷 **[AutoMaker-Org/automaker](https://github.com/AutoMaker-Org/automaker)** ✓ Loads clean 🤖 R:⚫ M:✅ — Automaker is an autonomous AI development studio where you describe features on a Kanban board and AI agents powered by Claude Agent SDK automatically implement them, with real-time streaming, git worktree isolation, plan approval, and multi-agent task execution. by AutoMaker-Org *(3.2k ⭐)*
 - ⌨️ 🔷 **[plandex](https://github.com/plandex-ai/plandex)** ✓ Loads clean 🔧 R:🔴 M:🔴 — Open source AI coding agent. Designed for large projects and real world tasks. by plandex-ai *(15.9k ⭐)*
