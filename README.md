@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,800,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-03 04:30 UTC; the badges above are live)*
+*(counts as of 2026-12-03 06:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -63,11 +63,11 @@
 
 > Quality-gated momentum — what's genuinely gaining traction right now.
 
+- 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(338.0k ⭐)*
+- 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🟡 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(315.4k ⭐)*
 - 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(487.5k ⭐)*
 - 🔥 📦 ⭐ **[superpowers](https://github.com/obra/superpowers)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An agentic skills framework & software development methodology that works. by obra *(331.5k ⭐)*
 - 🔥 📦 🔷 **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(203.7k ⭐)*
-- 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🟡 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(315.4k ⭐)*
-- 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(338.0k ⭐)*
 - 🔥 📚 🔷 **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — DeepSeek Harness: Everything is a Plugin. by deepseek-ai *(290.2k ⭐)*
 - 🔥 📦 🔷 **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Taste-Skill - gives your AI good taste. stops the AI from generating boring, generic slop  by Leonxlnx *(124.8k ⭐)*
 - 🔥 📄 ⭐ **[impeccable](https://github.com/pbakaus/impeccable)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — The design language that makes your AI harness better at design. by pbakaus *(121.0k ⭐)*
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 🔗 🔶 **[mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)** ▶ Runs 🔧 R:🟡 M:🟠 — Allow LLMs to control a browser with Browserbase and Stagehand by browserbase *(3.4k ⭐)* — discovered Dec 3
 - 📚 🔷 **[BYO-LLM-WIKI](https://github.com/Lyra-stellAI/BYO-LLM-WIKI)** ▶ Runs 🔧 R:🟡 M:🟠 — Build your own LLM-native WIKI (knowledge library). Search, extract, summarize, Q&A with contextual RAG, layered knowledge graph, and reinforced memory. Importantly use selected context to automatically generate skills, empowered by Claude subagents + CodeAct pipeline and gated by human review. **Try Live Demo**:  https://byo-wiki-demo.vercel.app by Lyra-stellAI *(276 ⭐)* — discovered Dec 2
-- 🔗 🔶 **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** 🔧 R:🟢 M:✅ — MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs & code examples in Claude, Cursor & AI assistants by kimsungwhee *(1.4k ⭐)* — discovered Dec 1
 - 📄 ⭐ **[google-ai-mode-skill](https://github.com/PleasePrompto/google-ai-mode-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill for free Google AI Mode search with citations. Zero-config setup, persistent browser profile, query optimization. Token-efficient web research. by PleasePrompto *(294 ⭐)* — discovered Dec 1
 - 📦 🔷 **[bdpan-storage](https://github.com/baidu-netdisk/bdpan-storage)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Agent Skill for Baidu Netdisk (百度网盘) — upload, download, transfer,    share, search files via natural language. Works with Claude Code,   Cursor, Codex, Gemini CLI, OpenClaw. by baidu-netdisk *(374 ⭐)* — discovered Dec 1
-- 📦 🔷 **[Claude-Skills](https://github.com/borghei/Claude-Skills)** 🤖🖱️🧠🏄📟 R:🟡 M:🟢 — 403 AI skills, 76 expert agents, and 973 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants. by borghei *(1.3k ⭐)* — discovered Dec 1
+- 🔗 🔶 **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** 🔧 R:🟢 M:✅ — MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs & code examples in Claude, Cursor & AI assistants by kimsungwhee *(1.4k ⭐)* — discovered Dec 1
 
 ---
 
@@ -1123,7 +1123,7 @@
 - 📚 🔷 **[claude-quickstarts](https://github.com/anthropics/claude-quickstarts)** 🤖 R:🟡 M:🟢 — A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API by anthropics *(22k ⭐)*
 - 📚 ⭐ **[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)** ✓ Loads clean 🤖🖱️🧠🏄 R:🔴 M:🟢 — World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio. by OpenMontageInc *(85.1k ⭐)*
 - 📄 🔷 **[diagram-design](https://github.com/cathrynlavery/diagram-design)** ✓ Loads clean 🤖 R:🟢 M:🟢 — 29 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop. by cathrynlavery *(78k ⭐)*
-- 📚 ⭐ **[open-design](https://github.com/nexu-io/open-design)** 🤖🧠 R:🔴 M:🟢 — 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / DeepSeek Harness / OpenCode & 20+ CLIs via BYOK. by nexu-io *(110.8k ⭐)*
+- 📚 ⭐ **[open-design](https://github.com/nexu-io/open-design)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / DeepSeek Harness / OpenCode & 20+ CLIs via BYOK. by nexu-io *(110.8k ⭐)*
 - 📚 ⭐ **[astryx](https://github.com/meta/astryx)** ▶ Runs 🤖 R:🟢 M:🟢 — An open source design system that's fully customizable and agent ready by meta *(34.5k ⭐)*
 - ⌨️ ⭐ **[book-to-skill](https://github.com/virgiliojr94/book-to-skill)** ▶ Runs 🤖 R:🟡 M:🟢 — Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work. by virgiliojr94 *(39.6k ⭐)*
 - 📚 ⭐ **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** ✓ Loads clean 🔧 R:🟢 M:🟢 — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. by msitarzewski *(172.8k ⭐)*
@@ -1771,6 +1771,7 @@
 - 🔗 ⭐ **[guaardvark](https://github.com/guaardvark/guaardvark)** 🤖🧠 R:🔴 M:🟢 — Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cursor, and local video, image, music and voice generation. No telemetry. by guaardvark *(381 ⭐)*
 - 📚 🔷 **[MaxKB](https://github.com/1Panel-dev/MaxKB)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — 🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。 by 1Panel-dev *(23.2k ⭐)*
 - 📚 🔷 **[switch](https://github.com/sandbox-quantum/switch)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with any agent harness and any model. by sandbox-quantum *(5.1k ⭐)*
+- 📦 🔷 **[Claude-Skills](https://github.com/borghei/Claude-Skills)** 🤖🖱️🧠🏄📟 R:🟡 M:🟢 — 403 AI skills, 76 expert agents, and 973 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants. by borghei *(1.3k ⭐)*
 - 📚 ⭐ **[agor](https://github.com/preset-io/agor)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Multiplayer AI: Bring your team and agents together by preset-io *(1.5k ⭐)*
 - 📚 ⭐ **[pydantic-deepagents](https://github.com/vstorm-co/pydantic-deepagents)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent teams, skills, checkpoints, unlimited context - on Pydantic AI, any model. by vstorm-co *(1.1k ⭐)*
 - 📚 🔷 **[ai-maestro](https://github.com/23blocks-OS/ai-maestro)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — AI Agent Orchestrator with Skills System - Give AI Agents superpowers: memory search, code graph queries, agent-to-agent messaging. Manage Claude Code, Codex, Grok Build or any AI Agent from one dashboard. Move Agents between computers and locations by 23blocks-OS *(864 ⭐)*
