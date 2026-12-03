@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,800,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-03 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-03 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📚 ⭐ **[artex-global](https://github.com/jiwoochris/artex-global)** 🤖 R:🟡 M:🟢 — Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0) by jiwoochris *(5.8k ⭐)* — discovered Dec 3
 - 🔗 🔶 **[mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)** ▶ Runs 🔧 R:🟡 M:🟠 — Allow LLMs to control a browser with Browserbase and Stagehand by browserbase *(3.4k ⭐)* — discovered Dec 3
 - 📚 🔷 **[BYO-LLM-WIKI](https://github.com/Lyra-stellAI/BYO-LLM-WIKI)** ▶ Runs 🔧 R:🟡 M:🟠 — Build your own LLM-native WIKI (knowledge library). Search, extract, summarize, Q&A with contextual RAG, layered knowledge graph, and reinforced memory. Importantly use selected context to automatically generate skills, empowered by Claude subagents + CodeAct pipeline and gated by human review. **Try Live Demo**:  https://byo-wiki-demo.vercel.app by Lyra-stellAI *(276 ⭐)* — discovered Dec 2
 - 📄 ⭐ **[google-ai-mode-skill](https://github.com/PleasePrompto/google-ai-mode-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill for free Google AI Mode search with citations. Zero-config setup, persistent browser profile, query optimization. Token-efficient web research. by PleasePrompto *(294 ⭐)* — discovered Dec 1
 - 📦 🔷 **[bdpan-storage](https://github.com/baidu-netdisk/bdpan-storage)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Agent Skill for Baidu Netdisk (百度网盘) — upload, download, transfer,    share, search files via natural language. Works with Claude Code,   Cursor, Codex, Gemini CLI, OpenClaw. by baidu-netdisk *(374 ⭐)* — discovered Dec 1
-- 🔗 🔶 **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** 🔧 R:🟢 M:✅ — MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs & code examples in Claude, Cursor & AI assistants by kimsungwhee *(1.4k ⭐)* — discovered Dec 1
 
 ---
 
@@ -766,6 +766,7 @@
 - 🔄 🔶 **[pocket-server](https://github.com/yayasoumah/pocket-server)** ✓ Loads clean 🤖 R:⚫ M:🔴 — An OS for your agents, built for your pocket. by yayasoumah *(845 ⭐)*
 - 📚 🔷 **[machine-learning-library](https://github.com/ATOM00blue/machine-learning-library)** ✓ Loads clean 🤖🧠 R:🟢 M:🟠 — Custom APRL machine-learning algorithm + a curated ML knowledge base of 923 papers, lectures, and explainers. NumPy classifier/regressor, tests, benchmarks, provenance, Obsidian, and agent-ready Markdown. by ATOM00blue *(266 ⭐)*
 - 📚 🔶 **[mcp-framework](https://github.com/QuantGeekDev/mcp-framework)** ▶ Runs 🤖🖱️ R:🟡 M:✅ — The Typescript MCP Framework by QuantGeekDev *(1k ⭐)*
+- 🔗 🔶 **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** 🔧 R:🟢 M:✅ — MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs & code examples in Claude, Cursor & AI assistants by kimsungwhee *(1.4k ⭐)*
 - 📦 🔶 **[gs-skills](https://github.com/cookjohn/gs-skills)** ✓ Loads clean 🤖 R:🟡 M:🟠 — Google Scholar skills for Claude Code — search, citation tracking, full-text access, and Zotero export via Chrome DevTools MCP by cookjohn *(555 ⭐)*
 - 📚 🔶 **[claude-code-nexus](https://github.com/KroMiose/claude-code-nexus)** 🖱️ R:🟡 M:🔴 — Claude API Proxy platform - Seamlessly forward Claude Code requests to any OpenAI-compatible API service with smart model mapping, streaming support, deployed on Cloudflare Worker. by KroMiose *(250 ⭐)*
 - 📚 🔶 **[claude-code-mcpinstall](https://github.com/undeadpickle/claude-code-mcpinstall)** 🔧 R:🔴 M:🔴 — Easy guide to installing Claude Code MCPs globally on your machine. by undeadpickle *(234 ⭐)*
