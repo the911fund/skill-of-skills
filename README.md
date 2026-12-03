@@ -1432,7 +1432,6 @@
 - 📚 🔷 **[deepteam](https://github.com/confident-ai/deepteam)** ▶ Runs 🧠 R:🔴 M:🟢 — DeepTeam is a framework to red team LLMs and AI agents. by confident-ai *(3.1k ⭐)*
 - 📦 🔷 **[pua](https://github.com/tanweai/pua)** 🤖 R:⚫ M:🟢 — 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement. by tanweai *(19.9k ⭐)*
 - 📚 🔷 **[shift](https://github.com/shift-editor/shift)** 🤖🧠 R:🟡 M:🟢 — A cross-platform font editor built in Rust and TypeScript by shift-editor *(434 ⭐)*
-- 🔌 ⭐ **[agentguard](https://github.com/AxoraSecurity/agentguard)** ▶ Runs 🤖 R:🟢 M:🟢 — Security guard for AI agents — blocks malicious skills, prevents data leaks, protects secrets. 24 detection rules, runtime action evaluation, trust registry. by AxoraSecurity *(495 ⭐)*
 - ⌨️ ⭐ **[sidecar](https://github.com/marcus/sidecar)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Use sidecar next to CLI agents for diffs, file trees, conversation history, and task management with td by marcus *(1.1k ⭐)*
 - 📦 ⭐ **[context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit)** ✓ Loads clean 🤖🖱️🏄📟 R:🟡 M:✅ — Hand-crafted plugin marketplace focused on improving agent results quality. Supports Claude Code, OpenCode, Cursor, Windsurf, and Cline. by NeoLabHQ *(1.9k ⭐)*
 - 📚 🔷 **[WangRongsheng/awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources)** 🔧 R:🟢 M:🟢 — 🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources.  by WangRongsheng *(9.1k ⭐)*
