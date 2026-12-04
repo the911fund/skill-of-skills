@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **490+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,900,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-04 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-04 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -142,7 +142,7 @@
 - ⌨️ ⭐ **[cli-printing-press](https://github.com/mvanhorn/cli-printing-press)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI — designed for AI agents first, with SQLite sync, offline search, and compound insight commands. by mvanhorn *(5.1k ⭐)*
 - 📚 ⭐ **[ag-ui](https://github.com/ag-ui-protocol/ag-ui)** 🤖🖱️🧠 R:🟢 M:🟢 — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. by ag-ui-protocol *(22.6k ⭐)*
 - 📦 🔷 **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Taste-Skill - gives your AI good taste. stops the AI from generating boring, generic slop  by Leonxlnx *(125.2k ⭐)*
-- 📚 ⭐ **[BerriAI/litellm](https://github.com/BerriAI/litellm)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] by BerriAI *(64.4k ⭐)*
+- 📚 ⭐ **[BerriAI/litellm](https://github.com/BerriAI/litellm)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] by BerriAI *(64.4k ⭐)*
 - 📚 🔷 **[ego-lite](https://github.com/citrolabs/ego-lite)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — The best browser for both you and your AI agents work in parallel. by citrolabs *(26.1k ⭐)*
 - 📦 ⭐ **[modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — This repository provides source code and tools for Modern Web Guidance, a set of skills that embed web platform expertise, best practices, and browser compatibility data into coding agents. It covers authoring, calibrating, and evaluating guidance on modern browser APIs, CSS layout, user experience patterns, performance, and accessibility to steer agents away from legacy code patterns toward native web platform solutions. by GoogleChrome *(12.5k ⭐)*
 - 📚 🔷 **[typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)** ✓ Loads clean 🤖 R:🟢 M:🟢 — The official TypeScript SDK for Model Context Protocol servers and clients by modelcontextprotocol *(13.9k ⭐)*
@@ -1535,7 +1535,7 @@
 - 📄 ⭐ **[Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)** ▶ Runs 🤖🖱️🧠 R:🔴 M:🟢 — Build your own AI SRE agents. The open source toolkit for the AI era. by Tracer-Cloud *(18.1k ⭐)*
 - 📚 ⭐ **[app-store-compliance](https://github.com/mjmirza/app-store-compliance)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. by mjmirza *(11k ⭐)*
 - 📦 ⭐ **[reverse-skill](https://github.com/zhaoxuya520/reverse-skill)** 🤖🧠 R:🔴 M:🟢 — Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 by zhaoxuya520 *(45.7k ⭐)*
-- 🧠 ⭐ **[Decepticon](https://github.com/BitterSecurity/Decepticon)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — Autonomous Hacking Agent for Red Team by BitterSecurity *(7.2k ⭐)*
+- 🧠 ⭐ **[Decepticon](https://github.com/BitterSecurity/Decepticon)** 🤖🧠 R:⚫ M:🟢 — Autonomous Hacking Agent for Red Team by BitterSecurity *(7.2k ⭐)*
 - 📚 🔷 **[vectorize-io/hindsight](https://github.com/hindsightai/hindsight)** 🤖🧠 R:🔴 M:🟢 — Hindsight: Agent Memory That  Learns by hindsightai *(64.7k ⭐)*
 - 📄 ⭐ **[claude-bug-bounty](https://github.com/awarexone/Agentic-Bug-Hunter)** 🤖 R:🔴 M:🟢 — AI-powered bug bounty hunting from your terminal - recon, 20 vuln classes,   autonomous hunting, and report generation. All inside Claude Code. by awarexone *(6.2k ⭐)*
 - 📚 🔷 **[router](https://github.com/weave-os/router)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change. by weave-os *(5.7k ⭐)*
