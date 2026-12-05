@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,900,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-05 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-05 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -63,9 +63,9 @@
 
 > Quality-gated momentum — what's genuinely gaining traction right now.
 
+- 🔥 📦 🔷 **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(204.9k ⭐)*
 - 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(339.6k ⭐)*
 - 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🟡 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(316.6k ⭐)*
-- 🔥 📦 🔷 **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(204.9k ⭐)*
 - 🔥 📦 ⭐ **[superpowers](https://github.com/obra/superpowers)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An agentic skills framework & software development methodology that works. by obra *(332.9k ⭐)*
 - 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(489.7k ⭐)*
 - 🔥 📚 🔷 **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** 🔧 R:🟡 M:🟢 — TradingAgents: Multi-Agents LLM Financial Trading Framework by TauricResearch *(125.2k ⭐)*
@@ -761,7 +761,7 @@
 - 🔗 🔶 **[unreal-mcp](https://github.com/chongdashu/unreal-mcp)** ▶ Runs 🖱️🏄📟 R:🔴 M:🔴 — Enable AI assistant clients like Cursor, Windsurf and Claude Desktop to control Unreal Engine through natural language using the Model Context Protocol (MCP). by chongdashu *(2.1k ⭐)*
 - ⌨️ 🔷 **[thellimist/clihub](https://github.com/thellimist/clihub)** ✓ Loads clean 🔧 R:🟡 M:🟠 — Turn any MCP server into CLI by thellimist *(671 ⭐)*
 - 🔗 🔷 **[desktop](https://github.com/agentify-sh/desktop)** ▶ Runs 🔧 R:⚫ M:✅ — Agentify Desktop lets Codex/Claude/OpenCode  control your logged-in ChatGPT, Claude, AiStudio, Gemini, Grok, Perplexity web sessions via MCP, parallel hidden/visible tabs, file upload + image download by agentify-sh *(574 ⭐)*
-- 🔗 🔷 **[mcp-server-code-execution-mode](https://github.com/elusznik/mcp-server-code-execution-mode)** ▶ Runs 🤖 R:🔴 M:🟠 — An MCP server that executes Python code in isolated rootless containers with optional MCP server proxying. Implementation of Anthropic's and Cloudflare's ideas for reducing MCP tool definitions context bloat. by elusznik *(346 ⭐)*
+- 🔗 🔷 **[mcp-server-code-execution-mode](https://github.com/elusznik/mcp-server-code-execution-mode)** ▶ Runs 🤖 R:🔴 M:🔴 — An MCP server that executes Python code in isolated rootless containers with optional MCP server proxying. Implementation of Anthropic's and Cloudflare's ideas for reducing MCP tool definitions context bloat. by elusznik *(346 ⭐)*
 - 📚 🔶 **[Gennadiyev/STS2MCP](https://github.com/Gennadiyev/STS2MCP)** ▶ Runs 🤖🧠 R:🔴 M:✅ — Full agentic runs for Slay the Spire 2. A mod that exposes in-game state, and the MCP server for the mod. by Gennadiyev *(553 ⭐)*
 - 📚 🔷 **[agentipy](https://github.com/niceberginc/agentipy)** ✓ Loads clean 🔧 R:🟡 M:🔴 — The #Python framework for connecting AI agents to any onchain app on  @solana-labs  🤖🐍 by niceberginc *(247 ⭐)*
 - ⌨️ 🔷 **[JrCx7scC/claude-code-source](https://github.com/JrCx7scC/claude-code-source)** ▶ Runs 🤖 R:⚫ M:🟠 — Claude Code complete source restoration from npm package — all native modules, no features cut by JrCx7scC *(377 ⭐)*
