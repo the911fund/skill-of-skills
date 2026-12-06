@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,000,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-06 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-06 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -1745,7 +1745,6 @@
 - ⌨️ 🔷 **[AutoSwarm](https://github.com/HKUDS/AutoSwarm)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — AutoSwarm: All Your Agents, Working as One (Codex · Claude Code · DeepSeek Harness · Muse · Grok · WorkBuddy· nanobot · and more) by HKUDS *(2.7k ⭐)*
 - ⌨️ ⭐ **[MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — MiMo Code: Where Models and Agents Co-Evolve by XiaomiMiMo *(13.8k ⭐)*
 - 🔌 🔷 **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with managed inference by NVIDIA *(23.2k ⭐)*
-- 📚 🔷 **[OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev)** 🤖 R:🔴 M:🟢 — ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration by OpenBMB *(34.9k ⭐)*
 - 📚 🔷 **[FounderOS-DEMO](https://github.com/Bennettxai/FounderOS)** ▶ Runs 🤖 R:🔴 M:🟢 — An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard. by Bennettxai *(1.6k ⭐)*
 - 🔗 ⭐ **[ripwire](https://github.com/redhat-et/ripwire)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss published. Paddle out with a map. by redhat-et *(2.6k ⭐)*
 - ⌨️ 🔷 **[deja-vu](https://github.com/vshulcz/deja-vu)** ▶ Runs 🤖 R:🟡 M:🟢 — One memory shared by Claude Code, Codex, Cursor, Copilot CLI, OpenClaw and 28 more coding agents, built from the session history already on disk. A fix found in one agent comes back in any of them, including months of sessions from before you installed it. No LLM, no embeddings, one local Go binary. by vshulcz *(1.7k ⭐)*
@@ -1771,6 +1770,7 @@
 - 🔗 ⭐ **[atomicmemory](https://github.com/atomicstrata/atomicmemory)** 🤖🖱️🧠 R:🟡 M:🟢 — Portable semantic memory for AI agents: core engine, TypeScript SDK, framework adapters, MCP server, CLI, and host plugins. by atomicstrata *(444 ⭐)*
 - 📦 🔷 **[claudex-loop](https://github.com/chaseai-yt/claudex-loop)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill: four-phase plan hardening (recon, interrogate, Codex adversarial review, cross-model build & inspection) — two AI models harden your plan before a line of code exists, then swap jobs to build it. Whoever built it never grades it. by chaseai-yt *(3.7k ⭐)*
 - 🔗 ⭐ **[codex-acp](https://github.com/agentclientprotocol/codex-acp)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — ACP server implementation that exposes Codex CLI functionality for smoother client and IDE integration. by agentclientprotocol *(615 ⭐)*
+- 📚 🔷 **[OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev)** 🤖 R:🔴 M:🟢 — ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration by OpenBMB *(34.9k ⭐)*
 - 🔗 🔷 **[loop-engineering](https://github.com/cobusgreyling/loop-engineering)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost. by cobusgreyling *(11.9k ⭐)*
 - 📦 🔷 **[skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — Claude Code skills for architecture, real estate, and workplace strategy. Type /skill-name and go. by AlpacaLabsLLC *(461 ⭐)*
 - 📦 ⭐ **[newsjack](https://github.com/elvisun/newsjack)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — The open-source skills that turn your agent into a full PR team. by elvisun *(1.7k ⭐)*
