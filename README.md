@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 22,900,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-06 03:01 UTC; the badges above are live)*
+*(counts as of 2026-12-06 03:02 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -532,7 +532,6 @@
 - 🔗 🔷 **[zotero-mcp](https://github.com/cookjohn/zotero-mcp)** 🤖 R:🟡 M:🟢 — Zotero MCP Plugin 是一个 Zotero 插件，通过 MCP协议实现 AI 助手与 Zotero深度集成。插件支持文献检索、元   数据管理、全文分析和智能问答等功能，让 Claude、ChatGPT 等 AI 工具能够直接访问和操作您的文献库。 Zotero MCP Plugin enables integration between AI assistants and Zotero through MCP.  by cookjohn *(1.3k ⭐)*
 - 📦 🔷 **[awesome-japanese-nlp-resources](https://github.com/taishi-i/awesome-japanese-nlp-resources)** ✓ Loads clean 🤖 R:🟢 M:🟢 — A curated list of resources for Japanese natural language processing (NLP): Python libraries, LLMs, dictionaries, corpora, and datasets. Includes Claude Code and Codex skills to search resources. by taishi-i *(1k ⭐)*
 - 📚 🔷 **[deepdetect](https://github.com/jolibrain/deepdetect)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Deep Learning Server and CLI for Torch and TensorRT by jolibrain *(2.5k ⭐)*
-- 🔗 🔷 **[tradingview-mcp](https://github.com/tradesdontlie/tradingview-mcp)** ▶ Runs 🤖 R:🟡 M:🟢 — AI-assisted TradingView chart analysis — connect Claude Code to your TradingView Desktop for personal workflow automation by tradesdontlie *(7.4k ⭐)*
 - ⌨️ 🔷 **[hey-cli](https://github.com/basecamp/hey-cli)** 🤖🧠 R:🟡 M:🟢 — HEY CLI and Agent Skills by basecamp *(432 ⭐)*
 - 📚 🔷 **[dexto](https://github.com/truffle-ai/dexto)** 🤖🖱️🧠 R:🔴 M:🟢 — A coding agent and general agent harness for building and orchestrating agentic applications. by truffle-ai *(663 ⭐)*
 - 📦 🔷 **[superpowers-symfony](https://github.com/dev-toolings/superpowers-symfony)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Claude Code plugin for Symfony 7.4 LTS & 8.x — 44 skills, 7 AI subagents & 13 commands for API Platform v4, Doctrine ORM 3, TDD (Pest/PHPUnit), Messenger, security & DDD. by dev-toolings *(237 ⭐)*
