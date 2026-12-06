@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,000,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-06 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-06 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📄 🔷 **[wechat-selkies](https://github.com/nickrunning/wechat-selkies)** 🤖🧠 R:🟡 M:🟢 — 基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。 by nickrunning *(4.9k ⭐)* — discovered Dec 6
+- 📄 🔷 **[icm-architect](https://github.com/RinDig/icm-architect)** 🤖 R:🟡 M:🟢 — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one by RinDig *(6.6k ⭐)* — discovered Dec 6
 - 📄 🔷 **[fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Fire your SEO·GEO agency 🔥 A Claude Code skill that audits and optimizes SEO·AEO·GEO·LLMO·NEO(Naver) by itself — 월 50~350만 원짜리 'AI 검색 최적화' 대행, AI 에이전트가 대체합니다 by leopard627 *(1k ⭐)* — discovered Dec 6
 - 📚 🔷 **[workbuddy2api-panel](https://github.com/misakano7545/workbuddy2api-panel)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支 by misakano7545 *(1.7k ⭐)* — discovered Dec 5
 - 📚 ⭐ **[agento11y](https://github.com/grafana/agento11y)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Actually Useful Agent Observability by grafana *(256 ⭐)* — discovered Dec 5
-- 🔗 🔷 **[flow-mcp](https://github.com/GTAI-1/flow-mcp)** 🤖 R:🟡 M:🟢 — Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension. by GTAI-1 *(1k ⭐)* — discovered Dec 5
-- 📦 🔷 **[gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill for improving website AEO (AI Engine Optimization) and GEO (Generative Engine Optimization) scores — 16 foundational checks, 6 intelligence dimensions, framework-specific fixes by onvoyage-ai *(1.4k ⭐)* — discovered Dec 5
 
 ---
 
@@ -307,6 +307,7 @@
 - 📚 🔷 **[MemTensor/MemOS](https://github.com/MemTensor/MemOS)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings by MemTensor *(12.6k ⭐)*
 - 📚 🔷 **[Kong/insomnia](https://github.com/Kong/insomnia)** 🤖🧠 R:🟡 M:🟢 — The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage. by Kong *(40.2k ⭐)*
 - 🔗 ⭐ **[cocoindex-code](https://github.com/cocoindex-io/cocoindex-code)** ▶ Runs 🤖 R:🟡 M:🟢 — A super light-weight embedded code search engine CLI (AST based) that just works - saves 70% token and improves speed for coding agent  🌟 Star if you like it! by cocoindex-io *(3k ⭐)*
+- 🔗 🔷 **[flow-mcp](https://github.com/GTAI-1/flow-mcp)** 🤖 R:🟡 M:🟢 — Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Google AI subscription credits instead of the pay-per-use video API. No browser extension. by GTAI-1 *(1k ⭐)*
 - 🔗 ⭐ **[mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops)** ▶ Runs 🤖🧠📟 R:🟡 M:🟢 — An MCP server for Azure DevOps by Tiberriver256 *(407 ⭐)*
 - 📚 ⭐ **[cloudflare/agents](https://github.com/cloudflare/agents)** 🧠 R:🟡 M:🟢 — Build and deploy AI Agents on Cloudflare  by cloudflare *(6.2k ⭐)*
 - 📚 ⭐ **[tidy3d](https://github.com/flexcompute/tidy3d)** 🤖🧠 R:🟢 M:🟢 — fast, large scale photonic simulation platform by flexcompute *(379 ⭐)*
@@ -1071,6 +1072,7 @@
 - ⌨️ ⭐ **[DenchClaw](https://github.com/DenchHQ/DenchClaw)** ▶ Runs 🤖🖱️ R:⚫ M:✅ — Fully Managed OpenClaw Framework for all knowledge work ever. CRM Automation and Outreach agents. The only local productivity tool you need. by DenchHQ *(1.7k ⭐)*
 - 🔄 🔷 **[n8n-workflows](https://github.com/Zie619/n8n-workflows)** ✓ Loads clean 🤖 R:🟡 M:✅ — all of the workflows of n8n i could find (also from the site itself) by Zie619 *(57.4k ⭐)*
 - 📚 🔷 **[Dorothy](https://github.com/Charlie85270/Dorothy)** ▶ Runs 🤖🖱️🧠 R:⚫ M:🟢 — Dorothy, the wife your AI agents needs. by Charlie85270 *(358 ⭐)*
+- 📦 🔷 **[gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill for improving website AEO (AI Engine Optimization) and GEO (Generative Engine Optimization) scores — 16 foundational checks, 6 intelligence dimensions, framework-specific fixes by onvoyage-ai *(1.4k ⭐)*
 - 🔌 🔷 **[agenticnotetaking/arscontexta](https://github.com/agenticnotetaking/arscontexta)** ✓ Loads clean 🤖🧠 R:🟡 M:🟠 — Claude Code plugin that generates individualized knowledge systems from conversation. You describe how you think and work, have a conversation and get a complete second brain as markdown files you own. by agenticnotetaking *(3.5k ⭐)*
 - ⌨️ ⭐ **[open-ralph-wiggum](https://github.com/Th0rgal/open-ralph-wiggum)** 🤖 R:🔴 M:✅ — Type `ralph "prompt"` to start open code in a ralph loop. Also supports a prompt file & status check. Open Code, Claude Code, Codex, Copilot by Th0rgal *(1.9k ⭐)*
 - ⌨️ 🔷 **[gac](https://github.com/thomwebb/gac)** ▶ Runs 🧠 R:🟢 M:🟢 — Intelligent LLM-powered git commit message generator that understands your code! by thomwebb *(319 ⭐)*
@@ -1086,7 +1088,7 @@
 - 📚 🔷 **[AgentHub](https://github.com/jamesrochabrun/AgentHub)** ✓ Loads clean 🤖🧠 R:🔴 M:✅ — Manage all sessions in Claude Code and Codex. Easily create new worktrees, run multiple terminals in parallel, preview edits before accepting them, make inline changes directly from diffs, and more. by jamesrochabrun *(496 ⭐)*
 - 🔌 🔷 **[codex-orchestrator](https://github.com/kingbootoshi/codex-orchestrator)** ✓ Loads clean 🤖🧠 R:🔴 M:🟠 — Delegate tasks to OpenAI Codex agents via tmux sessions. Designed for Claude Code orchestration. by kingbootoshi *(361 ⭐)*
 - 📦 🔷 **[ai-legal-claude](https://github.com/zubair-trabzada/ai-legal-claude)** ✓ Loads clean 🤖 R:🟡 M:🟠 — AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community by zubair-trabzada *(1.9k ⭐)*
-- ⌨️ 🔷 **[swarm-forge](https://github.com/unclebob/swarm-forge)** ✓ Loads clean 🔧 R:⚫ M:🟢 — A simple tool for coordinating several AI agents. by unclebob *(4.1k ⭐)*
+- ⌨️ 🔷 **[swarm-forge](https://github.com/unclebob/swarm-forge)** ✓ Loads clean 🔧 R:⚫ M:🟠 — A simple tool for coordinating several AI agents. by unclebob *(4.1k ⭐)*
 - 🔌 🔷 **[call-me](https://github.com/ZeframLou/call-me)** 🤖 R:🔴 M:✅ — Minimal plugin that lets Claude Code call you on the phone. by ZeframLou *(2.7k ⭐)*
 - 🧩 🔷 **[kibitzsh/kibitz](https://github.com/kibitzsh/kibitz)** ▶ Runs 🤖 R:🟡 M:🟢 — Real-time decoded feed of AI agent actions — monitor multiple Claude Code & Codex sessions, see exactly what each agent is doing, and coordinate swarms efficiently by kibitzsh *(491 ⭐)*
 - 📚 🔶 **[RebuttalStudio](https://github.com/runtsang/RebuttalStudio)** ✓ Loads clean 🤖 R:🟢 M:🟢 — A rebuttal editor for researchers to craft high-quality academic rebuttals — so you can focus on what to say, not how to format it. by runtsang *(225 ⭐)*
