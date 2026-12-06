@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,000,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-06 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-06 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -1037,7 +1037,7 @@
 - 📚 🔷 **[rowboat](https://github.com/rowboatlabs/rowboat)** 🤖🧠 R:🟡 M:🟢 — Open-source AI coworker, with memory by rowboatlabs *(18.3k ⭐)*
 - 📚 🔷 **[Kun](https://github.com/KunAgent/Kun)** ✓ Loads clean 🤖🖱️🧠 R:🔴 M:🟢 — Local-first AI agent workspace for coding, writing, design, research, and automation — one runtime for desktop GUI and TUI. by KunAgent *(6.4k ⭐)*
 - 📦 ⭐ **[coldoutboundskills](https://github.com/growthenginenowoslawski/coldoutboundskills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Open-source Claude Code skills for cold email and outbound sales. Grade campaigns, export Prospeo searches, scrape Google Maps — all from Claude Code. by growthenginenowoslawski *(866 ⭐)*
-- 📚 🔷 **[nanochat](https://github.com/karpathy/nanochat)** ✓ Loads clean 🤖 R:🟢 M:🟢 — The best ChatGPT that $100 can buy. by karpathy *(61.1k ⭐)*
+- 📚 🔷 **[nanochat](https://github.com/karpathy/nanochat)** ✓ Loads clean 🤖 R:🟢 M:🟠 — The best ChatGPT that $100 can buy. by karpathy *(61.1k ⭐)*
 - 📦 🔷 **[getspecstory](https://github.com/specstoryai/getspecstory)** ✓ Loads clean 🤖🖱️🧠 R:🟡 M:🟢 — Install our local first extensions for your favorite AI IDE or Terminal Agent. Process your histories into reusable skills with Lore. Sync your conversations to the cloud. File issues and requests. by specstoryai *(1.4k ⭐)*
 - ⌨️ 🔷 **[agtx](https://github.com/fynnfluegge/agtx)** 🤖🧠 R:🔴 M:🟢 — 🏄🏼‍♂️ The blackboard for coding agents - multi-agent session-toolbox for claude code, cursor, codex, gemini by fynnfluegge *(1.8k ⭐)*
 - 📚 🔷 **[nex-crm/wuphf](https://github.com/najmuzzaman-mohammad/gawkbot)** ✓ Loads clean 🖱️🧠 R:🔴 M:🟢 — WUPHF is a collaborative office of AI employees who build and maintain their own knowledge base to never lose context for the tasks you give them. Supports Claude Code, Codex, OpenClaw and local LLMs via OpenCode. by najmuzzaman-mohammad *(1.6k ⭐)*
