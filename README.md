@@ -7,9 +7,9 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,100,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
+**1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,200,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-07 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-07 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 📦 🔷 **[pob4agents](https://github.com/exilemoulei/pob4agents)** 🤖🧠 R:🟡 M:🟢 — Path of Building for AI agents — import PoE builds via chat, run real PoB calcs, check PoEDB/Wiki, search trade & crafting. 专为 AI 打造的流放之路 PoB 工具 by exilemoulei *(280 ⭐)* — discovered Dec 7
-- 🔌 🔷 **[claude-code-filetree](https://github.com/data-goblin/claude-code-filetree)** 🤖🧠 R:🟡 M:🟢 — IDE-style file tree for Claude Code: a live pane that shows which files Claude reads and edits, with git status, diffs, content search, file previews and guarded paths, in the terminal and the Claude Desktop app. by data-goblin *(533 ⭐)* — discovered Dec 7
-- 📄 🔷 **[ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)** 🤖 R:🟡 M:🟢 — Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone. by scrolltide *(730 ⭐)* — discovered Dec 7
-- 📦 🔷 **[product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills)** 🤖 R:🟡 M:🟢 — Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and any SKILL.md agent. by Trystan-SA *(2.1k ⭐)* — discovered Dec 7
-- 📚 🔷 **[codex-host](https://github.com/BytePioneer-AI/codex-host)** 🤖🧠 R:🟡 M:🟢 — Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。 by BytePioneer-AI *(3.8k ⭐)* — discovered Dec 7
+- 🔗 ⭐ **[sculta](https://github.com/wrong-nebula/sculta)** 🤖🧠 R:🟡 M:🟢 — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server by wrong-nebula *(12.5k ⭐)* — discovered Dec 7
+- 🔗 🔷 **[omniget](https://github.com/tonhowtf/omniget)** 🤖 R:🟡 M:🟢 — The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux. by tonhowtf *(14.9k ⭐)* — discovered Dec 7
+- 🔗 🔷 **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** 🔧 R:🟡 M:🟢 — 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up. by Evil0ctal *(21.8k ⭐)* — discovered Dec 7
+- 📚 🔷 **[private-gpt](https://github.com/zylon-ai/private-gpt)** 🤖🧠 R:🟡 M:🟢 — Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server. by zylon-ai *(57.7k ⭐)* — discovered Dec 7
+- 📚 🔶 **[obsidian-filename-heading-sync](https://github.com/dvcrn/obsidian-filename-heading-sync)** 🤖🧠 R:🟡 M:🟢 — Obisdian.md plugin to keep the filename and the first header of the file in sync by dvcrn *(208 ⭐)* — discovered Dec 7
 
 ---
 
@@ -548,6 +548,7 @@
 - 🔗 🔷 **[ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs)** 🔧 R:🔴 M:🟢 — Headless IDA Pro MCP Server by blacktop *(920 ⭐)*
 - ⌨️ 🔷 **[air](https://github.com/air-verse/air)** 🧠 R:🟢 M:🟢 — ☁️ Live reload for Go apps by air-verse *(24.2k ⭐)*
 - 🔗 🔷 **[zotero-mcp](https://github.com/cookjohn/zotero-mcp)** 🤖 R:🟡 M:🟢 — Zotero MCP Plugin 是一个 Zotero 插件，通过 MCP协议实现 AI 助手与 Zotero深度集成。插件支持文献检索、元   数据管理、全文分析和智能问答等功能，让 Claude、ChatGPT 等 AI 工具能够直接访问和操作您的文献库。 Zotero MCP Plugin enables integration between AI assistants and Zotero through MCP.  by cookjohn *(1.3k ⭐)*
+- 🔌 🔷 **[claude-code-filetree](https://github.com/data-goblin/claude-code-filetree)** 🤖🧠 R:🟡 M:🟢 — IDE-style file tree for Claude Code: a live pane that shows which files Claude reads and edits, with git status, diffs, content search, file previews and guarded paths, in the terminal and the Claude Desktop app. by data-goblin *(533 ⭐)*
 - 📚 🔷 **[deepdetect](https://github.com/jolibrain/deepdetect)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Deep Learning Server and CLI for Torch and TensorRT by jolibrain *(2.5k ⭐)*
 - 📦 🔷 **[marketplace](https://github.com/aiskillstore/marketplace)** 🤖🧠 R:🟡 M:🟢 — Security-audited skills for Claude, Codex & Claude Code. One-click install, quality verified. by aiskillstore *(510 ⭐)*
 - 🔗 🔷 **[google-ads-mcp](https://github.com/googleads/google-ads-mcp)** 🔧 R:🟡 M:🟢 — An MCP server providing tools to query, create, and manage Google Ads account resources including campaigns, assets, and labels through the Google Ads API, with a propose-and-confirm safety workflow for all write operations and configurable tool namespaces. by googleads *(1.3k ⭐)*
@@ -1333,6 +1334,7 @@
 - 📄 🔷 **[illo-skill](https://github.com/tmchow/illo-skill)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — illo skill — an AI agent skill that turns ideas and articles into original print-style editorial illustrations, starring a recurring mascot. 30+ characters packs, with ability to create your own. by tmchow *(455 ⭐)*
 - 📚 🔶 **[openai/openai-cs-agents-demo](https://github.com/openai/openai-cs-agents-demo)** 🔧 R:🟢 M:🟠 — Demo of a customer service use case implemented with the OpenAI Agents SDK by openai *(6.6k ⭐)*
 - 📦 ⭐ **[sangrokjung/claude-forge](https://github.com/sangrokjung/claude-forge)** 🤖🧠 R:🔴 M:✅ — Supercharge Claude Code with 11 AI agents, 36 commands & 15 skills — the claude-code plugin framework inspired by oh-my-zsh. 6-layer security hooks included. 5-min install. by sangrokjung *(890 ⭐)*
+- 📄 🔷 **[ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)** 🤖 R:🟡 M:🟢 — Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone. by scrolltide *(730 ⭐)*
 - 📚 🔶 **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** 🔧 R:⚫ M:🟠 — AI agents running research on single-GPU nanochat training automatically by karpathy *(101.5k ⭐)*
 - 📚 🔷 **[example-scripts](https://github.com/numerai/example-scripts)** 🤖🧠 R:🟡 M:🟢 — A collection of scripts and notebooks to help you get started quickly. by numerai *(1.2k ⭐)*
 - 📦 🔷 **[code-abyss](https://github.com/telagod/code-abyss)** ▶ Runs 🤖🧠 R:🟡 M:✅ — Give your AI coding agent a personality. Composable persona + style + skills for Claude Code, Codex, Gemini CLI & OpenClaw. Ships Tech Persona Card v1.0 spec. by telagod *(245 ⭐)*
@@ -1839,6 +1841,7 @@
 - 📚 🔷 **[slashdocs](https://github.com/razorpay/slashdocs)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Give your agents the power to publish reviewable HTML documents. Self-hosted server + CLI + remote MCP; agents push, humans review with comments and versions. by razorpay *(431 ⭐)*
 - 📚 ⭐ **[pi-gui](https://github.com/minghinmatthewlam/pi-gui)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Electron GUI app for the pi coding agent runtime by minghinmatthewlam *(1.5k ⭐)*
 - 📦 🔷 **[ai-employees](https://github.com/markfulton/ai-employees)** 🤖🧠 R:🔴 M:🟢 — Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10 other harnesses. They drive your browser the way you do and improve every run. You own the files. by markfulton *(959 ⭐)*
+- 📚 🔷 **[codex-host](https://github.com/BytePioneer-AI/codex-host)** 🤖🧠 R:🟡 M:🟢 — Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。 by BytePioneer-AI *(3.8k ⭐)*
 - 📚 🔷 **[embabel-agent](https://github.com/embabel/embabel-agent)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/ by embabel *(4.6k ⭐)*
 - 🔗 ⭐ **[agent-call](https://github.com/XiyaoWang0519/agent-call)** 🖱️🧠 R:🟡 M:🟢 — Open-source MCP server for safe, stateful AI-agent phone calls with OpenAI Realtime and Twilio. by XiyaoWang0519 *(271 ⭐)*
 - 📚 ⭐ **[obsidian-mind](https://github.com/breferrari/obsidian-mind)** 🤖🧠 R:🔴 M:🟢 — A self-organizing Obsidian vault that gives AI coding agents persistent memory. by breferrari *(5.6k ⭐)*
@@ -1862,6 +1865,7 @@
 - 📚 🔷 **[cft0808/edict](https://github.com/cft0808/edict)** ✓ Loads clean 🔧 R:🔴 M:🟢 — 🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails by cft0808 *(17.2k ⭐)*
 - 🔗 🔷 **[oracle3-prediction-market-agent](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent)** 🤖🧠 R:🟡 M:🟢 — Oracle3: open-source trading engine and MCP server for prediction markets. Finds fee-adjusted no-arbitrage violations across related event contracts and trades them live on Kalshi, Polymarket and Solana, or on paper, under pre-trade risk limits. 13 MCP tools, JSON CLI, agent skills, 600+ tests. by YichengYang-Ethan *(575 ⭐)*
 - ⌨️ 🔷 **[foremerge](https://github.com/naw103/foremerge)** 🤖🖱️ R:🟡 M:🟢 — Catch intent conflicts before code conflicts. The open-source coordination protocol for coding agents, built above Git. by naw103 *(411 ⭐)*
+- 📦 🔷 **[pob4agents](https://github.com/exilemoulei/pob4agents)** 🤖🧠 R:🟡 M:🟢 — Path of Building for AI agents — import PoE builds via chat, run real PoB calcs, check PoEDB/Wiki, search trade & crafting. 专为 AI 打造的流放之路 PoB 工具 by exilemoulei *(280 ⭐)*
 - 📦 🔷 **[claude-skills](https://github.com/oaustegard/claude-skills)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — My collection of Claude skills by oaustegard *(429 ⭐)*
 - 📚 🔷 **[mindfs](https://github.com/a9gent/mindfs)** 🔧 R:🔴 M:🟢 — Access your personal AI agents and workstation data anywhere, anytime through MindFS. by a9gent *(1.9k ⭐)*
 - 📚 🔷 **[quantified-self](https://github.com/jimmykane/quantified-self)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Analyze your data from Garmin, Suunto, Coros to one centralized app by jimmykane *(240 ⭐)*
