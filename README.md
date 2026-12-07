@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,100,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-07 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-07 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 📄 🔶 **[goal-prompt-builder](https://github.com/win4r/goal-prompt-builder)** 🤖 R:🟡 M:🟢 — Build audit-friendly /goal prompts for OpenAI Codex by win4r *(233 ⭐)* — discovered Dec 7
-- 📄 🔷 **[PocketMen-with-you](https://github.com/six-nut/PocketMen-with-you)** 🤖🧠 R:🟡 M:🟢 — Create high-fidelity Codex companions from 2+ photos with local open-weight neural editing and no OpenAI API key. by six-nut *(294 ⭐)* — discovered Dec 7
-- 📦 🔷 **[operator-memory](https://github.com/aerovato/operator-memory)** 🤖 R:🟡 M:🟢 — The self-improving context engine for coding agents. by aerovato *(534 ⭐)* — discovered Dec 7
-- 📄 🔷 **[codex-autoresearch](https://github.com/leo-lilinxiao/codex-autoresearch)** 🤖 R:🟡 M:🟢 — Codex Autoresearch Skill — A self-directed iterative system for Codex that continuously cycles through: modify, verify, retain or discard, and repeat indefinitely. Inspired by Karpathy’s autoresearch concept. by leo-lilinxiao *(3.3k ⭐)* — discovered Dec 7
-- 📦 🔷 **[GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill)** 🤖 R:🟡 M:🟢 — GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing by wuyoscar *(6.3k ⭐)* — discovered Dec 7
+- 📦 🔷 **[pob4agents](https://github.com/exilemoulei/pob4agents)** 🤖🧠 R:🟡 M:🟢 — Path of Building for AI agents — import PoE builds via chat, run real PoB calcs, check PoEDB/Wiki, search trade & crafting. 专为 AI 打造的流放之路 PoB 工具 by exilemoulei *(280 ⭐)* — discovered Dec 7
+- 🔌 🔷 **[claude-code-filetree](https://github.com/data-goblin/claude-code-filetree)** 🤖🧠 R:🟡 M:🟢 — IDE-style file tree for Claude Code: a live pane that shows which files Claude reads and edits, with git status, diffs, content search, file previews and guarded paths, in the terminal and the Claude Desktop app. by data-goblin *(533 ⭐)* — discovered Dec 7
+- 📄 🔷 **[ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)** 🤖 R:🟡 M:🟢 — Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone. by scrolltide *(730 ⭐)* — discovered Dec 7
+- 📦 🔷 **[product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills)** 🤖 R:🟡 M:🟢 — Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and any SKILL.md agent. by Trystan-SA *(2.1k ⭐)* — discovered Dec 7
+- 📚 🔷 **[codex-host](https://github.com/BytePioneer-AI/codex-host)** 🤖🧠 R:🟡 M:🟢 — Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。 by BytePioneer-AI *(3.8k ⭐)* — discovered Dec 7
 
 ---
 
@@ -390,6 +390,7 @@
 - 📚 🔷 **[TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit. by TraderAlice *(7.6k ⭐)*
 - 📚 🔷 **[K9i-0/ccpocket](https://github.com/K9i-0/sozoro)** 🤖🧠 R:🔴 M:🟢 — Mobile client for Codex and Claude — control coding agents from your phone via WebSocket bridge by K9i-0 *(1.1k ⭐)*
 - ⌨️ ⭐ **[vinhnx/VTCode](https://github.com/vinhnx/VTCode)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — VT Code is an open-source coding agent with LLM-native code understanding and robust shell safety. Supports multiple LLM providers with automatic failover and efficient context management. by vinhnx *(928 ⭐)*
+- 🔗 ⭐ **[gflow-cli](https://github.com/ffroliva/gflow-cli)** 🤖🧠 R:🟡 M:🟢 — MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google. by ffroliva *(1.6k ⭐)*
 - 📚 🔷 **[google/adk-go](https://github.com/google/adk-go)** ✓ Loads clean 🤖 R:🟢 M:🟢 — An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. by google *(9.1k ⭐)*
 - 📚 🔷 **[algorithms](https://github.com/williamfiset/algorithms)** ✓ Loads clean 🤖 R:🟢 M:🟢 — A collection of algorithms and data structures by williamfiset *(18.9k ⭐)*
 - 🔌 ⭐ **[claude-dashboard](https://github.com/uppinote20/claude-dashboard)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Comprehensive status line plugin for Claude Code with context usage, API rate limits, and cost tracking by uppinote20 *(591 ⭐)*
@@ -482,6 +483,7 @@
 - 📦 ⭐ **[dotnet-skills](https://github.com/Aaronontheweb/dotnet-skills)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Claude Code skills and sub-agents for .NET Developers by Aaronontheweb *(1.3k ⭐)*
 - 📚 🔷 **[genkit](https://github.com/genkit-ai/genkit)** 🤖 R:🟢 M:🟢 — Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google by genkit-ai *(6.7k ⭐)*
 - ⌨️ ⭐ **[greyhaven-ai/autocontext](https://github.com/greyhaven-ai/autocontext)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task by greyhaven-ai *(1.3k ⭐)*
+- 📦 🔷 **[GPT-Image2-Skill](https://github.com/wuyoscar/GPT-Image2-Skill)** 🤖 R:🟡 M:🟢 — GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing by wuyoscar *(6.3k ⭐)*
 - 📦 🔷 **[agent-skills](https://github.com/firebase/agent-skills)** 🤖🧠 R:🟢 M:🟢 — Agent Skills for Firebase by firebase *(537 ⭐)*
 - 📚 ⭐ **[vexa](https://github.com/Vexa-ai/vexa)** 🤖🧠 R:🟡 M:🟢 — Open-source meeting transcription API for Google Meet, Microsoft Teams & Zoom. Auto-join bots, real-time WebSocket transcripts, MCP server for AI agents. Self-host or use hosted SaaS. by Vexa-ai *(3.1k ⭐)*
 - 📚 🔷 **[MCP-Nest](https://github.com/rekog-labs/MCP-Nest)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A NestJS module to effortlessly create Model Context Protocol (MCP) servers for exposing AI tools, resources, and prompts. by rekog-labs *(736 ⭐)*
@@ -664,6 +666,7 @@
 - 📚 🔷 **[M365-Copilot2API](https://github.com/HEXUXIU/M365-Copilot2API)** ✓ Loads clean 🔧 R:🔴 M:🟢 — Microsoft 365 Copilot → OpenAI / Anthropic 兼容 API 网关。 by HEXUXIU *(640 ⭐)*
 - 📚 🔷 **[dataframely](https://github.com/Quantco/dataframely)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — A declarative, 🐻‍❄️-native data frame validation library. by Quantco *(630 ⭐)*
 - 📚 🔷 **[indicator](https://github.com/cinar/indicator)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Indicator Go delivers a rich set of technical analysis indicators, customizable strategies, and a powerful backtesting framework. No dependencies, just pure simplicity. ✨ See how! 👀 by cinar *(1.9k ⭐)*
+- 📄 🔷 **[PocketMen-with-you](https://github.com/six-nut/PocketMen-with-you)** 🤖🧠 R:🟡 M:🟢 — Create high-fidelity Codex companions from 2+ photos with local open-weight neural editing and no OpenAI API key. by six-nut *(294 ⭐)*
 - 📚 🔷 **[paid-memberships-pro](https://github.com/strangerstudios/paid-memberships-pro)** 🔧 R:🟢 M:🟢 — The Trusted Membership Platform That Grows with You: Restrict access to content and charge recurring subscriptions using Stripe, PayPal, and more. Fully open source. 100% GPL. by strangerstudios *(533 ⭐)*
 - 🔗 🔷 **[mcp-google-map](https://github.com/cablate/mcp-google-map)** 🤖 R:🟡 M:🟢 — 18 Google Maps tools and 3 Agent Skills for place search, routes, travel planning, and local SEO—via MCP or standalone CLI. by cablate *(508 ⭐)*
 - 🔌 ⭐ **[claude-stt](https://github.com/jarrodwatts/claude-stt)** ▶ Runs 🤖 R:🟡 M:🟠 — Speech-to-text input for Claude Code with live streaming dictation by jarrodwatts *(363 ⭐)*
@@ -1359,6 +1362,7 @@
 - 📦 🔷 **[zhu1090093659/spec_driven_develop](https://github.com/zhu1090093659/spec_driven_develop)** ✓ Loads clean 🤖🧠 R:🟡 M:✅ — Spec-driven development workflow for AI coding agents: architecture-first planning, task decomposition, GitHub Issue/PR tracking, Deep Discuss, and adaptive control for Claude Code, Codex, Cursor, and other Markdown-capable agents. by zhu1090093659 *(991 ⭐)*
 - 📦 🔷 **[MixtapeTools](https://github.com/scunning1975/MixtapeTools)** 🤖 R:🟡 M:🟠 — Tools for coding, teaching, and presentations with AI assistance by scunning1975 *(496 ⭐)*
 - 📄 🔷 **[md2html](https://github.com/haidang1810/md2html)** ✓ Loads clean 🤖 R:🟢 M:✅ — Your AI writes docs — md2html turns them into pages people actually read. A portable skill for Claude Code / Codex / Antigravity that converts long-form Markdown (plans, specs, system designs, RFCs, runbooks, postmortems, brainstorms) into self-contained HTML with Mermaid, timelines, callouts, TOC. Multi-language. by haidang1810 *(423 ⭐)*
+- 📄 🔶 **[goal-prompt-builder](https://github.com/win4r/goal-prompt-builder)** 🤖 R:🟡 M:🟢 — Build audit-friendly /goal prompts for OpenAI Codex by win4r *(233 ⭐)*
 - 📦 🔷 **[brand-docs](https://github.com/ferdinandobons/brand-docs)** ✓ Loads clean 🤖 R:🟢 M:✅ — BrandDocs is a set of agent skills that learn your existing Word, PowerPoint and Excel templates and generate new on-brand documents from them. Unlike generic AI document generators, it preserves brand, structure, styles and formulas by construction. Built for Claude Code, Codex and compatible AI agents. by ferdinandobons *(313 ⭐)*
 - ⌨️ 🔷 **[tanbiralam/claude-code](https://github.com/tanbiralam/claude-code)** 🤖 R:⚫ M:🟠 — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands. All original source code is the property of Anthropic. by tanbiralam *(2.4k ⭐)*
 - 📦 🔶 **[ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills)** ✓ Loads clean 🤖🖱️ R:🟢 M:🟠 — A collection of AI agent skills focused on resume optimization, job applications, and career development. Built for job seekers, career changers, and professionals who want Claude Code to help with resume writing, ATS optimization, interview prep, and strategic job search. by Paramchoudhary *(3.5k ⭐)*
@@ -1851,6 +1855,7 @@
 - 📚 🔷 **[EmbodiChain](https://github.com/DexForce/EmbodiChain)** 🤖🧠 R:🔴 M:🟢 — An end-to-end, GPU-accelerated, and modular platform for building generalized Embodied Intelligence. by DexForce *(244 ⭐)*
 - 🔗 🔷 **[dsh-baton](https://github.com/JialaoLiu/dsh-baton)** 🔧 R:🟡 M:🟢 — Pass the baton from Claude Code or Codex to a local DeepSeek Harness. An MCP server that hands off tasks and brings the result back. by JialaoLiu *(284 ⭐)*
 - 🔗 🔷 **[gram](https://github.com/speakeasy-api/gram)** 🤖🖱️🧠 R:🟢 M:🟢 — The AI control plane for every agent in your enterprise, built around an enterprise-grade MCP gateway. Give each team one governed path to its MCP servers, provisioned by role from the IdP you already run, with security policy enforced on every action. by speakeasy-api *(283 ⭐)*
+- 📄 🔷 **[codex-autoresearch](https://github.com/leo-lilinxiao/codex-autoresearch)** 🤖 R:🟡 M:🟢 — Codex Autoresearch Skill — A self-directed iterative system for Codex that continuously cycles through: modify, verify, retain or discard, and repeat indefinitely. Inspired by Karpathy’s autoresearch concept. by leo-lilinxiao *(3.3k ⭐)*
 - ⌨️ ⭐ **[aiblueprint](https://github.com/Melvynx/aiblueprint)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — AIBlueprint CLI for setting up Claude Code configurations by Melvynx *(270 ⭐)*
 - 📚 🔷 **[AI-Gateway](https://github.com/Azure-Samples/AI-Gateway)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft Foundry 🚀 by Azure-Samples *(1k ⭐)*
 - ⌨️ 🔷 **[GitBot](https://github.com/gitbot-hq/GitBot)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Create reusable bots powered by Claude Code, Codex, or OpenCode. Run them locally across your repositories with persistent threads and permissions you control. by gitbot-hq *(248 ⭐)*
@@ -1866,6 +1871,7 @@
 - 📚 🔷 **[llm-d-router](https://github.com/llm-d/llm-d-router)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — llm-d Router: The intelligent entry point for inference requests by llm-d *(503 ⭐)*
 - 🔗 🔷 **[mcp](https://github.com/BrowserMCP/mcp)** ▶ Runs 🧠 R:🔴 M:🟢 — Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser by BrowserMCP *(7.5k ⭐)*
 - 📚 🔷 **[solon-ai](https://github.com/opensolon/solon-ai)** 🤖 R:🟡 M:🟢 — Java AI application development framework (supports LLM-tool,skill; RAG; MCP; Agent-ReAct,Team-Agent). Compatible with java8 ~ java26. It can also be embedded in SpringBoot, jFinal, Vert.x, Quarkus, and other frameworks. by opensolon *(476 ⭐)*
+- 📦 🔷 **[operator-memory](https://github.com/aerovato/operator-memory)** 🤖 R:🟡 M:🟢 — The self-improving context engine for coding agents. by aerovato *(534 ⭐)*
 - 📦 🔷 **[pentest-agents](https://github.com/H-mmer/pentest-agents)** 🤖🖱️🧠 R:⚫ M:🟠 — Bug bounty agent framework for Claude Code, Codex, Gemini, Cursor, Windsurf, Copilot, and OpenClaw — 48 agents, 26 commands, 19 CLI tools, 2 MCP servers, autonomous hunt loops, exploit chain builder. by H-mmer *(1.4k ⭐)*
 - 📦 🔷 **[ASPIRE](https://github.com/NVlabs/ASPIRE)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — ASPIRE: Agentic /Skills Discovery for Robotics by NVlabs *(1.1k ⭐)*
 - ⌨️ 🔶 **[copilot-cli](https://github.com/github/copilot-cli)** ✓ Loads clean 🔧 R:🟡 M:🟢 — GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. by github *(11.5k ⭐)*
