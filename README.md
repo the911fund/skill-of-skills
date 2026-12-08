@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,200,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-08 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-08 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -1308,7 +1308,6 @@
 - 📚 🔷 **[delibae/claude-prism](https://github.com/delibae/claude-prism)** ✓ Loads clean 🔧 R:🟡 M:🟢 — An offline-first scientific writing workspace powered by Claude. LaTeX + Python + 100+ scientific skills all running locally. by delibae *(1.9k ⭐)*
 - ⌨️ 🔷 **[pilot-shell](https://github.com/maxritter/qualitylayer)** ✓ Loads clean 🤖 R:⚫ M:🟢 — How real engineers run Claude Code and Codex: spec-driven planning, enforced TDD, persistent memory, and quality enforcement on all levels. Make your agents production-ready. by maxritter *(2.2k ⭐)*
 - 📚 🔷 **[Amagine3D](https://github.com/amagine-ai/Amagine3D)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Amagine3D: From hardware requirements to editable 3D designs by amagine-ai *(6k ⭐)*
-- 📚 🔷 **[open-lovable](https://github.com/firecrawl/open-lovable)** 🖱️ R:🔴 M:🟢 — 🔥 Clone and recreate any website as a modern React app in seconds by firecrawl *(29k ⭐)*
 - 📚 ⭐ **[claude-code](https://github.com/timothywarner-org/claude-code)** 🤖🧠 R:🟡 M:🟠 — Claude Code and Large-Context Reasoning (O'Reilly Live Learning) by timothywarner-org *(224 ⭐)*
 - 📚 🔷 **[liferay-portal](https://github.com/liferay/liferay-portal)** 🤖 R:🔴 M:🟢 — Source code for Liferay DXP, a Java-based digital experience platform. Supports building from source with Ant and Gradle, deploying OSGi modules, and running a Tomcat application server with Liferay DXP. by liferay *(2.3k ⭐)*
 - 📚 🔷 **[CADAM](https://github.com/Adam-CAD/CADAM)** ✓ Loads clean 🖱️ R:🟢 M:🟢 — CADAM is the open source text-to-CAD web application by Adam-CAD *(5.5k ⭐)*
@@ -1324,6 +1323,7 @@
 - 📦 🔷 **[research-writing-skill](https://github.com/Norman-bury/research-writing-skill)** ✓ Loads clean 🤖🧠 R:🟡 M:🟠 — 科研写作助手 (Research Writing Assistant) by Norman-bury *(3.8k ⭐)*
 - 📚 🔷 **[penso/arbor](https://github.com/penso/arbor)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Run agentic coding workflows in a fully native desktop app for Git worktrees, terminals, and diffs. by penso *(848 ⭐)*
 - ⌨️ 🔷 **[bruin-data/dac](https://github.com/bruin-data/dac)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — DaC is a dashboard-as-code tool. Build interactive dashboards using YAML and JSX. Built-in semantic layer. Get your agents to build standardized, reviewable dashboards. by bruin-data *(808 ⭐)*
+- 📚 🔷 **[open-lovable](https://github.com/firecrawl/open-lovable)** 🖱️ R:🔴 M:🟢 — 🔥 Clone and recreate any website as a modern React app in seconds by firecrawl *(29k ⭐)*
 - 📚 🔷 **[mvp-boilerplate](https://github.com/devtodollars/mvp-boilerplate)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A mobile and/or web boilerplate that covers all your MVP needs by devtodollars *(996 ⭐)*
 - 📚 🔷 **[aily-blockly](https://github.com/ailyProject/aily-blockly)** ✓ Loads clean 🤖 R:🔴 M:🟢 — AI IDE for hardware development, support Arduino, MicroPython, ESP32, STM32, RP2040, Nrf5x... by ailyProject *(3.9k ⭐)*
 - 📚 🔷 **[1Panel-Appstore](https://github.com/arch3rPro/1Panel-Appstore)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — 1Panel-第三方应用商店(运维监控、免费大模型API、Nas工具、容器管理) by arch3rPro *(241 ⭐)*
@@ -1442,7 +1442,6 @@
 - ⌨️ 🔷 **[react-doctor](https://github.com/millionco/react-doctor)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Let coding agents diagnose and fix your React code by millionco *(15.3k ⭐)*
 - 📚 🔷 **[quemsah/awesome-claude-plugins](https://github.com/quemsah/awesome-claude-plugins)** 🤖 R:🟡 M:🟢 — Automated collection of Claude Code plugin adoption metrics across GitHub repositories using n8n workflows by quemsah *(1.8k ⭐)*
 - 📚 ⭐ **[moltis](https://github.com/moltis-org/moltis)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — A Rust-native claw you can trust. One binary — sandboxed, secure, auditable. Voice, memory, MCP tools, and multi-channel access built-in. by moltis-org *(3k ⭐)*
-- 📦 🔷 **[pua](https://github.com/tanweai/pua)** 🤖 R:⚫ M:🟢 — 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement. by tanweai *(20k ⭐)*
 - 📦 ⭐ **[accessibility-agents](https://github.com/Community-Access/accessibility-agents)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Accessibility review agents for Claude Code, GitHub Copilot, and Claude Desktop. Eleven specialists that enforce WCAG 2.2 AA compliance so AI coding tools stop generating inaccessible code. by Community-Access *(467 ⭐)*
 - 📚 🔷 **[Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering)** ✓ Loads clean 🔧 R:🟢 M:🟢 — This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc by promptslab *(6.5k ⭐)*
 - 📚 🔷 **[heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills)** 🔧 R:🟢 M:🟢 — Tutorials, Guides and Agent Skills Directories by heilcheng *(6.5k ⭐)*
@@ -1455,6 +1454,7 @@
 - 📚 🔷 **[agenta](https://github.com/Agenta-AI/agenta)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Agenta is a workspace where you and your team build agents and automations. by Agenta-AI *(5k ⭐)*
 - ⌨️ 🔷 **[deepsec](https://github.com/vercel-labs/deepsec)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents by vercel-labs *(8.7k ⭐)*
 - 🔄 ⭐ **[claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A ready-to-fork Claude Code template for academics using LaTeX/Beamer + R. Multi-agent review, quality gates, adversarial QA, and replication protocols. by pedrohcgs *(1.8k ⭐)*
+- 📦 🔷 **[pua](https://github.com/tanweai/pua)** 🤖 R:⚫ M:✅ — 你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。  一个agent使用的高能动性的skill。  Your AI has been placed on a PIP. 30 days to show improvement. by tanweai *(20k ⭐)*
 - 📚 🔷 **[ikaijua/Awesome-AITools](https://github.com/ikaijua/Awesome-AITools)** ✓ Loads clean 🧠 R:🟢 M:🟢 — Collection of AI-related utilities. Welcome to submit pull requests /收藏AI相关的实用工具，欢迎提交pull requests by ikaijua *(6.4k ⭐)*
 - ⌨️ 🔷 **[scanaislop/aislop](https://github.com/scanaislop/aislop)** ▶ Runs 🧠 R:🟡 M:🟢 — Catch the slop AI coding agents leave in your code: narrative comments, swallowed exceptions, as-any casts, dead code, oversized functions. 50+ rules across 7 languages (TypeScript, JavaScript, Python, Go, Rust, Ruby, PHP). Sub-second, deterministic, no LLM at runtime. MIT-licensed. by scanaislop *(815 ⭐)*
 - 📚 ⭐ **[pr-af](https://github.com/Agent-Field/pr-af)** ▶ Runs 🔧 R:🟡 M:🟢 — #1 open-source code reviewer on Code-Review-Bench by Agent-Field *(675 ⭐)*
