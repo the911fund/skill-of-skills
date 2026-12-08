@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,200,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-08 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-08 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📦 🔷 **[Gravitas](https://github.com/udaysharmadev/Gravitas)** 🤖🧠 R:🟡 M:🟢 — Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence. by udaysharmadev *(1.2k ⭐)* — discovered Dec 8
 - 🔗 ⭐ **[sculta](https://github.com/wrong-nebula/sculta)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server by wrong-nebula *(12.9k ⭐)* — discovered Dec 7
 - 🔗 🔷 **[omniget](https://github.com/tonhowtf/omniget)** ▶ Runs 🤖 R:🟡 M:🟢 — The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux. by tonhowtf *(14.9k ⭐)* — discovered Dec 7
 - 🔗 🔷 **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** 🔧 R:🟡 M:🟢 — 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up. by Evil0ctal *(21.8k ⭐)* — discovered Dec 7
 - 📚 🔷 **[private-gpt](https://github.com/zylon-ai/private-gpt)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server. by zylon-ai *(57.7k ⭐)* — discovered Dec 7
-- 📚 🔶 **[obsidian-filename-heading-sync](https://github.com/dvcrn/obsidian-filename-heading-sync)** 🤖🧠 R:🟡 M:🟢 — Obisdian.md plugin to keep the filename and the first header of the file in sync by dvcrn *(208 ⭐)* — discovered Dec 7
 
 ---
 
