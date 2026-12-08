@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,200,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-08 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-08 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -143,7 +143,7 @@
 - 📚 ⭐ **[claude-howto](https://github.com/luongnv89/claude-howto)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value. by luongnv89 *(47.9k ⭐)*
 - 📦 🔷 **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Taste-Skill - gives your AI good taste. stops the AI from generating boring, generic slop  by Leonxlnx *(126.9k ⭐)*
 - 📚 ⭐ **[ragflow](https://github.com/infiniflow/ragflow)** 🤖🧠 R:🟡 M:🟢 — RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs by infiniflow *(95.3k ⭐)*
-- 📚 ⭐ **[BerriAI/litellm](https://github.com/BerriAI/litellm)** 🤖🧠 R:🟡 M:🟢 — Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] by BerriAI *(64.7k ⭐)*
+- 📚 ⭐ **[BerriAI/litellm](https://github.com/BerriAI/litellm)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] by BerriAI *(64.7k ⭐)*
 - ⌨️ ⭐ **[cli-printing-press](https://github.com/mvanhorn/cli-printing-press)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI — designed for AI agents first, with SQLite sync, offline search, and compound insight commands. by mvanhorn *(5.1k ⭐)*
 - 📚 🔷 **[typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)** ✓ Loads clean 🤖 R:🟢 M:🟢 — The official TypeScript SDK for Model Context Protocol servers and clients by modelcontextprotocol *(13.9k ⭐)*
 - 🔗 ⭐ **[comfyui-mcp](https://github.com/artokun/comfyui-mcp)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — The local-first, agent-native control plane for ComfyUI — MCP server + Claude Code plugin. 108 tools, 29 AI skills (Flux · WAN · LT2.3 · Qwen · Ideogram4 · Krea2). Author & run workflows, edit your live graph in natural language, manage models & custom nodes. Local, LAN, VPS, or Comfy Cloud. by artokun *(986 ⭐)*
@@ -1009,7 +1009,7 @@
 
 - ⌨️ 🔷 **[skills](https://github.com/vercel-labs/skills)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — The open agent skills tool - npx skills by vercel-labs *(42.7k ⭐)*
 - 🔌 🔷 **[knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins)** 🤖🧠 R:🟢 M:🟢 — Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork by anthropics *(37.7k ⭐)*
-- 🔌 ⭐ **[claude-mem](https://github.com/thedotmack/claude-mem)** 🤖 R:🔴 M:🟢 — A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions. by thedotmack *(122.2k ⭐)*
+- 🔌 ⭐ **[claude-mem](https://github.com/thedotmack/claude-mem)** ▶ Runs 🤖 R:🔴 M:🟢 — A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions. by thedotmack *(122.2k ⭐)*
 - 📄 ⭐ **[santifer/career-ops](https://github.com/career-ops-hq/career-ops)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing. by career-ops-hq *(87.2k ⭐)*
 - ⌨️ ⭐ **[oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more. by Yeachan-Heo *(33.9k ⭐)*
 - 📚 ⭐ **[paperclip](https://github.com/paperclipai/paperclip)** 🤖🧠 R:🟡 M:🟢 — The open-source app everyone uses to manage agents at work by paperclipai *(120.3k ⭐)*
