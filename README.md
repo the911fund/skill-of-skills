@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,300,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-09 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-09 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -136,7 +136,7 @@
 - 📄 ⭐ **[browser-use/browser-harness](https://github.com/browser-use/browser-harness)** ▶ Runs 🤖 R:🔴 M:🟢 — Browser Harness | Self-healing harness that enables LLMs to complete any task. by browser-use *(19.4k ⭐)*
 - 🔗 ⭐ **[gflow-cli](https://github.com/ffroliva/gflow-cli)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google. by ffroliva *(1.8k ⭐)*
 - 🔗 ⭐ **[context-mode](https://github.com/mksglu/context-mode)** 🤖🧠 R:🟡 M:🟢 — Privacy-first. MCP is the protocol for tool access. We're the virtualization layer for context. by mksglu *(35.2k ⭐)*
-- 📚 ⭐ **[ragflow](https://github.com/infiniflow/ragflow)** 🤖🧠 R:🟡 M:🟢 — RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs by infiniflow *(95.3k ⭐)*
+- 📚 ⭐ **[ragflow](https://github.com/infiniflow/ragflow)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs by infiniflow *(95.3k ⭐)*
 - 📚 🔷 **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Use claude-code for free in the terminal, VSCode extension or discord like OpenClaw (voice supported) by Alishahryar1 *(78.3k ⭐)*
 - 🔗 🔷 **[mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** 🔧 R:🟡 M:🟢 — Community plugin to control Blender 3D with any LLM of your choice by ahujasid *(38k ⭐)*
 - 📚 ⭐ **[BerriAI/litellm](https://github.com/BerriAI/litellm)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] by BerriAI *(64.8k ⭐)*
@@ -585,7 +585,7 @@
 - 📚 🔷 **[QVerisAI](https://github.com/QVerisAI/qveris-agent-toolkit)** ▶ Runs 🤖 R:🟡 M:🟢 — Official QVeris capability routing network for AI agents — discover, inspect, and call real-world tools and data through one unified interface. by QVerisAI *(264 ⭐)*
 - 📚 🔷 **[mcpfusion](https://github.com/vinkius-labs/mcpfusion)** ▶ Runs 🤖 R:🟡 M:🟢 — MCP Fusion - The TypeScript framework for secure MCP servers. by vinkius-labs *(255 ⭐)*
 - 📚 🔷 **[AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2)** 🔧 R:⚫ M:🟠 — The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search by SakanaAI *(7.6k ⭐)*
-- 📄 ⭐ **[notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base. by PleasePrompto *(7.8k ⭐)*
+- 📄 ⭐ **[notebooklm-skill](https://github.com/PleasePrompto/notebooklm-skill)** ✓ Loads clean 🤖 R:🔴 M:✅ — Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base. by PleasePrompto *(7.8k ⭐)*
 - 🔗 🔷 **[anki-mcp-server](https://github.com/nailuoGG/anki-mcp-server)** ▶ Runs 🤖 R:🟢 M:🟢 — MCP server for Anki via AnkiConnect by nailuoGG *(258 ⭐)*
 - 📚 🔷 **[Mirror](https://github.com/MirrorNetworking/Mirror)** 🔧 R:🟢 M:🟢 — #1 Open Source Unity Networking Library by MirrorNetworking *(6.4k ⭐)*
 - 🔗 🔶 **[x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server)** ✓ Loads clean 🤖 R:🔴 M:🟢 — x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros by duty1g *(3k ⭐)*
@@ -655,7 +655,7 @@
 - ⌨️ 🔷 **[spotatui](https://github.com/LargeModGames/spotatui)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — A fast, standalone terminal music player in Rust: native Spotify streaming plus local, Subsonic, radio, Qobuz and Youtube sources by LargeModGames *(1.9k ⭐)*
 - 📚 🔷 **[amp.dev](https://github.com/ampproject/amp.dev)** ✓ Loads clean 🔧 R:🟢 M:🟢 — The AMP Project Website. by ampproject *(602 ⭐)*
 - 📚 🔷 **[memvid/memvid](https://github.com/memvid/memvid)** 🤖 R:🟡 M:✅ — Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory. by memvid *(17.5k ⭐)*
-- 📄 ⭐ **[google-ai-mode-skill](https://github.com/PleasePrompto/google-ai-mode-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill for free Google AI Mode search with citations. Zero-config setup, persistent browser profile, query optimization. Token-efficient web research. by PleasePrompto *(294 ⭐)*
+- 📄 ⭐ **[google-ai-mode-skill](https://github.com/PleasePrompto/google-ai-mode-skill)** ✓ Loads clean 🤖 R:🟡 M:✅ — Claude Code skill for free Google AI Mode search with citations. Zero-config setup, persistent browser profile, query optimization. Token-efficient web research. by PleasePrompto *(294 ⭐)*
 - 📦 🔷 **[dotai](https://github.com/udecode/ustack)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Context manager for all agents by udecode *(1.2k ⭐)*
 - 📄 🔶 **[twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill)** 🤖 R:🟢 M:🟢 — SwiftUI agent skill for Claude Code, Codex, and other AI tools. by twostraws *(6.7k ⭐)*
 - 📚 🔷 **[drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient)** 🤖🧠 R:🟢 M:🟠 — One CLAUDE.md file. Keeps Claude responses terse. Reduces output verbosity on heavy workflows. Drop-in, no code changes. by drona23 *(6.3k ⭐)*
