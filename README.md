@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,300,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-09 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-09 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📚 🔷 **[dontbemichael](https://github.com/agentvivekkumar/dontbemichael)** 🤖🧠 R:🟡 M:🟢 — A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents by agentvivekkumar *(1.1k ⭐)* — discovered Dec 9
+- 📚 🔷 **[monid](https://github.com/monid-ai/monid)** 🤖 R:🟡 M:🟢 — Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 by monid-ai *(6.8k ⭐)* — discovered Dec 9
+- 📚  **[ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** 🤖 R:🟢 M:🟢 — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. by XiaomingX *(9.3k ⭐)* — discovered Dec 9
 - 📦 🔷 **[Gravitas](https://github.com/udaysharmadev/Gravitas)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence. by udaysharmadev *(1.2k ⭐)* — discovered Dec 8
 - 🔗 ⭐ **[sculta](https://github.com/wrong-nebula/sculta)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server by wrong-nebula *(14.1k ⭐)* — discovered Dec 7
-- 🔗 🔷 **[omniget](https://github.com/tonhowtf/omniget)** ▶ Runs 🤖 R:🟡 M:🟢 — The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux. by tonhowtf *(14.9k ⭐)* — discovered Dec 7
-- 🔗 🔷 **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** 🔧 R:🟡 M:🟢 — 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up. by Evil0ctal *(21.8k ⭐)* — discovered Dec 7
-- 📚 🔷 **[private-gpt](https://github.com/zylon-ai/private-gpt)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server. by zylon-ai *(57.7k ⭐)* — discovered Dec 7
 
 ---
 
@@ -237,6 +237,7 @@
 - 📚 🔷 **[csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk)** ✓ Loads clean 🤖 R:🟢 M:🟢 — The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft. by modelcontextprotocol *(4.7k ⭐)*
 - 📚 ⭐ **[yvgude/lean-ctx](https://github.com/yvgude/lean-ctx)** ▶ Runs 🤖🖱️🧠🏄📟 R:🟡 M:🟢 — Control what your AI can see. LeanCTX (Lean Context) is the context intelligence layer for AI agents — one local Rust binary that decides what they read, remembers what they learn, guards what they touch, and proves what they save. 60–90% fewer tokens as the receipt. 76 MCP tools, 30+ agents, local-first. by yvgude *(4k ⭐)*
 - 🔗 🔷 **[engram](https://github.com/Gentleman-Programming/engram)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI. by Gentleman-Programming *(8.5k ⭐)*
+- 📚 🔷 **[private-gpt](https://github.com/zylon-ai/private-gpt)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server. by zylon-ai *(57.7k ⭐)*
 - ⌨️ 🔷 **[zlib](https://github.com/heartleo/zlib)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A command-line tool for Z-Library. Search, download, send to Kindle, and integrate with AI agents. by heartleo *(5.5k ⭐)*
 - 🔗 ⭐ **[homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp)** 🤖🧠 R:🔴 M:🟢 — The Unofficial and Awesome Home Assistant MCP Server by homeassistant-ai *(8.4k ⭐)*
 - 📚 🔷 **[crawl4ai](https://github.com/unclecode/crawl4ai)** 🤖 R:🟡 M:🟢 — 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP8KfhDhyN by unclecode *(88.7k ⭐)*
@@ -282,6 +283,7 @@
 - 📚 🔷 **[github/copilot-sdk](https://github.com/microsoft/copilot-sdk)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Multi-platform SDK for integrating GitHub Copilot Agent into apps and services by microsoft *(10.8k ⭐)*
 - ⌨️ 🔷 **[ansible/ansible](https://github.com/ansible/ansible)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com. by ansible *(71.8k ⭐)*
 - 📚 ⭐ **[cloudflare/agents](https://github.com/cloudflare/agents)** 🧠 R:🟡 M:🟢 — Build and deploy AI Agents on Cloudflare  by cloudflare *(6.3k ⭐)*
+- 🔗 🔷 **[omniget](https://github.com/tonhowtf/omniget)** ▶ Runs 🤖 R:🟡 M:🟢 — The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux. by tonhowtf *(14.9k ⭐)*
 - 📚 🔷 **[mcp-use](https://github.com/mcp-use/mcp-use)** ✓ Loads clean 🤖 R:🟡 M:🟢 — mcp-use is the easiest way to interact with mcp servers with custom agents by mcp-use *(11.1k ⭐)*
 - 🧩 ⭐ **[pi-claude-bridge](https://github.com/elidickinson/pi-claude-bridge)** ✓ Loads clean 🧠 R:🟡 M:🟢 — Claude Code inference provider for Pi. Allows the use of Claude Code of Pro/Max subscriptions from pi.dev. by elidickinson *(884 ⭐)*
 - 🔗 🔷 **[design-extract](https://github.com/Manavarya09/design-extract)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+. by Manavarya09 *(5.3k ⭐)*
@@ -323,6 +325,7 @@
 - ⌨️ ⭐ **[free-coding-models](https://github.com/vava-nessa/free-coding-models)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time by vava-nessa *(3k ⭐)*
 - 📦 🔷 **[samber/cc-skills-golang](https://github.com/samber/cc-skills-golang)** 🤖 R:🟢 M:🟢 — 🧑‍🎨 A collection of Golang agentic skills that works by samber *(4.1k ⭐)*
 - 🔗 ⭐ **[pgedge-postgres-mcp](https://github.com/pgEdge/pgedge-postgres-mcp)** 🤖 R:🟡 M:🟢 — pgEdge MCP Server.  A PostgreSQL MCP server with a Natural Language Agent CLI and Web UI. by pgEdge *(253 ⭐)*
+- 🔗 🔷 **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** 🔧 R:🟡 M:🟢 — 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up. by Evil0ctal *(21.8k ⭐)*
 - ⌨️ ⭐ **[little-coder](https://github.com/itayinbarr/little-coder)** ▶ Runs 🧠 R:🟡 M:🟢 — A harness optimized to smaller LLMs by itayinbarr *(2.8k ⭐)*
 - ⌨️ 🔷 **[kimi-code](https://github.com/MoonshotAI/kimi-code)** 🤖🧠 R:🔴 M:🟢 — Kimi Code CLI  —  The Starting Point for Next-Gen Agents by MoonshotAI *(8.4k ⭐)*
 - 📚 🔷 **[LMCache/LMCache](https://github.com/LMCache/LMCache)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — LMCache: Supercharge Your LLM with the Fastest KV Cache Layer by LMCache *(12.6k ⭐)*
