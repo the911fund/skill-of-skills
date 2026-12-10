@@ -9,7 +9,7 @@
 
 **1,700+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,300,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-10 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-10 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📚 🔷 **[bex](https://github.com/bex-co/bex)** 🤖🧠 R:🟡 M:🟢 — The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. by bex-co *(1.9k ⭐)* — discovered Dec 10
 - 📚 🔷 **[dontbemichael](https://github.com/agentvivekkumar/dontbemichael)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — A local multi-agent harness that works with your existing Claude Code subscription, allows you to run an office of agents by agentvivekkumar *(1.2k ⭐)* — discovered Dec 9
 - 📚 🔷 **[monid](https://github.com/monid-ai/monid)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 by monid-ai *(6.9k ⭐)* — discovered Dec 9
 - 📚  **[ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** 🤖 R:🟢 M:🟢 — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. by XiaomingX *(9.9k ⭐)* — discovered Dec 9
 - 📦 🔷 **[Gravitas](https://github.com/udaysharmadev/Gravitas)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence. by udaysharmadev *(1.2k ⭐)* — discovered Dec 8
-- 🔗 ⭐ **[sculta](https://github.com/wrong-nebula/sculta)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server by wrong-nebula *(16.1k ⭐)* — discovered Dec 7
 
 ---
 
@@ -111,6 +111,7 @@
 - 📚 🔷 **[openai/openai-go](https://github.com/openai/openai-go)** ✓ Loads clean 🔧 R:🟢 M:🟢 — The official Go library for the OpenAI API by openai *(3.6k ⭐)*
 - 📄 ⭐ **[video-use](https://github.com/browser-use/video-use)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Edit videos with coding agents by browser-use *(32.1k ⭐)*
 - 🔌 ⭐ **[plugins](https://github.com/cursor/plugins)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Cursor plugin specification and official plugins by cursor *(22.8k ⭐)*
+- 🔗 ⭐ **[sculta](https://github.com/wrong-nebula/sculta)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server by wrong-nebula *(16.1k ⭐)*
 - ⌨️ 🔷 **[anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python)** ✓ Loads clean 🤖 R:🟢 M:🟢 — anthropic-sdk-python by anthropics *(4.2k ⭐)*
 - 🔗 ⭐ **[context-mode](https://github.com/mksglu/context-mode)** 🤖🧠 R:🟡 M:🟢 — Privacy-first. MCP is the protocol for tool access. We're the virtualization layer for context. by mksglu *(35.5k ⭐)*
 - ⌨️ ⭐ **[can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — ⌥  AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more by can1357 *(40.9k ⭐)*
