@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,400,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-11 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-11 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,10 +76,10 @@
 
 ## 🆕 Latest
 
-- 📦 🔷 **[Claude-Skills-Governance-Risk-and-Compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India's DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 94% (with skills) vs 51% (without skills). Updated Monthly. by Sushegaad *(1.2k ⭐)* — discovered Dec 11
 - ⌨️ 🔷 **[Dulus](https://github.com/KevRojo/Dulus)** ▶ Runs 🤖 R:🟡 M:🟢 — Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference. Available across Desktop GUI, Web, CLI, and Telegram. Access a catalog of 2,000+ MCP servers and 100K+ skills, connect 100+ providers through LiteLLM, or run Dulus hosted models: ~40. Work by KevRojo *(2.4k ⭐)* — discovered Dec 11
-- 🔗 ⭐ **[telegram-mcp](https://github.com/chigwell/telegram-mcp)** 🔧 R:🟡 M:🟢 — Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings. by chigwell *(2.2k ⭐)* — discovered Dec 11
 - 📚 🔷 **[enferno](https://github.com/level09/enferno)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Lean Flask framework built for coding agents: Vue 3 + Vuetify with no build step, production-ready auth (2FA, passkeys, OAuth), AGENTS.md, an agent skill and a read-only MCP server. No webpack, no node_modules, just Python. by level09 *(571 ⭐)* — discovered Dec 11
+- 🔗 ⭐ **[telegram-mcp](https://github.com/chigwell/telegram-mcp)** 🔧 R:🟡 M:🟢 — Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings. by chigwell *(2.2k ⭐)* — discovered Dec 11
+- 📦 🔷 **[Claude-Skills-Governance-Risk-and-Compliance](https://github.com/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India's DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 94% (with skills) vs 51% (without skills). Updated Monthly. by Sushegaad *(1.2k ⭐)* — discovered Dec 11
 - 📚 🔷 **[bex](https://github.com/bex-co/bex)** 🤖🧠 R:🟡 M:🟢 — The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. by bex-co *(2k ⭐)* — discovered Dec 10
 
 ---
@@ -681,8 +681,8 @@
 - 🔗 🔷 **[whatsapp-mcp](https://github.com/lharries/whatsapp-mcp)** ▶ Runs 🔧 R:🔴 M:🔴 — WhatsApp MCP server by lharries *(7k ⭐)*
 - 📚 🔶 **[VibeVoice](https://github.com/microsoft/VibeVoice)** 🔧 R:🟢 M:🟢 — Open-Source Frontier Voice AI by microsoft *(57.8k ⭐)*
 - 📚 🔷 **[a-evolve](https://github.com/A-EVO-Lab/a-evolve)** ✓ Loads clean 🤖 R:🔴 M:🟢 — The official repository of "Position: Agentic Evolution is the Path to Evolving LLMs". by A-EVO-Lab *(875 ⭐)*
-- 📚 🔷 **[KSafe](https://github.com/ioannisa/KSafe)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — A library for saving key/value pair data for Kotlin Multiplatform and Android. Encryption enabled by default, with option for Plain (unencrypted) storage. Supports Property Delegates, Flow/StateFlow, with Jetpack Compose and biometrics integration using hardware-backed encryption. by ioannisa *(353 ⭐)*
 - 🔗 🔷 **[hass-mcp](https://github.com/voska/hass-mcp)** ▶ Runs 🔧 R:🟡 M:🟢 — Control and query Home Assistant from Claude and other LLMs — a Model Context Protocol (MCP) server. by voska *(353 ⭐)*
+- 📚 🔷 **[KSafe](https://github.com/ioannisa/KSafe)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — A library for saving key/value pair data for Kotlin Multiplatform and Android. Encryption enabled by default, with option for Plain (unencrypted) storage. Supports Property Delegates, Flow/StateFlow, with Jetpack Compose and biometrics integration using hardware-backed encryption. by ioannisa *(353 ⭐)*
 - 📚 🔷 **[regipy](https://github.com/mkorman90/regipy)** ▶ Runs 🤖 R:🟢 M:🟢 — Regipy is an os independent python library for parsing offline registry hives by mkorman90 *(279 ⭐)*
 - 🔗 🔷 **[gemini-skill](https://github.com/WJZ-P/gemini-skill)** ▶ Runs 🤖 R:🟡 M:🟢 — gemini drawing MCP & skill through browser, can be used in openclaw or any agent that supports MCP. Gemini画图 MCP和sill，支持龙虾或任何agent使用٩(๑>◡<๑)۶ by WJZ-P *(838 ⭐)*
 - 📚 🔷 **[supabase-cache-helpers](https://github.com/psteinroe/supabase-cache-helpers)** 🤖🔧 R:🟡 M:🟢 — A collection of framework specific Cache utilities for working with Supabase. by psteinroe *(683 ⭐)*
@@ -1163,13 +1163,13 @@
 - ⌨️ 🔷 **[spec-kit](https://github.com/github/spec-kit)** ▶ Runs 🧠 R:🟢 M:🟢 — 💫 Toolkit to help you get started with Spec-Driven Development by github *(155k ⭐)*
 - 🔌 ⭐ **[Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)** ▶ Runs 🤖 R:🟢 M:🟢 — Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. by Egonex-AI *(96.1k ⭐)*
 - 📚 🔷 **[t3code](https://github.com/pingdotgg/t3code)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — T3 Code is an agent harness control surface that enables remote control of coding agents like Claude Code, Codex, Cursor, Grok Build, OpenCode, and Google Antigravity through mobile, web, and desktop apps. It provides agent management, remote access, permission modes, keyboard shortcuts, project settings, and MCP integration for connecting outside agents. by pingdotgg *(96k ⭐)*
-- 📄 🔷 **[hallmark](https://github.com/Nutlope/hallmark)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Anti-AI-slop design skill for Claude Code, Cursor, and Codex. by Nutlope *(69.3k ⭐)*
 - 📚 🔷 **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** 🤖🧠 R:🟡 M:🟢 — 100+ AI Agent & RAG apps you can actually run — clone, customize, ship. by Shubhamsaboo *(147.6k ⭐)*
 - 📦 ⭐ **[Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy. by Donchitos *(42.9k ⭐)*
 - 📚 🔷 **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click by THU-MAIC *(46.7k ⭐)*
 - 📦 ⭐ **[threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets. by majidmanzarpour *(3.6k ⭐)*
 - 📚 ⭐ **[JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Clone any website with one command using AI coding agents by JCodesMore *(41k ⭐)*
 - 📦 ⭐ **[universal-modder](https://github.com/rehan-remade/universal-modder)** ▶ Runs 🤖🖱️🧠 R:🔴 M:🟢 — Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos. by rehan-remade *(10.1k ⭐)*
+- 📄 🔷 **[hallmark](https://github.com/Nutlope/hallmark)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Anti-AI-slop design skill for Claude Code, Cursor, and Codex. by Nutlope *(69.3k ⭐)*
 - 📚 ⭐ **[dmtrKovalenko/fff.nvim](https://github.com/dmtrKovalenko/fff)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — The fastest and the most accurate file search toolkit for AI agents, Neovim, Rust, C, and NodeJS by dmtrKovalenko *(11.3k ⭐)*
 - 📦 ⭐ **[LifeOS](https://github.com/danielmiessler/LifeOS)** ✓ Loads clean 🤖🖱️🧠 R:🔴 M:🟢 — Agentic AI Infrastructure for magnifying HUMAN capabilities. by danielmiessler *(20.9k ⭐)*
 - 📦 🔷 **[BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Breakthrough Method for Agile Ai Driven Development by bmad-code-org *(56.5k ⭐)*
