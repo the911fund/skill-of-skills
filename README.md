@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,400,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-11 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-11 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -144,7 +144,7 @@
 - 📚 🔷 **[ego-lite](https://github.com/citrolabs/ego-lite)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — The best browser for both you and your AI agents work in parallel. by citrolabs *(27.3k ⭐)*
 - 📦 🔷 **[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Universal SEO skill for Claude Code. 25 sub-skills + 18 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, backlinks, local SEO, maps intelligence, semantic clustering, e-commerce SEO, international SEO, Google APIs, and PDF/Excel reporting. Optional DataForSEO, Firecrawl, and Banana extensions. by AgriciDaniel *(35.4k ⭐)*
 - 📦 🔷 **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Taste-Skill - gives your AI good taste. stops the AI from generating boring, generic slop  by Leonxlnx *(128k ⭐)*
-- 📚 🔷 **[llama.cpp](https://github.com/ggml-org/llama.cpp)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — LLM inference in C/C++ by ggml-org *(138.7k ⭐)*
+- 📚 🔷 **[llama.cpp](https://github.com/ggml-org/llama.cpp)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — LLM inference in C/C++ by ggml-org *(138.7k ⭐)*
 - ⌨️ ⭐ **[App-Store-Connect-CLI](https://github.com/rorkai/App-Store-Connect-CLI)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more. JSON-first, no interactive prompts by rorkai *(8.6k ⭐)*
 - ⌨️ ⭐ **[cli-printing-press](https://github.com/mvanhorn/cli-printing-press)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI — designed for AI agents first, with SQLite sync, offline search, and compound insight commands. by mvanhorn *(5.1k ⭐)*
 - 📚 ⭐ **[BerriAI/litellm](https://github.com/BerriAI/litellm)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] by BerriAI *(64.9k ⭐)*
