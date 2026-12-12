@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,500,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-12 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-12 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- ⌨️ 🔷 **[Lucarne](https://github.com/tuchg/Lucarne)** ✓ Loads clean 🧠 R:🟡 M:🟠 — Stop babysitting local AI agents. Just notifications, approve, and resume your Codex,Pi,Grok, or Claude code sessions anywhere. 0-Intrusion mobile control bridge via Telegram/微信/飞书.   No hooks, no skills, no MCP. by tuchg *(345 ⭐)* — discovered Dec 12
-- 🔗 ⭐ **[deoptfuscator](https://github.com/Gyoonus/deoptfuscator)** 🤖 R:🟡 M:🟢 — Removes counter-based opaque predicates from Android apps, with a proof for each removal. A Redex pass, a CLI and an MCP server for coding agents. by Gyoonus *(484 ⭐)* — discovered Dec 12
+- 🔗 🔶 **[colab-mcp](https://github.com/googlecolab/colab-mcp)** 🔧 R:🟡 M:🟠 — An MCP server for interacting with Google Colab by googlecolab *(1.8k ⭐)* — discovered Dec 12
+- 📚 🔷 **[cloudroom](https://github.com/davidondrej/cloudroom)** 🤖🧠 R:🟡 M:🟢 — Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud. by davidondrej *(2.4k ⭐)* — discovered Dec 12
 - 🔗 🔶 **[buoy](https://github.com/Buoy-gg/buoy)** ✓ Loads clean 🧠 R:🟡 M:🟢 — Devtools that live in your React Native app. And answer to your agent. 25+ tools · desktop dashboard · MCP server for AI agents by Buoy-gg *(697 ⭐)* — discovered Dec 12
-- 📚 🔷 **[helix-foundry](https://github.com/HelixDB/helix-foundry)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine. by HelixDB *(2.5k ⭐)* — discovered Dec 11
-- 📚 🔷 **[magpie](https://github.com/yetone/magpie)** 🤖🧠 R:🟡 M:🟢 — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. by yetone *(47.9k ⭐)* — discovered Dec 11
+- 🔗 ⭐ **[deoptfuscator](https://github.com/Gyoonus/deoptfuscator)** 🤖 R:🟡 M:🟢 — Removes counter-based opaque predicates from Android apps, with a proof for each removal. A Redex pass, a CLI and an MCP server for coding agents. by Gyoonus *(484 ⭐)* — discovered Dec 12
+- ⌨️ 🔷 **[Lucarne](https://github.com/tuchg/Lucarne)** ✓ Loads clean 🧠 R:🟡 M:🟠 — Stop babysitting local AI agents. Just notifications, approve, and resume your Codex,Pi,Grok, or Claude code sessions anywhere. 0-Intrusion mobile control bridge via Telegram/微信/飞书.   No hooks, no skills, no MCP. by tuchg *(345 ⭐)* — discovered Dec 12
 
 ---
 
@@ -672,8 +672,8 @@
 - 🔗 🔷 **[whatsapp-mcp](https://github.com/lharries/whatsapp-mcp)** ▶ Runs 🔧 R:🔴 M:🔴 — WhatsApp MCP server by lharries *(7k ⭐)*
 - 📚 🔷 **[a-evolve](https://github.com/A-EVO-Lab/a-evolve)** ✓ Loads clean 🤖 R:🔴 M:🟢 — The official repository of "Position: Agentic Evolution is the Path to Evolving LLMs". by A-EVO-Lab *(875 ⭐)*
 - 🔗 🔷 **[js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp)** ▶ Runs 🔧 R:🔴 M:✅ — AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。 by zhizhuodemao *(3.1k ⭐)*
-- 📚 🔷 **[KSafe](https://github.com/ioannisa/KSafe)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — A library for saving key/value pair data for Kotlin Multiplatform and Android. Encryption enabled by default, with option for Plain (unencrypted) storage. Supports Property Delegates, Flow/StateFlow, with Jetpack Compose and biometrics integration using hardware-backed encryption. by ioannisa *(353 ⭐)*
 - 🔗 🔷 **[hass-mcp](https://github.com/voska/hass-mcp)** ▶ Runs 🔧 R:🟡 M:🟢 — Control and query Home Assistant from Claude and other LLMs — a Model Context Protocol (MCP) server. by voska *(353 ⭐)*
+- 📚 🔷 **[KSafe](https://github.com/ioannisa/KSafe)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — A library for saving key/value pair data for Kotlin Multiplatform and Android. Encryption enabled by default, with option for Plain (unencrypted) storage. Supports Property Delegates, Flow/StateFlow, with Jetpack Compose and biometrics integration using hardware-backed encryption. by ioannisa *(353 ⭐)*
 - 📚 🔷 **[regipy](https://github.com/mkorman90/regipy)** ▶ Runs 🤖 R:🟢 M:🟢 — Regipy is an os independent python library for parsing offline registry hives by mkorman90 *(279 ⭐)*
 - 🧩 🔷 **[vscode-project-manager](https://github.com/alefragnani/vscode-project-manager)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Project Manager Extension for Visual Studio Code by alefragnani *(2.7k ⭐)*
 - 📚 🔷 **[UnrealBridge](https://github.com/TornLux/UnrealBridge)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Typed control surface for Unreal Engine that lets AI agents introspect assets, author Blueprints/AnimBPs,   and edit levels — with reactive events and undoable writes. by TornLux *(317 ⭐)*
@@ -1077,7 +1077,7 @@
 - ⌨️ 🔷 **[agtx](https://github.com/fynnfluegge/agtx)** 🤖🧠 R:🔴 M:🟢 — 🏄🏼‍♂️ The blackboard for coding agents - multi-agent session-toolbox for claude code, cursor, codex, gemini by fynnfluegge *(1.8k ⭐)*
 - 📚 🔷 **[tutti](https://github.com/tutti-os/tutti)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Where people and agents build in tune. by tutti-os *(4k ⭐)*
 - 📚 🔷 **[nakama](https://github.com/ahmadrosid/nakama)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — It's like Hermes Agent & OpenClaw but designed to work nicely with teams. by ahmadrosid *(882 ⭐)*
-- 📦 🔶 **[instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT. by Jakeschincariol *(13k ⭐)*
+- 📦 🔶 **[instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)** ✓ Loads clean 🤖 R:🟢 M:🟠 — Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT. by Jakeschincariol *(13k ⭐)*
 - 📚 🔷 **[outreachr](https://github.com/lalalune/outreachr)** ▶ Runs 🧠 R:🟢 M:🟢 — Local-first, open-source investor fundraising CRM for founders by lalalune *(297 ⭐)*
 - 🔌 ⭐ **[ClaudeNightsWatch](https://github.com/aniketkarne/ClaudeNightsWatch)** ▶ Runs 🤖 R:⚫ M:🟢 — Autonomous task execution system for Claude CLI that monitors your usage windows and executes predefined tasks automatically by aniketkarne *(372 ⭐)*
 - ⌨️ 🔷 **[aicommits](https://github.com/Nutlope/aicommits)** ▶ Runs 🧠 R:🟡 M:🟢 — A CLI that writes your git commit messages for you with AI by Nutlope *(9.1k ⭐)*
@@ -1719,6 +1719,7 @@
 - 📚 ⭐ **[artex-global](https://github.com/jiwoochris/artex-global)** ✓ Loads clean 🤖 R:⚫ M:🟢 — Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0) by jiwoochris *(6.3k ⭐)*
 - 📦 🔷 **[khazix-skills](https://github.com/KKKKhazix/khazix-skills)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — 数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents by KKKKhazix *(23.5k ⭐)*
 - 📦 ⭐ **[pstack-claude](https://github.com/michael-denyer/pstack-claude)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code, Codex, Pi, OpenCode, Gemini, and Prime Agent versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses. by michael-denyer *(5.5k ⭐)*
+- 📚 🔷 **[magpie](https://github.com/yetone/magpie)** 🤖🧠 R:🟡 M:🟢 — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. by yetone *(47.9k ⭐)*
 - 📚 ⭐ **[jarvis](https://github.com/isair/jarvis)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Private local AI assistant for your desktop. Voice and text chat, personal memory, dictation and MCP tools. Runs offline with Ollama or OpenAI-compatible servers on macOS, Windows and Linux. by isair *(2.5k ⭐)*
 - 📚 ⭐ **[CompanyOS](https://github.com/kortix-ai/CompanyOS)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Kortix CompanyOS – the open-source operating system for your company. Multiplayer AI agents, your company as code, sovereign on your infrastructure or ours. by kortix-ai *(20.9k ⭐)*
 - 🔄 ⭐ **[LoopForge](https://github.com/Tencent/LoopForge)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants. by Tencent *(6.7k ⭐)*
@@ -1737,6 +1738,7 @@
 - 📚 ⭐ **[pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)** ▶ Runs 🤖🖱️🧠 R:🔴 M:🟢 — AI Agent Framework, the Pydantic way by pydantic *(21.7k ⭐)*
 - 📚 🔷 **[Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V by AtomicBot-ai *(2.8k ⭐)*
 - 📚 🔷 **[ax](https://github.com/google/ax)** ✓ Loads clean 🔧 R:🔴 M:🟢 — Google's open agentic orchestration runtime by google *(15.3k ⭐)*
+- 📚 🔷 **[helix-foundry](https://github.com/HelixDB/helix-foundry)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine. by HelixDB *(2.5k ⭐)*
 - 📚 ⭐ **[simstudioai/sim](https://github.com/simstudioai/sim)** ▶ Runs 🤖🖱️🧠 R:🔴 M:🟢 — Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer for your AI workforce. by simstudioai *(30.3k ⭐)*
 - ⌨️ ⭐ **[pdd](https://github.com/promptdriven/pdd)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Prompt Driven Development (PDD): The Last Programming Language™. Prompt files are source; code is generated output. by promptdriven *(1.5k ⭐)*
 - ⌨️ ⭐ **[copperhead](https://github.com/copperheadhq/copperhead)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Hardware as fast as software. by copperheadhq *(780 ⭐)*
