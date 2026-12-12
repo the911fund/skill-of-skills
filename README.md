@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,500,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-12 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-12 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -452,7 +452,6 @@
 - 📚 🔷 **[nomad](https://github.com/hashicorp/nomad)** ✓ Loads clean 🔧 R:🟢 M:🟢 — Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations. by hashicorp *(17.2k ⭐)*
 - 📚 🔷 **[wavetermdev/waveterm](https://github.com/wavetermdev/waveterm)** 🤖 R:🟡 M:🟢 — An open-source, AI-integrated, cross-platform terminal for seamless workflows by wavetermdev *(22.8k ⭐)*
 - 📚 🔷 **[reader](https://github.com/jina-ai/reader)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Convert any URL to an LLM-friendly input with a simple prefix https://r.jina.ai/ by jina-ai *(12.3k ⭐)*
-- 📚 🔷 **[autogen](https://github.com/microsoft/autogen)** ▶ Runs 🧠 R:🟡 M:🟢 — A programming framework for agentic AI by microsoft *(62k ⭐)*
 - 📚 🔷 **[appwrite/appwrite](https://github.com/appwrite/appwrite)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Appwrite® - complete cloud infrastructure for your web, mobile and AI apps. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime and more by appwrite *(58.9k ⭐)*
 - 📦 ⭐ **[dotnet-claude-kit](https://github.com/codewithmukesh/dotnet-agent-kit)** 🤖🖱️🧠 R:🟢 M:🟢 — Make Claude Code a .NET 10 Expert by codewithmukesh *(867 ⭐)*
 - 🧠 🔷 **[Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Turn your coding agent into a video studio: describe a video in plain language, and your agent writes the timeline and produces the file. by Orkas-AI *(575 ⭐)*
@@ -512,6 +511,7 @@
 - 📦 🔷 **[agent-skills](https://github.com/firebase/agent-skills)** 🤖🧠 R:🟢 M:🟢 — Agent Skills for Firebase by firebase *(546 ⭐)*
 - 📦 🔷 **[claude-code-settings](https://github.com/feiskyer/claude-code-settings)** 🤖 R:🟡 M:🟢 — Claude Code settings, commands and agents for vibe coding by feiskyer *(1.7k ⭐)*
 - 📄 🔶 **[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** ✓ Loads clean 🤖 R:🟢 M:🟠 — A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. by multica-ai *(240.2k ⭐)*
+- 📚 🔷 **[autogen](https://github.com/microsoft/autogen)** ▶ Runs 🧠 R:🟡 M:🟢 — A programming framework for agentic AI by microsoft *(62k ⭐)*
 - 📚 🔷 **[TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit. by TraderAlice *(7.5k ⭐)*
 - 🔗 ⭐ **[mcp-server](https://github.com/mapbox/mcp-server)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Mapbox Model Context Protocol (MCP) server by mapbox *(378 ⭐)*
 - 📚 🔷 **[html-to-markdown](https://github.com/xberg-io/html-to-markdown)** 🤖 R:🔴 M:🟢 — High performance and CommonMark compliant HTML to Markdown converter. Maintained by the Kreuzberg team. Kreuzberg is a fast, polyglot document intelligence engine with a Rust core. It extracts structured data from 98+ document formats using streaming parsers and built-in OCR. by xberg-io *(901 ⭐)*
