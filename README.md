@@ -7,7 +7,7 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,800+ skills** across 10 skill types · **510+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,500,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
+**1,800+ skills** across 10 skill types · **500+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,500,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
 *(counts as of 2026-12-13 03:09 UTC; the badges above are live)*
 
@@ -673,8 +673,8 @@
 - 🔗 🔷 **[whatsapp-mcp](https://github.com/lharries/whatsapp-mcp)** ▶ Runs 🔧 R:🔴 M:🔴 — WhatsApp MCP server by lharries *(7k ⭐)*
 - 📚 🔷 **[a-evolve](https://github.com/A-EVO-Lab/a-evolve)** ✓ Loads clean 🤖 R:🔴 M:🟢 — The official repository of "Position: Agentic Evolution is the Path to Evolving LLMs". by A-EVO-Lab *(875 ⭐)*
 - 🔗 🔷 **[js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp)** ▶ Runs 🔧 R:🔴 M:✅ — AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。 by zhizhuodemao *(3.1k ⭐)*
-- 🔗 🔷 **[hass-mcp](https://github.com/voska/hass-mcp)** ▶ Runs 🔧 R:🟡 M:🟢 — Control and query Home Assistant from Claude and other LLMs — a Model Context Protocol (MCP) server. by voska *(353 ⭐)*
 - 📚 🔷 **[KSafe](https://github.com/ioannisa/KSafe)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — A library for saving key/value pair data for Kotlin Multiplatform and Android. Encryption enabled by default, with option for Plain (unencrypted) storage. Supports Property Delegates, Flow/StateFlow, with Jetpack Compose and biometrics integration using hardware-backed encryption. by ioannisa *(353 ⭐)*
+- 🔗 🔷 **[hass-mcp](https://github.com/voska/hass-mcp)** ▶ Runs 🔧 R:🟡 M:🟢 — Control and query Home Assistant from Claude and other LLMs — a Model Context Protocol (MCP) server. by voska *(353 ⭐)*
 - 📚 🔷 **[regipy](https://github.com/mkorman90/regipy)** ▶ Runs 🤖 R:🟢 M:🟢 — Regipy is an os independent python library for parsing offline registry hives by mkorman90 *(279 ⭐)*
 - 🧩 🔷 **[vscode-project-manager](https://github.com/alefragnani/vscode-project-manager)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Project Manager Extension for Visual Studio Code by alefragnani *(2.7k ⭐)*
 - 📚 🔷 **[UnrealBridge](https://github.com/TornLux/UnrealBridge)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Typed control surface for Unreal Engine that lets AI agents introspect assets, author Blueprints/AnimBPs,   and edit levels — with reactive events and undoable writes. by TornLux *(317 ⭐)*
@@ -1834,7 +1834,6 @@
 - 🔗 🔷 **[anythingmcp](https://github.com/HelpCode-ai/anythingmcp)** 🤖 R:🟡 M:🟢 — Turn any REST, SOAP, GraphQL, OData or SQL API into MCP tools for Claude & ChatGPT. Self-hosted. 265 connectors: SAP S/4HANA & Business One, ERP, e-commerce. by HelpCode-ai *(866 ⭐)*
 - 🔌 🔷 **[autoharness](https://github.com/tigerless-labs/autoharness)** ▶ Runs 🤖 R:🔴 M:🟢 — Autoharness — a self-learning skill layer for Claude Code — distills skills from your real sessions, updates them as you work, and prunes the ones that stop getting used. No daemon, no benchmark. by tigerless-labs *(10.5k ⭐)*
 - 📚 ⭐ **[obsidian-mind](https://github.com/breferrari/obsidian-mind)** 🤖🧠 R:🔴 M:🟢 — A self-organizing Obsidian vault that gives AI coding agents persistent memory. by breferrari *(5.6k ⭐)*
-- 📦 ⭐ **[claude-ops](https://github.com/Lifecycle-Innovations-Limited/claude-ops)** 🤖🖱️🧠 R:⚫ M:🟢 — Business operating system for Claude Code — 57 skills, 21 agents, smart daemon. Unified inbox (WhatsApp/Email/Slack/Telegram), autonomous PR merge, full-AWS monitoring, revenue (Stripe+RevenueCat), e-commerce (Shopify), marketing (Klaviyo/Meta/GA4), voice (Bland/ElevenLabs), APM (Datadog/NewRelic/OTEL), YOLO mode. by Lifecycle-Innovations-Limited *(568 ⭐)*
 - 📦 🔷 **[Claude-Skills](https://github.com/borghei/Claude-Skills)** 🤖🖱️🧠🏄📟 R:🟡 M:🟢 — 403 AI skills, 76 expert agents, and 973 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants. by borghei *(1.3k ⭐)*
 - 📚 🔶 **[openai/symphony](https://github.com/openai/symphony)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents. by openai *(28.4k ⭐)*
 - 📚 🔷 **[OpenBMB/ChatDev](https://github.com/OpenBMB/ChatDev)** 🤖 R:🔴 M:🟢 — ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration by OpenBMB *(35k ⭐)*
