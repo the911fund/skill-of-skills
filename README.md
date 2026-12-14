@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **510+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,600,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-14 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-14 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -681,8 +681,8 @@
 - 📚 🔶 **[GLM-5](https://github.com/zai-org/GLM-5)** 🤖 R:🟢 M:🟢 — GLM-5: From Vibe Coding to Agentic Engineering by zai-org *(7.5k ⭐)*
 - 📦 🔷 **[swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills)** 🤖🧠 R:🟢 M:✅ — Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks by dpearson2699 *(1.4k ⭐)*
 - ⌨️ 🔷 **[OpenKB](https://github.com/VectifyAI/OpenKB)** ▶ Runs 🤖 R:🟢 M:✅ — OpenKB: Open LLM Knowledge Base by VectifyAI *(5.1k ⭐)*
-- 🔗 🔷 **[hass-mcp](https://github.com/voska/hass-mcp)** 🔧 R:🟡 M:🟢 — Control and query Home Assistant from Claude and other LLMs — a Model Context Protocol (MCP) server. by voska *(353 ⭐)*
 - 📚 🔷 **[KSafe](https://github.com/ioannisa/KSafe)** 🤖🧠 R:🟢 M:🟢 — A library for saving key/value pair data for Kotlin Multiplatform and Android. Encryption enabled by default, with option for Plain (unencrypted) storage. Supports Property Delegates, Flow/StateFlow, with Jetpack Compose and biometrics integration using hardware-backed encryption. by ioannisa *(353 ⭐)*
+- 🔗 🔷 **[hass-mcp](https://github.com/voska/hass-mcp)** 🔧 R:🟡 M:🟢 — Control and query Home Assistant from Claude and other LLMs — a Model Context Protocol (MCP) server. by voska *(353 ⭐)*
 - 📚 🔷 **[regipy](https://github.com/mkorman90/regipy)** 🤖 R:🟢 M:🟢 — Regipy is an os independent python library for parsing offline registry hives by mkorman90 *(279 ⭐)*
 - 🧩 🔷 **[vscode-project-manager](https://github.com/alefragnani/vscode-project-manager)** 🤖🧠 R:🟢 M:🟢 — Project Manager Extension for Visual Studio Code by alefragnani *(2.7k ⭐)*
 - 📚 🔷 **[lorryjovens-hub/claude-code-rust](https://github.com/lorryjovens-hub/claude-code-rust)** ✓ Loads clean 🤖🧠 R:⚫ M:🟠 — 🚀 Rust 全量重构的 Claude Code - 性能提升 2.5x，体积减少 97% | High-performance Rust implementation of Claude Code with 2.5x faster startup and 97% smaller binary by lorryjovens-hub *(1.7k ⭐)*
