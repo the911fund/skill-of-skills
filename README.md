@@ -7,9 +7,9 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,800+ skills** across 10 skill types · **510+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,600,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
+**1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,600,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-14 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-14 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📦 ⭐ **[blender-skills](https://github.com/arjun988/blender-skills)** 🤖🖱️ R:🟡 M:🟢 — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export. by arjun988 *(7.7k ⭐)* — discovered Dec 14
 - 📦 ⭐ **[squadra](https://github.com/dagoSte/squadra)** 🤖🧠 R:🟡 M:🟢 — Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track progress, decisions and evidence in a bilingual local dashboard, with MCP plugins. Browse skills and verified security audits. by dagoSte *(1.2k ⭐)* — discovered Dec 14
-- 📄 ⭐ **[digital-oracle](https://github.com/komako-workshop/digital-oracle)** 🤖 R:🟡 M:🟢 — Don't read news. Read market prices. Open-source prediction market & macro forecasting AI agent skill for Claude Code, Cursor & OpenClaw — 24 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot & more). by komako-workshop *(997 ⭐)* — discovered Dec 14
-- 🔗 ⭐ **[jscpd](https://github.com/kucherenko/jscpd)** 🤖 R:🟡 M:🟢 — Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents. by kucherenko *(6.7k ⭐)* — discovered Dec 14
 - 📦 🔷 **[claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase)** 🤖 R:🟡 M:🟠 — Comprehensive Claude Code project configuration example with hooks, skills, agents, commands, and GitHub Actions workflows by ChrisWiles *(6.1k ⭐)* — discovered Dec 14
-- 📚  **[mcp-servers-hub](https://github.com/apappascs/mcp-servers-hub)** 🔧 R:🟡 M:🟢 — Discover the most comprehensive and up-to-date collection of MCP servers in the market. This repository serves as a centralized hub, offering an extensive catalog of open-source and proprietary MCP servers, complete with features, documentation links, and contributors. by apappascs *(331 ⭐)* — discovered Dec 14
+- 🔗 ⭐ **[jscpd](https://github.com/kucherenko/jscpd)** 🤖 R:🟡 M:🟢 — Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents. by kucherenko *(6.7k ⭐)* — discovered Dec 14
+- 📄 ⭐ **[digital-oracle](https://github.com/komako-workshop/digital-oracle)** 🤖 R:🟡 M:🟢 — Don't read news. Read market prices. Open-source prediction market & macro forecasting AI agent skill for Claude Code, Cursor & OpenClaw — 24 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot & more). by komako-workshop *(997 ⭐)* — discovered Dec 14
 
 ---
 
