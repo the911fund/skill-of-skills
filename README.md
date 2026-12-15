@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,700,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-15 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-15 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -814,7 +814,7 @@
 - 📄 🔶 **[pasky/chrome-cdp-skill](https://github.com/pasky/chrome-cdp-skill)** ✓ Loads clean 🤖 R:🔴 M:✅ — Give your AI agent access to your live Chrome session — works out of the box, connects to tabs you already have open by pasky *(3.3k ⭐)*
 - 📄 🔶 **[deep-reading-analyst-skill](https://github.com/ginobefun/deep-reading-analyst-skill)** ✓ Loads clean 🤖 R:🟢 M:🔴 — A professional Claude AI skill for deep reading analysis by ginobefun *(358 ⭐)*
 - 📚 🔶 **[alfanous](https://github.com/Alfanous-team/alfanous)** ▶ Runs 🔧 R:🟢 M:✅ — Alfanous is an Arabic search engine API provides the simple and advanced search in Quran , more features and many interfaces... by Alfanous-team *(287 ⭐)*
-- 📚 🔶 **[next-skills](https://github.com/vercel-labs/next-skills)** 🤖🧠 R:🟢 M:🟢 — This repository previously hosted Next.js agent skills for AI coding workflows. The skills have been moved to the Next.js repository and are now installed via `npx skills add vercel/next.js`, including workflow skills like next-cache-components-optimizer and next-cache-components-adoption. Reference knowledge formerly delivered as skills is now automatically provided through bundled docs and auto-generated AGENTS.md/CLAUDE.md files in Next.js 16.3+. by vercel-labs *(995 ⭐)*
+- 📚 🔶 **[next-skills](https://github.com/vercel-labs/next-skills)** 🤖🧠 R:🟢 M:🟠 — This repository previously hosted Next.js agent skills for AI coding workflows. The skills have been moved to the Next.js repository and are now installed via `npx skills add vercel/next.js`, including workflow skills like next-cache-components-optimizer and next-cache-components-adoption. Reference knowledge formerly delivered as skills is now automatically provided through bundled docs and auto-generated AGENTS.md/CLAUDE.md files in Next.js 16.3+. by vercel-labs *(995 ⭐)*
 - ⌨️ 🔶 **[open-responses](https://github.com/open-responses/open-responses)** ▶ Runs 🤖 R:🟡 M:🔴 — Self-hosted alternative to OpenAI's Responses API compatible with Agents SDK and works with all model providers (Claude/R1/Qwen/Ollama etc) by open-responses *(239 ⭐)*
 - 📚 🔶 **[mcp](https://github.com/IBM/mcp)** 🔧 R:🟢 M:🟢 — A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM. by IBM *(423 ⭐)*
 - 📚 🔶 **[run-llama/agentfs-claude](https://github.com/run-llama/agentfs-claude)** 🧠 R:🟡 M:🟠 — Run Claude Code/Codex within AgentFS, orchestrated by LlamaIndex Workflows by run-llama *(323 ⭐)*
