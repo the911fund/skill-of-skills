@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,700,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-15 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-15 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -63,8 +63,8 @@
 
 > Quality-gated momentum — what's genuinely gaining traction right now.
 
-- 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(499.7k ⭐)*
 - 🔥 ⌨️ ⭐ **[hermes-agent](https://github.com/NousResearch/hermes-agent)** ▶ Runs 🧠 R:🟡 M:🟢 — The agent that grows with you by NousResearch *(272.4k ⭐)*
+- 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(499.7k ⭐)*
 - 🔥 📦 ⭐ **[superpowers](https://github.com/obra/superpowers)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An agentic skills framework & software development methodology that works. by obra *(337.9k ⭐)*
 - 🔥 📦 🔷 **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(213.3k ⭐)*
 - 🔥 📚 🔷 **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** 🤖🧠 R:🟡 M:🟢 — DeepSeek Harness: Everything is a Plugin. by deepseek-ai *(295.2k ⭐)*
@@ -917,7 +917,7 @@
 - ⌨️ ⭐ **[seo-audit-skill](https://github.com/seo-skills/seo-audit-skill)** 🤖🧠 R:🟢 M:🟢 — A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more. by seo-skills *(1.3k ⭐)*
 - 📚 🔷 **[langfuse/langfuse](https://github.com/langfuse/langfuse)** 🤖🧠 R:🔴 M:🟢 — 🪢 Open source AI engineering platform: LLM evals, observability, metrics, prompt management, playground, datasets. Integrates with OpenTelemetry, LangChain, OpenAI SDK, LiteLLM, and more. 🍊YC W23  by langfuse *(38.6k ⭐)*
 - 📚 ⭐ **[paperless-gpt](https://github.com/icereed/paperless-gpt)** 🤖🧠 R:🟡 M:🟢 — Use LLMs and LLM Vision (OCR) to handle paperless-ngx - Document Digitalization powered by AI by icereed *(2.9k ⭐)*
-- 📚 🔷 **[PriceAI](https://github.com/dimthink/PriceAI)** ✓ Loads clean 🤖 R:🟡 M:🟢 — AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。 by dimthink *(7.3k ⭐)*
+- 📚 🔷 **[PriceAI](https://github.com/dimthink/PriceAI)** 🤖 R:🟡 M:🟢 — AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。 by dimthink *(7.3k ⭐)*
 - 📄 ⭐ **[digital-oracle](https://github.com/komako-workshop/digital-oracle)** 🤖 R:🟡 M:🟢 — Don't read news. Read market prices. Open-source prediction market & macro forecasting AI agent skill for Claude Code, Cursor & OpenClaw — 24 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot & more). by komako-workshop *(1k ⭐)*
 - 📚 ⭐ **[Math-To-Manim](https://github.com/HarleyCoops/Math-To-Manim)** 🤖🧠 R:🔴 M:🟢 — Create Epic Math and Physics Animations & Study Notes From Text and Images. by HarleyCoops *(3.3k ⭐)*
 - ⌨️ ⭐ **[pup](https://github.com/DataDog/pup)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Give your AI agent a Pup — a CLI companion with 200+ commands across 33+ Datadog products. by DataDog *(1.1k ⭐)*
@@ -1870,7 +1870,7 @@
 - 📚 🔷 **[cyrus](https://github.com/cyrusagents/cyrus)** 🤖🧠 R:🔴 M:🟢 — The Claude Code background agent for Linear, Slack, Github, GitLab etc. you deploy anywhere. Supports Codex, Cursor, Gemini, and Opencode harnesses too. by cyrusagents *(936 ⭐)*
 - 📚 ⭐ **[pentestcode](https://github.com/s0ld13rr/pentestcode)** 🤖🧠 R:⚫ M:🟢 — PentestCode - Multi-agent AI penetration testing system with persistent engagement state, strategic coordination, and parallel autonomous operations. by s0ld13rr *(1.3k ⭐)*
 - ⌨️ ⭐ **[sphinx](https://github.com/parthh01/sphinx)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — You can outsource your thinking, but not your understanding. A hook for agent-assisted development that quizzes you on the changes before you push to prod. by parthh01 *(516 ⭐)*
-- 📚 🔷 **[slashdocs](https://github.com/razorpay/slashdocs)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Give your agents the power to publish reviewable HTML documents. Self-hosted server + CLI + remote MCP; agents push, humans review with comments and versions. by razorpay *(434 ⭐)*
+- 📚 🔷 **[slashdocs](https://github.com/razorpay/slashdocs)** 🤖 R:🟡 M:🟢 — Give your agents the power to publish reviewable HTML documents. Self-hosted server + CLI + remote MCP; agents push, humans review with comments and versions. by razorpay *(434 ⭐)*
 - 📦 ⭐ **[squadra](https://github.com/dagoSte/squadra)** 🤖🧠 R:🟡 M:🟢 — Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track progress, decisions and evidence in a bilingual local dashboard, with MCP plugins. Browse skills and verified security audits. by dagoSte *(1.1k ⭐)*
 - 🔗 ⭐ **[codex-acp](https://github.com/agentclientprotocol/codex-acp)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — ACP server implementation that exposes Codex CLI functionality for smoother client and IDE integration. by agentclientprotocol *(632 ⭐)*
 - ⌨️ 🔷 **[AutoSwarm](https://github.com/HKUDS/AutoSwarm)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — AutoSwarm: All Your Agents, Working as One (Codex · Claude Code · DeepSeek Harness · Muse · Grok · WorkBuddy· nanobot · and more) by HKUDS *(2.8k ⭐)*
