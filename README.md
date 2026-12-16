@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,700,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-16 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-16 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 🔗 🔷 **[mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript)** 🤖 R:🟡 M:🟢 — DataForSEO API modelcontextprotocol server by dataforseo *(269 ⭐)* — discovered Dec 16
+- 📚 🔷 **[workbuddy2api-panel](https://github.com/yreidev/workbuddy2api-panel)** 🤖🧠 R:🟡 M:🟢 — 把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。 by yreidev *(319 ⭐)* — discovered Dec 16
+- 📚 🔷 **[deva](https://github.com/sqfcyily/deva)** 🧠 R:🟡 M:🟢 — 对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。 by sqfcyily *(2.3k ⭐)* — discovered Dec 16
+- 📚 🔷 **[passenger](https://github.com/Zaneris/passenger)** 🤖 R:🟡 M:🟢 — An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents. by Zaneris *(1.7k ⭐)* — discovered Dec 16
 - 📄 🔷 **[paper-search-pro](https://github.com/O0000-code/paper-search-pro)** 🤖 R:🟡 M:🟢 — Academic literature discovery as a Skill — Claude Code · Codex · any agent that loads SKILL.md. Five sources · four tiers · single-file Shadcn report. by O0000-code *(299 ⭐)* — discovered Dec 16
 - 📦 🔶 **[iran-mcp](https://github.com/sepehr071/iran-mcp)** 🤖🧠 R:🟡 M:🟢 — 147 MCP servers, 1,426 tools and 29 Claude Code bundles for Iranian websites. Compare prices on Digikala and Torob, search Divar, find stays on Jajiga and explore research on Noormags. Includes 147 Agent Skills with Persian and English descriptions for Claude Code, Codex, Cursor and other clients. by sepehr071 *(328 ⭐)* — discovered Dec 16
-- 📄 ⭐ **[unslop-anything](https://github.com/erkamyaman/unslop-anything)** 🤖 R:🟡 M:🟢 — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. by erkamyaman *(4k ⭐)* — discovered Dec 15
-- 🔗 🔷 **[shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server)** 🤖 R:🟡 M:🟢 — A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue & React Native by Jpisnice *(3.1k ⭐)* — discovered Dec 15
 
 ---
 
@@ -603,6 +603,7 @@
 - ⌨️ 🔷 **[Hyper-Extract](https://github.com/yifanfeng97/Hyper-Extract)** 🤖 R:🟢 M:🟢 — Transform unstructured text into structured knowledge with LLMs. Graphs, hypergraphs, and spatio-temporal extractions — with one command. by yifanfeng97 *(4.4k ⭐)*
 - 📚 🔷 **[morphir](https://github.com/finos/morphir)** 🤖🧠 R:🟡 M:🟢 — A universal language for business and technology by finos *(221 ⭐)*
 - 📦 🔶 **[greensock/gsap-skills](https://github.com/greensock/gsap-skills)** 🤖🧠 R:🟢 M:🟠 — Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage. by greensock *(20k ⭐)*
+- 🔗 🔷 **[shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server)** 🤖 R:🟡 M:🟢 — A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue & React Native by Jpisnice *(3.1k ⭐)*
 - 📦 🔷 **[Axiom](https://github.com/CharlesWiltgen/Axiom)** ▶ Runs 🤖 R:🟡 M:🟢 — Battle-tested Claude Code skills for modern xOS (iOS, iPadOS, watchOS, tvOS) development by CharlesWiltgen *(1.3k ⭐)*
 - ⌨️ 🔷 **[tinte](https://github.com/Railly/tinte)** 🤖 R:🟡 M:🟢 — Agent-native design system infrastructure. Generate, compile, install, and preview design systems from one source of truth. by Railly *(639 ⭐)*
 - 📄 🔷 **[nano-banana-pro-prompts-recommend-skill](https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill)** ✓ Loads clean 🤖 R:🟢 M:🟢 — AI skill for OpenClaw & Claude Code — recommend from 10000+ Nano Banana Pro (Gemini) image prompts. Smart search by use case, content remix, sample images. by YouMind-OpenLab *(1.9k ⭐)*
@@ -631,6 +632,7 @@
 - 📄 ⭐ **[x-research-skill](https://github.com/rohunvora/x-research-skill)** ✓ Loads clean 🤖 R:🟡 M:🟠 — X/Twitter research skill for Claude Code and OpenClaw. Agentic search, thread following, deep-dives, sourced briefings. by rohunvora *(1.3k ⭐)*
 - 🔗 🔶 **[x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server)** ✓ Loads clean 🤖 R:🔴 M:🟢 — x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros by duty1g *(3k ⭐)*
 - 📚 🔷 **[KSafe](https://github.com/ioannisa/KSafe)** 🤖🧠 R:🟢 M:🟢 — A library for saving key/value pair data for Kotlin Multiplatform and Android. Encryption enabled by default, with option for Plain (unencrypted) storage. Supports Property Delegates, Flow/StateFlow, with Jetpack Compose and biometrics integration using hardware-backed encryption. by ioannisa *(353 ⭐)*
+- 🔗 🔷 **[mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript)** 🤖 R:🟡 M:🟢 — DataForSEO API modelcontextprotocol server by dataforseo *(269 ⭐)*
 - 📚 🔷 **[nativewind](https://github.com/nativewind/nativewind)** 🤖 R:🟡 M:🟢 — The utility-first workflow you love from Tailwind CSS in your React Native applications. by nativewind *(8.1k ⭐)*
 - ⌨️ 🔷 **[OpenKB](https://github.com/VectifyAI/OpenKB)** ▶ Runs 🤖 R:🟢 M:✅ — OpenKB: Open LLM Knowledge Base by VectifyAI *(5.1k ⭐)*
 - 📚 🔷 **[a-evolve](https://github.com/A-EVO-Lab/a-evolve)** 🤖 R:🔴 M:🟢 — The official repository of "Position: Agentic Evolution is the Path to Evolving LLMs". by A-EVO-Lab *(878 ⭐)*
@@ -1430,6 +1432,7 @@
 - 🔌 🔷 **[agents](https://github.com/wshobson/agents)** 🤖🖱️🧠 R:🟡 M:🟢 — Multi-harness agentic plugin marketplace for Claude Code, Codex CLI, Cursor, OpenCode, GitHub Copilot, and Gemini CLI by wshobson *(43.7k ⭐)*
 - 📚 🔷 **[formal-math](https://github.com/anthropics/formal-math)** ✓ Loads clean 🔧 R:🟢 M:🟢 — Machine-checked Lean 4 formalizations of mathematical theorems and computational complexity results, including proofs on Riemann zeta function zeros, word RAM algorithms for 3SUM and APSP, refutations of the Exponential Time Hypothesis and Invariant Subspace Problem, circuit complexity bounds for VP vs VNP, and quantum algorithms for lattice problems. Each project is a self-contained Lake project submitted to Palomar with its own toolchain pin and build instructions. by anthropics *(2.5k ⭐)*
 - 📝 🔷 **[f/prompts.chat](https://github.com/f/prompts.chat)** 🤖🧠 R:🟢 M:🟢 — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. by f *(180.1k ⭐)*
+- 📄 ⭐ **[unslop-anything](https://github.com/erkamyaman/unslop-anything)** 🤖 R:🟡 M:🟢 — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. by erkamyaman *(4k ⭐)*
 - 📚 ⭐ **[linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer)** 🤖🧠 R:🟡 M:🟢 — An AI prompt optimizer for writing better prompts and getting better AI results. by linshenkx *(43.7k ⭐)*
 - 📄 🔷 **[i-have-adhd](https://github.com/ayghri/i-have-adhd)** ✓ Loads clean 🤖 R:🟢 M:🟢 — A skill for your coding agent to stop it from burying the answer. ADHD-friendly output. by ayghri *(66.7k ⭐)*
 - 📄 🔷 **[apple-design-skill](https://github.com/dickwu/apple-design-skill)** ✓ Loads clean 🤖🖱️🧠 R:🟢 M:🟢 — Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex. by dickwu *(8.4k ⭐)*
