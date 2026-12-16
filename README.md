@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,700,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-16 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-16 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -905,7 +905,7 @@
 - 🔄 🔷 **[bowser](https://github.com/disler/bowser)** 🤖 R:🔴 M:🟠 — Agentic browser automation and ui testing system — built with composable skills, subagent, command, and justfile layered architecture for repeatable, deployable browser use. by disler *(273 ⭐)*
 - 📚 🔷 **[KyleAMathews/claude-code-ui](https://github.com/KyleAMathews/claude-code-ui)** 🤖 R:🟡 M:🟠 — Claude Code session tracker UI with real-time updates via Durable Streams by KyleAMathews *(420 ⭐)*
 - ⌨️ 🔷 **[proofshot](https://github.com/AmElmo/proofshot)** ▶ Runs 🤖🧠 R:🟡 M:✅ — Give AI coding agents eyes. Records browser sessions, captures screenshots, collects errors, and bundles proof artifacts — so humans can verify what the agent built. by AmElmo *(875 ⭐)*
-- 📄 🔶 **[human-review](https://github.com/petergyang/human-review)** ▶ Runs 🤖 R:🟡 M:🟢 — A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. by petergyang *(1.5k ⭐)*
+- 📄 🔶 **[human-review](https://github.com/petergyang/human-review)** ▶ Runs 🤖 R:🟡 M:✅ — A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI harness. by petergyang *(1.5k ⭐)*
 - 🔗 🔶 **[puppeteer-mcp-server](https://github.com/merajmehrabi/puppeteer-mcp-server)** ▶ Runs 🔧 R:🔴 M:🔴 — This MCP server provides browser automation capabilities through Puppeteer, allowing interaction with both new browser instances and existing Chrome windows. by merajmehrabi *(492 ⭐)*
 
 ## 📊 Data Fetching & Analysis
