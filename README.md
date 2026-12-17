@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,800,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-17 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-17 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -1001,7 +1001,7 @@
 - 📦 🔷 **[data-analytics-skills](https://github.com/nimrodfisher/data-analytics-skills)** 🤖 R:🟢 M:🟢 — A comprehensive list of Claude & Codex skills for a wide range of data analytics tasks by nimrodfisher *(596 ⭐)*
 - 🔌 🔷 **[insane-research](https://github.com/fivetaku/insane-research)** 🤖 R:🔴 M:🟢 — Multi-agent deep research for Claude Code — 7-phase pipeline with source triangulation and quality ratings by fivetaku *(304 ⭐)*
 - 🔗 🔷 **[facebook-ads-library-mcp](https://github.com/RamsesAguirre777/facebook-ads-library-mcp)** ▶ Runs 🔧 R:🟡 M:🟠 — Free, self-hosted MCP server that scrapes the public Facebook Ad Library (no API token) for competitive ad research — advertiser, copy, landing pages, CTAs, any country. by RamsesAguirre777 *(321 ⭐)*
-- 🔗 🔷 **[mnemox-ai/idea-reality-mcp](https://github.com/mnemox-ai/idea-reality-mcp)** 🤖 R:🟢 M:🟢 — Pre-build reality check for AI coding agents. Scans GitHub, HN, npm, PyPI, Product Hunt. MCP server. 290+ stars. by mnemox-ai *(839 ⭐)*
+- 🔗 🔷 **[mnemox-ai/idea-reality-mcp](https://github.com/mnemox-ai/idea-reality-mcp)** 🤖 R:🟢 M:✅ — Pre-build reality check for AI coding agents. Scans GitHub, HN, npm, PyPI, Product Hunt. MCP server. 290+ stars. by mnemox-ai *(839 ⭐)*
 - 📚 🔷 **[claude-code-hooks-multi-agent-observability](https://github.com/disler/claude-code-hooks-multi-agent-observability)** ✓ Loads clean 🤖🔧 R:🔴 M:🟠 — Real-time monitoring for Claude Code agents through simple hook event tracking. by disler *(1.6k ⭐)*
 - 📚 🔶 **[LobsterBoard](https://github.com/Curbob/LobsterBoard)** 🔧 R:🟢 M:🟢 — OpenClaw Dashboard Builder - Create custom dashboards by Curbob *(986 ⭐)*
 - 📦 🔷 **[chubbyskills](https://github.com/chubbyguan/chubbyskills)** ▶ Runs 🤖 R:🟡 M:🟢 — 把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your personal knowledge base — image/video routing, subtitle-first transcription, feed subscriptions with daily digests, and a KB MCP server. by chubbyguan *(1.4k ⭐)*
