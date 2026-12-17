@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,800,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-17 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-17 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 📄 🔶 **[x-post-reader](https://github.com/escape9th/x-post-reader)** 🤖 R:🟡 M:🟢 — Read and browse X/Twitter without login or an API key - tweets, replies, threads, timelines, trending, and search. Ships as an agent skill (Claude Code / Codex / dsh), an MCP server, and a Python CLI. by escape9th *(303 ⭐)* — discovered Dec 17
+- 📚 ⭐ **[trueforge](https://github.com/truefoundry/trueforge)** 🤖🖱️🧠 R:🟡 M:🟢 — The open-source agent harness - the runtime layer that turns an LLM into a working agent. by truefoundry *(7.2k ⭐)* — discovered Dec 17
+- 📚 🔷 **[cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel)** 🔧 R:🟡 M:🟢 — 在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal by sun168567 *(1.8k ⭐)* — discovered Dec 17
+- 📦 🔷 **[cinetic](https://github.com/Leonxlnx/cinetic)** 🤖 R:🟡 M:🟢 — Cinematic launch films and motion design from code, directed by your coding agent. by Leonxlnx *(2.6k ⭐)* — discovered Dec 17
 - 📦 🔷 **[seo-skills](https://github.com/Ryze-AI-Adgent/seo-skills)** 🤖🧠 R:🟡 M:🟢 — Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access. by Ryze-AI-Adgent *(283 ⭐)* — discovered Dec 17
-- 📄 🔷 **[unslop](https://github.com/heydamir/unslop)** 🤖 R:🟡 M:🟢 — A Claude skill that turns vibecoded, AI-looking UI into a designed interface by heydamir *(31k ⭐)* — discovered Dec 17
-- 📚 🔷 **[workbuddy2api-panel](https://github.com/yreidev/workbuddy2api-panel)** 🤖🧠 R:🟡 M:🟢 — 把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。 by yreidev *(322 ⭐)* — discovered Dec 16
-- 📚 🔷 **[deva](https://github.com/sqfcyily/deva)** 🧠 R:🟡 M:🟢 — 对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。 by sqfcyily *(2.4k ⭐)* — discovered Dec 16
+- 📄 🔶 **[x-post-reader](https://github.com/escape9th/x-post-reader)** 🤖 R:🟡 M:🟢 — Read and browse X/Twitter without login or an API key - tweets, replies, threads, timelines, trending, and search. Ships as an agent skill (Claude Code / Codex / dsh), an MCP server, and a Python CLI. by escape9th *(303 ⭐)* — discovered Dec 17
 
 ---
 
@@ -452,6 +452,7 @@
 - ⌨️ 🔷 **[zero](https://github.com/Twigpine/zero)** ▶ Runs 🧠 R:🔴 M:🟢 — The coding agent that answers to you, your model, your machine, your rules. by Twigpine *(1.8k ⭐)*
 - 📚 ⭐ **[flashinfer](https://github.com/flashinfer-ai/flashinfer)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — FlashInfer: Kernel Library for LLM Serving by flashinfer-ai *(7.1k ⭐)*
 - ⌨️ ⭐ **[hyperresearch](https://github.com/jordan-gibbs/hyperresearch)** ▶ Runs 🔧 R:🔴 M:🟢 — Agent-driven research knowledge base. Agents collect, search, and synthesize web research into a persistent, searchable wiki. by jordan-gibbs *(5.3k ⭐)*
+- 📚 🔷 **[workbuddy2api-panel](https://github.com/yreidev/workbuddy2api-panel)** 🤖🧠 R:🟡 M:🟢 — 把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。 by yreidev *(322 ⭐)*
 - 📚 🔷 **[K9i-0/ccpocket](https://github.com/K9i-0/sozoro)** 🤖🧠 R:🔴 M:🟢 — Mobile client for Codex and Claude — control coding agents from your phone via WebSocket bridge by K9i-0 *(1.1k ⭐)*
 - 🔌 🔷 **[Shopify-AI-Toolkit](https://github.com/Shopify/Shopify-AI-Toolkit)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Agent plugins/extensions for CLIs and IDEs by Shopify *(672 ⭐)*
 - 📦 🔶 **[motion-skills](https://github.com/iart-ai/motion-skills)** ✓ Loads clean 🔧 R:🟡 M:🟢 — 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent. by iart-ai *(3.2k ⭐)*
@@ -1326,6 +1327,7 @@
 - 📚 🔷 **[agent-native](https://github.com/BuilderIO/agent-native)** ▶ Runs 🤖🧠📟 R:🟡 M:🟢 — A framework for building agent-native applications. by BuilderIO *(7.9k ⭐)*
 - 📚 🔷 **[firecrawl/open-agent-builder](https://github.com/firecrawl/open-agent-builder)** 🔧 R:🟡 M:🟢 — 🔥 Visual workflow builder for AI agents powered by Firecrawl - drag-and-drop web scraping pipelines with real-time execution by firecrawl *(2.7k ⭐)*
 - 📚 ⭐ **[spacedriveapp/spacebot](https://github.com/spacedriveapp/spacebot)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An AI agent for teams, communities, and multi-user environments. by spacedriveapp *(2.5k ⭐)*
+- 📄 🔷 **[unslop](https://github.com/heydamir/unslop)** 🤖 R:🟡 M:🟢 — A Claude skill that turns vibecoded, AI-looking UI into a designed interface by heydamir *(31k ⭐)*
 - 📚 🔷 **[Amagine3D](https://github.com/amagine-ai/Amagine3D)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Amagine3D: From hardware requirements to editable 3D designs by amagine-ai *(5.9k ⭐)*
 - 📚 🔷 **[The-Vibe-Company/companion](https://github.com/The-Vibe-Company/companion)** 🤖🧠 R:🔴 M:🟢 — Web & Mobile UI for Claude Code & Codex . Launch sessions, stream responses, approve tools.  All from your browser / mobile by The-Vibe-Company *(2.4k ⭐)*
 - 📚 ⭐ **[claude-code](https://github.com/timothywarner-org/claude-code)** 🤖🧠 R:🟡 M:🟠 — Claude Code and Large-Context Reasoning (O'Reilly Live Learning) by timothywarner-org *(224 ⭐)*
@@ -1778,6 +1780,7 @@
 - 📚 ⭐ **[harvey](https://github.com/ethanplusai/sellbird)** ▶ Runs 🤖 R:🔴 M:🟢 — Autonomous AI sales agent powered by Claude Code or Codex. Finds prospects, writes cold emails, sends campaigns, handles replies, books meetings. No API keys needed — runs on your Claude or Codex subscriptions. by ethanplusai *(11.6k ⭐)*
 - 📚 ⭐ **[Orkas](https://github.com/Orkas-AI/Orkas)** ✓ Loads clean 🤖 R:⚫ M:🟢 — Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys. by Orkas-AI *(6.6k ⭐)*
 - 📚 🔷 **[moss](https://github.com/usemoss/moss)** ✓ Loads clean 🤖🖱️🧠 R:🟡 M:🟢 — Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API. by usemoss *(6k ⭐)*
+- 📚 🔷 **[deva](https://github.com/sqfcyily/deva)** 🧠 R:🟡 M:🟢 — 对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。 by sqfcyily *(2.4k ⭐)*
 - 📚 🔷 **[Agentero](https://github.com/poco-ai/Agentero)** 🤖🧠 R:🟡 M:🟢 — Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。 by poco-ai *(3.3k ⭐)*
 - 📚 ⭐ **[desktop-cc-gui](https://github.com/zhukunpenglinyutong/desktop-cc-gui)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI. by zhukunpenglinyutong *(4.7k ⭐)*
 - 🔌 🔷 **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** 🤖🧠 R:🟡 M:🟢 — Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with managed inference by NVIDIA *(23.2k ⭐)*
