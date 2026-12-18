@@ -47,6 +47,22 @@ sources:
       Official Anthropic skills source. Prefer skill-level records over a
       single repo-level record.
 
+  - id: testmu-embody-skills
+    name: TestMu Embody Skills
+    repo: LambdaTest/embody
+    type: official_skill_pack
+    platform: claude_code
+    vendor: testmu-ai
+    trust: official
+    entrypoint: embody
+    paths:
+      - .agents/skills
+      - README.md
+    notes: >-
+      Official TestMu AI skills (embody, embody-browser) for the TestMu Embody
+      MCP server, where agents lease real phones, Macs and Linux desktops.
+      Skills also work in Cursor, VS Code, Codex CLI and Gemini CLI.
+
   - id: anthropic-knowledge-work-plugins
     name: Anthropic Knowledge Work Plugins
     repo: anthropics/knowledge-work-plugins
