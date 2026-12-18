@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,900,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-18 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-18 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -63,9 +63,9 @@
 
 > Quality-gated momentum — what's genuinely gaining traction right now.
 
-- 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(503.1k ⭐)*
 - 🔥 📦 ⭐ **[superpowers](https://github.com/obra/superpowers)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An agentic skills framework & software development methodology that works. by obra *(339.9k ⭐)*
 - 🔥 📦 🔷 **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(215.5k ⭐)*
+- 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(503.1k ⭐)*
 - 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(351.0k ⭐)*
 - 🔥 📚 🔷 **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** 🤖🧠 R:🟡 M:🟢 — DeepSeek Harness: Everything is a Plugin. by deepseek-ai *(296.8k ⭐)*
 - 🔥 📚 🔷 **[t3code](https://github.com/pingdotgg/t3code)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — T3 Code is an agent harness control surface that enables remote control of coding agents like Claude Code, Codex, Cursor, Grok Build, OpenCode, and Google Antigravity through mobile, web, and desktop apps. It provides agent management, remote access, permission modes, keyboard shortcuts, project settings, and MCP integration for connecting outside agents. by pingdotgg *(104.1k ⭐)*
@@ -781,7 +781,7 @@
 - 🧩 🔷 **[obsidian-claude-code](https://github.com/Roasbeef/obsidian-claude-code)** ✓ Loads clean 🤖 R:🔴 M:🟠 — A native Obsidian plugin that embeds Claude as an AI assistant directly within your vault. by Roasbeef *(217 ⭐)*
 - 🔗 🔷 **[waldzell-mcp](https://github.com/waldzellai/waldzell-mcp)** 🤖 R:🟡 M:🟠 — Waldzell AI's monorepo of MCP servers. Use in Claude Desktop, Cline, Roo Code, and more! by waldzellai *(200 ⭐)*
 - 📄 🔶 **[skill-codex](https://github.com/skills-directory/skill-codex)** 🤖🧠 R:🔴 M:🟢 — A claude code skill to delegate prompts to codex by skills-directory *(1.5k ⭐)*
-- ⌨️ 🔷 **[mcptools](https://github.com/f/mcptools)** 🔧 R:🟡 M:✅ — A command-line interface for interacting with MCP (Model Context Protocol) servers using both stdio and HTTP transport. by f *(1.6k ⭐)*
+- ⌨️ 🔷 **[mcptools](https://github.com/f/mcptools)** 🔧 R:🟡 M:🔴 — A command-line interface for interacting with MCP (Model Context Protocol) servers using both stdio and HTTP transport. by f *(1.6k ⭐)*
 - ⌨️ 🔷 **[meitarbe/cognetivy](https://github.com/meitarbe/cognetivy)** 🔧 R:🟡 M:🟠 — The open-source state layer for AI coding agents. Turn chaotic agent sessions into structured, traceable workflows with a local workspace for runs, events, and collections. by meitarbe *(787 ⭐)*
 - 📚 🔶 **[jwadow/kiro-gateway](https://github.com/jwadow/kiro-gateway)** ✓ Loads clean 🧠 R:🟡 M:✅ — 👻 Proxy API gateway for Kiro IDE & CLI (Amazon Q Developer / AWS CodeWhisperer). Use free Claude models with any client. by jwadow *(2.4k ⭐)*
 - ⌨️ 🔷 **[thellimist/clihub](https://github.com/thellimist/clihub)** ✓ Loads clean 🔧 R:🟡 M:🟠 — Turn any MCP server into CLI by thellimist *(671 ⭐)*
@@ -1249,7 +1249,7 @@
 - 📚 🔷 **[wiseflow](https://github.com/TeamWiseFlow/xiaobei)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — 为所有人准备的AI搞钱团队，帮你把经验和方法跑成一门生意。 by TeamWiseFlow *(8.8k ⭐)*
 - 📚 🔷 **[FastGPT](https://github.com/labring/FastGPT)** 🤖🧠 R:🟢 M:🟢 — FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration. by labring *(30.2k ⭐)*
 - ⌨️ ⭐ **[bradygaster/squad](https://github.com/github/squad)** 🤖🧠 R:🔴 M:🟢 — Squad: AI agent teams for any project by github *(3.5k ⭐)*
-- ⌨️ ⭐ **[loki-mode](https://github.com/asklokesh/loki-mode)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — Multi-agent provider agnostic Autonomous system & framework that WORKS..! by asklokesh *(1.1k ⭐)*
+- ⌨️ ⭐ **[loki-mode](https://github.com/asklokesh/loki-mode)** 🤖🧠 R:⚫ M:🟢 — Multi-agent provider agnostic Autonomous system & framework that WORKS..! by asklokesh *(1.1k ⭐)*
 - 📦 🔷 **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** 🤖 R:🟢 M:🟢 — A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. by google-labs-code *(18.4k ⭐)*
 - ⌨️ ⭐ **[antinomyhq/forgecode](https://github.com/tailcallhq/forgecode)** 🤖🧠 R:🔴 M:🟢 — AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models by tailcallhq *(7.6k ⭐)*
 - 🔌 🔷 **[buildwithclaude](https://github.com/davepoon/buildwithclaude)** 🤖🖱️ R:🟢 M:🟢 — A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw by davepoon *(3.9k ⭐)*
@@ -1812,7 +1812,7 @@
 - ⌨️ 🔷 **[easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent)** 🤖🧠 R:🟢 M:🟢 — 嘉立创EDA专业版(EasyEDA Pro)自动化：给 AI harness 装上画板的「手」—— 一套 typed 原理图/PCB 动作，CLI / Agent Skill / stdio MCP 三形态融合接入。承接嘉立创「不以卖板赚钱，以培养中国工程师为己任」 | EasyEDA Pro automation: the hands of your AI harness — typed schematic/PCB actions via CLI, Agent Skill and stdio MCP. by zhoushoujianwork *(1.6k ⭐)*
 - 🔗 🔷 **[mcp](https://github.com/awslabs/mcp)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — Open source MCP Servers for AWS by awslabs *(10k ⭐)*
 - 📚 🔷 **[humanlayer](https://github.com/humanlayer/humanlayer)** 🤖🧠 R:🔴 M:🟢 — The best way to get AI coding agents to solve hard problems in complex codebases. by humanlayer *(13.1k ⭐)*
-- ⌨️ 🔷 **[openrig](https://github.com/mvschwarz/openrig)** ▶ Runs 🤖 R:🔴 M:🟢 — Multi-agent harness that runs Claude Code and  Codex together as one system by mvschwarz *(9.1k ⭐)*
+- ⌨️ 🔷 **[openrig](https://github.com/mvschwarz/openrig)** 🤖 R:🔴 M:🟢 — Multi-agent harness that runs Claude Code and  Codex together as one system by mvschwarz *(9.1k ⭐)*
 - 📚 ⭐ **[jarvis](https://github.com/adewaskar/jarvis)** 🤖 R:🔴 M:🟢 — J.A.R.V.I.S for automating your daily tasks using Claude Code by adewaskar *(1.1k ⭐)*
 - ⌨️ 🔷 **[tuios](https://github.com/Gaurav-Gosain/tuios)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. by Gaurav-Gosain *(7k ⭐)*
 - 📚 🔷 **[simstudioai/sim](https://github.com/simstudioai/sim)** ▶ Runs 🤖🖱️🧠 R:🔴 M:🟢 — Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer for your AI workforce. by simstudioai *(30.3k ⭐)*
