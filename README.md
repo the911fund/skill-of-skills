@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,900,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-18 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-18 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -1323,7 +1323,7 @@
 - 📚 🔷 **[penso/arbor](https://github.com/penso/arbor)** 🤖🧠 R:🔴 M:🟢 — Run agentic coding workflows in a fully native desktop app for Git worktrees, terminals, and diffs. by penso *(843 ⭐)*
 - 📚 🔷 **[divine-mobile](https://github.com/divinevideo/divine-mobile)** 🤖🧠 R:🔴 M:🟢 — Flutter app for iOS, Android, macOS, and web supporting recording, editing, and sharing 6-second looping videos; social engagement via Nostr with follows, likes, reposts, and comments; content discovery through home feed, explore, hashtags, and curated lists; and creator analytics and monetization surfaces. by divinevideo *(264 ⭐)*
 - 📦 🔶 **[appllama-skills](https://github.com/Appllama/appllama-skills)** 🤖 R:🟡 M:🟢 — A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens. by Appllama *(6.2k ⭐)*
-- 📚 🔶 **[openai/openai-cs-agents-demo](https://github.com/openai/openai-cs-agents-demo)** 🔧 R:🟢 M:🟠 — Demo of a customer service use case implemented with the OpenAI Agents SDK by openai *(6.6k ⭐)*
+- 📚 🔶 **[openai/openai-cs-agents-demo](https://github.com/openai/openai-cs-agents-demo)** 🔧 R:🟢 M:🔴 — Demo of a customer service use case implemented with the OpenAI Agents SDK by openai *(6.6k ⭐)*
 - ⌨️ 🔷 **[pilot-shell](https://github.com/maxritter/qualitylayer)** 🤖 R:⚫ M:🟢 — How real engineers run Claude Code and Codex: spec-driven planning, enforced TDD, persistent memory, and quality enforcement on all levels. Make your agents production-ready. by maxritter *(2.2k ⭐)*
 - 📄 🔷 **[Kami](https://github.com/tw93/Kami)** ▶ Runs 🤖 R:🟢 M:🟢 — 👩‍🚒 Good content deserves good paper. by tw93 *(12.9k ⭐)*
 - 📚 ⭐ **[claude-code](https://github.com/timothywarner-org/claude-code)** 🤖🧠 R:🟡 M:🟠 — Claude Code and Large-Context Reasoning (O'Reilly Live Learning) by timothywarner-org *(224 ⭐)*
