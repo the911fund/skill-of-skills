@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,900,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-19 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-19 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📚 ⭐ **[Pojun](https://github.com/chu0119/Pojun)** 🤖🧠 R:🟡 M:🟢 — AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版 by chu0119 *(911 ⭐)* — discovered Dec 19
+- 🔗 ⭐ **[knolo-core](https://github.com/HiveForensics-AI/knolo-core)** 🤖🧠 R:🟡 M:🟢 — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. by HiveForensics-AI *(295 ⭐)* — discovered Dec 19
 - 📚 ⭐ **[hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution)** 🤖 R:🟡 M:🟢 — ⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA by NousResearch *(6k ⭐)* — discovered Dec 18
-- 📄 🔷 **[prompt-master](https://github.com/nidhinjs/prompt-master)** 🤖 R:🟡 M:🟢 — A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention by nidhinjs *(17.1k ⭐)* — discovered Dec 18
-- 🔗 🔶 **[weather-mcp-server](https://github.com/ezh0v/weather-mcp-server)** 🔧 R:🟡 M:✅ — A lightweight Model Context Protocol (MCP) server that enables AI assistants like Claude to retrieve and interpret real-time weather data. Discuss on Hacker News: by ezh0v *(247 ⭐)* — discovered Dec 18
 - 📚 🔷 **[geo-mcp-servers](https://github.com/sparkgeo/geo-mcp-servers)** 🤖 R:🟡 M:🟢 — A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observation work — geocoding, routing, PostGIS, STAC/imagery, QGIS/ArcGIS, weather, and the commercial location platforms. by sparkgeo *(280 ⭐)* — discovered Dec 18
-- 📦 🔷 **[awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** 🤖 R:🟡 M:🟢 — Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. by gamedev-skills *(16.4k ⭐)* — discovered Dec 18
+- 📄 🔷 **[prompt-master](https://github.com/nidhinjs/prompt-master)** 🤖 R:🟡 M:🟢 — A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention by nidhinjs *(17.1k ⭐)* — discovered Dec 18
 
 ---
 
@@ -822,7 +822,7 @@
 - 📚 🔶 **[Gennadiyev/STS2MCP](https://github.com/Gennadiyev/STS2MCP)** ▶ Runs 🤖🧠 R:🔴 M:✅ — Full agentic runs for Slay the Spire 2. A mod that exposes in-game state, and the MCP server for the mod. by Gennadiyev *(562 ⭐)*
 - ⌨️ 🔶 **[open-responses](https://github.com/open-responses/open-responses)** ▶ Runs 🤖 R:🟡 M:🔴 — Self-hosted alternative to OpenAI's Responses API compatible with Agents SDK and works with all model providers (Claude/R1/Qwen/Ollama etc) by open-responses *(239 ⭐)*
 - 📚 🔶 **[mcp](https://github.com/IBM/mcp)** 🔧 R:🟢 M:🟢 — A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM. by IBM *(423 ⭐)*
-- 📚 🔶 **[run-llama/agentfs-claude](https://github.com/run-llama/agentfs-claude)** 🧠 R:🟡 M:🟠 — Run Claude Code/Codex within AgentFS, orchestrated by LlamaIndex Workflows by run-llama *(323 ⭐)*
+- 📚 🔶 **[run-llama/agentfs-claude](https://github.com/run-llama/agentfs-claude)** 🧠 R:🟡 M:🔴 — Run Claude Code/Codex within AgentFS, orchestrated by LlamaIndex Workflows by run-llama *(323 ⭐)*
 - ⌨️ 🔶 **[coding-tool](https://github.com/CooperJiang/coding-tool)** ▶ Runs 🧠 R:🟡 M:🔴 — claudecode|codex|gemini  cli增强工具。 by CooperJiang *(413 ⭐)*
 - 📚 🔶 **[agent-skills-discovery-rfc](https://github.com/cloudflare/agent-skills-discovery-rfc)** 🔧 R:🟢 M:🟠 — A mechanism for discovering Agent Skills using the .well-known URI path prefix as specified in RFC 8615 for discovering Agent Skills. by cloudflare *(418 ⭐)*
 - 🔗 🔶 **[kleneway/awesome-cursor-mpc-server](https://github.com/kleneway/awesome-cursor-mpc-server)** 🔧 R:🟡 M:🔴 — Example of an MCP server with custom tools that can be called directly from cursor by kleneway *(339 ⭐)*
@@ -835,6 +835,7 @@
 - 📚 🔶 **[next-skills](https://github.com/vercel-labs/next-skills)** 🤖🧠 R:🟢 M:🟠 — This repository previously hosted Next.js agent skills for AI coding workflows. The skills have been moved to the Next.js repository and are now installed via `npx skills add vercel/next.js`, including workflow skills like next-cache-components-optimizer and next-cache-components-adoption. Reference knowledge formerly delivered as skills is now automatically provided through bundled docs and auto-generated AGENTS.md/CLAUDE.md files in Next.js 16.3+. by vercel-labs *(996 ⭐)*
 - 📚 🔶 **[ng-in-viewport](https://github.com/k3nsei/ng-in-viewport)** 🤖🔧 R:🟢 M:✅ — Allows us to check if an element is within the browsers visual viewport by k3nsei *(227 ⭐)*
 - 🔗 🔶 **[better-icons](https://github.com/better-auth/better-icons)** ▶ Runs 🤖 R:🟢 M:✅ — Skill and MCP server for searching and retrieving icons by better-auth *(1.5k ⭐)*
+- 🔗 🔶 **[weather-mcp-server](https://github.com/ezh0v/weather-mcp-server)** 🔧 R:🟡 M:✅ — A lightweight Model Context Protocol (MCP) server that enables AI assistants like Claude to retrieve and interpret real-time weather data. Discuss on Hacker News: by ezh0v *(247 ⭐)*
 - ⌨️ 🔶 **[cute-claude-hooks](https://github.com/gugug168/cute-claude-hooks)** 🤖 R:🟡 M:🟠 — 🌸 Claude Code 界面汉化工具 + 实用 Hooks 集合 by gugug168 *(205 ⭐)*
 - ⌨️ 🔶 **[cc-cli](https://github.com/cjh-store/cc-cli)** ▶ Runs 🔧 R:🔴 M:✅ — claude code工具集合 by cjh-store *(321 ⭐)*
 - ⌨️ 🔶 **[qwen3_asr_rs](https://github.com/second-state/qwen3_asr_rs)** ✓ Loads clean 🤖 R:🟡 M:✅ — Rust implementation of Qwen3-ASR automatic speech recognition by second-state *(258 ⭐)*
@@ -1174,6 +1175,7 @@
 - 📚 🔷 **[claude-quickstarts](https://github.com/anthropics/claude-quickstarts)** 🤖 R:🟡 M:🟢 — A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API by anthropics *(22.8k ⭐)*
 - 📦 🔷 **[cinetic](https://github.com/Leonxlnx/cinetic)** 🤖 R:🟡 M:🟢 — Cinematic launch films and motion design from code, directed by your coding agent. by Leonxlnx *(4.2k ⭐)*
 - 📚 🔷 **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** 🤖🧠 R:🟡 M:🟢 — 100+ AI Agent & RAG apps you can actually run — clone, customize, ship. by Shubhamsaboo *(148.5k ⭐)*
+- 📦 🔷 **[awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** 🤖 R:🟡 M:🟢 — Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. by gamedev-skills *(16.4k ⭐)*
 - 📚 ⭐ **[JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Clone any website with one command using AI coding agents by JCodesMore *(41.3k ⭐)*
 - 📦 ⭐ **[superpowers](https://github.com/obra/superpowers)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An agentic skills framework & software development methodology that works. by obra *(340.5k ⭐)*
 - 📦 ⭐ **[BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Breakthrough Method for Agile Ai Driven Development by bmad-code-org *(57k ⭐)*
