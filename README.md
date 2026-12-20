@@ -7,9 +7,9 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,900,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
+**1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 23,900,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-20 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-20 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- ⌨️ 🔷 **[azure-dev](https://github.com/Azure/azure-dev)** 🤖🧠 R:🟡 M:🟢 — A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor. by Azure *(577 ⭐)* — discovered Dec 20
+- 📚 ⭐ **[freehire](https://github.com/strelov1/freehire)** 🤖🖱️🧠 R:🟡 M:🟢 — Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension. by strelov1 *(4.1k ⭐)* — discovered Dec 20
+- ⌨️ 🔷 **[mistral-vibe](https://github.com/mistralai/mistral-vibe)** 🤖🧠 R:🟡 M:🟢 — Minimal CLI coding agent by Mistral by mistralai *(5.7k ⭐)* — discovered Dec 20
+- ⌨️ ⭐ **[reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** 🤖🧠 R:🟡 M:🟢 — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. by kalil0321 *(6.4k ⭐)* — discovered Dec 20
 - 📚 ⭐ **[Pojun](https://github.com/chu0119/Pojun)** 🤖🧠 R:🟡 M:🟢 — AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版 by chu0119 *(917 ⭐)* — discovered Dec 19
-- 🔗 ⭐ **[knolo-core](https://github.com/HiveForensics-AI/knolo-core)** 🤖🧠 R:🟡 M:🟢 — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. by HiveForensics-AI *(497 ⭐)* — discovered Dec 19
-- 📚 ⭐ **[hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution)** 🤖 R:🟡 M:🟢 — ⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA by NousResearch *(6k ⭐)* — discovered Dec 18
-- 📚 🔷 **[geo-mcp-servers](https://github.com/sparkgeo/geo-mcp-servers)** 🤖 R:🟡 M:🟢 — A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observation work — geocoding, routing, PostGIS, STAC/imagery, QGIS/ArcGIS, weather, and the commercial location platforms. by sparkgeo *(282 ⭐)* — discovered Dec 18
-- 🔗 🔶 **[weather-mcp-server](https://github.com/ezh0v/weather-mcp-server)** 🔧 R:🟡 M:✅ — A lightweight Model Context Protocol (MCP) server that enables AI assistants like Claude to retrieve and interpret real-time weather data. Discuss on Hacker News: by ezh0v *(247 ⭐)* — discovered Dec 18
 
 ---
 
@@ -627,6 +627,7 @@
 - 🔗 🔷 **[mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript)** 🤖 R:🟡 M:🟢 — DataForSEO API modelcontextprotocol server by dataforseo *(270 ⭐)*
 - 📚 🔷 **[nativewind](https://github.com/nativewind/nativewind)** 🤖 R:🟡 M:🟢 — The utility-first workflow you love from Tailwind CSS in your React Native applications. by nativewind *(8.1k ⭐)*
 - ⌨️ ⭐ **[termly-cli](https://github.com/termly-dev/termly-cli)** ▶ Runs 🤖 R:🔴 M:✅ — Mobile companion for Claude Code, Gemini CLI & OpenCode. Encrypted, remote by termly-dev *(321 ⭐)*
+- 📚 🔷 **[geo-mcp-servers](https://github.com/sparkgeo/geo-mcp-servers)** 🤖 R:🟡 M:🟢 — A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observation work — geocoding, routing, PostGIS, STAC/imagery, QGIS/ArcGIS, weather, and the commercial location platforms. by sparkgeo *(282 ⭐)*
 - 📚 🔷 **[PhoneClaw](https://github.com/kellyvv/PhoneClaw)** 🤖 R:🟡 M:🟢 — Mobile-native local AI Agent framework for phones and edge devices, with an iOS runtime, fully offline local path, on-device models, native iOS Skills, and optional Mac Gateway inference by kellyvv *(1.3k ⭐)*
 - 🔗 🔷 **[open-webSearch](https://github.com/Aas-ee/open-webSearch)** ▶ Runs 🤖 R:🟡 M:🟢 — Multi-engine MCP server, CLI, and local daemon for agent web search and content retrieval — skill-guided workflows, no API keys. by Aas-ee *(2k ⭐)*
 - 📚 🔷 **[drona23/claude-token-efficient](https://github.com/drona23/claude-token-efficient)** 🤖🧠 R:🟢 M:🟠 — One CLAUDE.md file. Keeps Claude responses terse. Reduces output verbosity on heavy workflows. Drop-in, no code changes. by drona23 *(6.3k ⭐)*
@@ -836,6 +837,7 @@
 - 📚 🔶 **[next-skills](https://github.com/vercel-labs/next-skills)** 🤖🧠 R:🟢 M:🟠 — This repository previously hosted Next.js agent skills for AI coding workflows. The skills have been moved to the Next.js repository and are now installed via `npx skills add vercel/next.js`, including workflow skills like next-cache-components-optimizer and next-cache-components-adoption. Reference knowledge formerly delivered as skills is now automatically provided through bundled docs and auto-generated AGENTS.md/CLAUDE.md files in Next.js 16.3+. by vercel-labs *(996 ⭐)*
 - 📚 🔶 **[ng-in-viewport](https://github.com/k3nsei/ng-in-viewport)** 🤖🔧 R:🟢 M:✅ — Allows us to check if an element is within the browsers visual viewport by k3nsei *(227 ⭐)*
 - 🔗 🔶 **[better-icons](https://github.com/better-auth/better-icons)** ▶ Runs 🤖 R:🟢 M:✅ — Skill and MCP server for searching and retrieving icons by better-auth *(1.5k ⭐)*
+- 🔗 🔶 **[weather-mcp-server](https://github.com/ezh0v/weather-mcp-server)** 🔧 R:🟡 M:✅ — A lightweight Model Context Protocol (MCP) server that enables AI assistants like Claude to retrieve and interpret real-time weather data. Discuss on Hacker News: by ezh0v *(247 ⭐)*
 - ⌨️ 🔶 **[cute-claude-hooks](https://github.com/gugug168/cute-claude-hooks)** 🤖 R:🟡 M:🟠 — 🌸 Claude Code 界面汉化工具 + 实用 Hooks 集合 by gugug168 *(205 ⭐)*
 - ⌨️ 🔶 **[cc-cli](https://github.com/cjh-store/cc-cli)** ▶ Runs 🔧 R:🔴 M:✅ — claude code工具集合 by cjh-store *(321 ⭐)*
 - ⌨️ 🔶 **[qwen3_asr_rs](https://github.com/second-state/qwen3_asr_rs)** ✓ Loads clean 🤖 R:🟡 M:✅ — Rust implementation of Qwen3-ASR automatic speech recognition by second-state *(258 ⭐)*
@@ -1733,6 +1735,7 @@
 - 📚 🔷 **[magpie](https://github.com/yetone/magpie)** 🤖🧠 R:🟡 M:🟢 — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. by yetone *(50.5k ⭐)*
 - 📦 ⭐ **[elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Open-source plugin for designing and reviewing software with agents by google *(27.7k ⭐)*
 - 📦 ⭐ **[html-anything](https://github.com/nexu-io/openmotion)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — ✨ The agentic HTML editor — your local AI agent writes the HTML, you ship it. 🚀 75 Skills × 9 Surfaces (magazine · deck · poster · XHS / tweet · prototype · data report · Hyperframes) 🛡️ Sandboxed preview · 📤 1-click to WeChat / X / Zhihu / HTML / PNG 🔑 Zero API key — Claude Code / Cursor / Codex / Gemini / Copilot / OpenCode / Qwen / Aider. by nexu-io *(20.4k ⭐)*
+- 🔗 ⭐ **[knolo-core](https://github.com/HiveForensics-AI/knolo-core)** 🤖🧠 R:🟡 M:🟢 — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. by HiveForensics-AI *(497 ⭐)*
 - 🔗 ⭐ **[davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp)** 🤖🖱️🧠🏄📟 R:🔴 M:🟢 — MCP server integration for DaVinci Resolve Studio by samuelgursky *(4.9k ⭐)*
 - 🔌 ⭐ **[treg](https://github.com/superdesigndev/treg)** 🤖🧠 R:🔴 M:🟢 — OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn by superdesigndev *(11.1k ⭐)*
 - 📦 ⭐ **[AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** 🤖🖱️🧠 R:🟡 M:🟢 — Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files. by Marker-Inc-Korea *(6.4k ⭐)*
@@ -1744,6 +1747,7 @@
 - 📚 🔷 **[Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat)** 🤖🧠 R:🟡 M:🟢 — Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V by AtomicBot-ai *(4k ⭐)*
 - 📚 🔷 **[moss](https://github.com/usemoss/moss)** ✓ Loads clean 🤖🖱️🧠 R:🟡 M:🟢 — Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API. by usemoss *(6.3k ⭐)*
 - 📚 🔷 **[auto-ontology](https://github.com/NVIDIA/auto-ontology)** 🤖🖱️🧠 R:🟡 M:🟢 — Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows. by NVIDIA *(20.6k ⭐)*
+- 📚 ⭐ **[hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution)** 🤖 R:🟡 M:🟢 — ⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA by NousResearch *(6k ⭐)*
 - 📚 ⭐ **[agenticSeek](https://github.com/Fosowl/agenticSeek)** 🔧 R:🔴 M:🟢 — Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. by Fosowl *(27.8k ⭐)*
 - 📚 🔷 **[dsh-desktop](https://github.com/dataelement/dsh-desktop)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版 by dataelement *(20.8k ⭐)*
 - 📚 ⭐ **[cmux](https://github.com/manaflow-ai/cmux)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability. by manaflow-ai *(29.3k ⭐)*
