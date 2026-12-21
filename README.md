@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,000,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-21 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-21 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -290,7 +290,6 @@
 - ⌨️ 🔷 **[mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap)** 🤖🧠 R:🟡 M:🟢 — Reliable model swapping for any local OpenAI/Anthropic compatible server - llama.cpp, vllm, etc by mostlygeek *(6.6k ⭐)*
 - 📄 🔷 **[prompt-master](https://github.com/nidhinjs/prompt-master)** 🤖 R:🟡 M:🟢 — A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention by nidhinjs *(17.3k ⭐)*
 - 📚 ⭐ **[reader](https://github.com/jina-ai/reader)** 🤖 R:🟡 M:🟢 — Convert any URL to an LLM-friendly input with a simple prefix https://r.jina.ai/ by jina-ai *(12.3k ⭐)*
-- 📚 🔷 **[musistudio/claude-code-router](https://github.com/musistudio/claude-code-router)** 🤖 R:🟡 M:🟢 — Use Claude Code as the foundation for coding infrastructure, allowing you to decide how to interact with the model while enjoying updates from Anthropic. by musistudio *(38.7k ⭐)*
 - 🔗 ⭐ **[unifi-mcp](https://github.com/sirkirby/unifi-mcp)** 🤖🖱️🧠 R:🔴 M:🟢 — MCP servers for the UniFi suite of applications, Network, Protect, Access, and Drive by sirkirby *(1.3k ⭐)*
 - 📄 ⭐ **[modlens](https://github.com/liustack/modlens)** 🤖🧠 R:🟡 M:🟢 — The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网第一个 DeepSeek Harness 视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。 by liustack *(5.2k ⭐)*
 - 📦 ⭐ **[browserbase/skills](https://github.com/browserbase/skills)** 🤖 R:🟡 M:🟢 — Browserbase's official collection of agent skills to access the web. by browserbase *(3.8k ⭐)*
@@ -361,6 +360,7 @@
 - 📚 🔷 **[Kong/insomnia](https://github.com/Kong/insomnia)** 🤖🧠 R:🟡 M:🟢 — The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage. by Kong *(40.2k ⭐)*
 - 🔗 ⭐ **[coding-tools-mcp](https://github.com/xyTom/coding-tools-mcp)** 🔧 R:🔴 M:🟢 — Give any AI agent the ability to code by xyTom *(1.3k ⭐)*
 - 📚 🔷 **[vercel/ai](https://github.com/vercel/ai)** 🤖🖱️🧠 R:🟡 M:🟢 — The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents  by vercel *(28.7k ⭐)*
+- 📚 🔷 **[musistudio/claude-code-router](https://github.com/musistudio/claude-code-router)** 🤖 R:🟡 M:🟢 — Use Claude Code as the foundation for coding infrastructure, allowing you to decide how to interact with the model while enjoying updates from Anthropic. by musistudio *(38.7k ⭐)*
 - 📚 ⭐ **[pg_textsearch](https://github.com/timescale/pg_textsearch)** 🤖🧠 R:🟢 M:🟢 — PostgreSQL extension for BM25 relevance-ranked full-text search. Postgres OSS licensed. by timescale *(4.1k ⭐)*
 - 📚 🔷 **[csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk)** 🤖 R:🟢 M:🟢 — The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft. by modelcontextprotocol *(4.7k ⭐)*
 - 📦 🔷 **[agent-skills](https://github.com/supabase/agent-skills)** 🤖🧠 R:🟢 M:🟢 — Agent Skills to help developers using AI agents with Supabase by supabase *(3.3k ⭐)*
@@ -675,7 +675,7 @@
 - 📚 🔷 **[indicator](https://github.com/cinar/indicator)** 🤖 R:🟢 M:🟢 — Indicator Go delivers a rich set of technical analysis indicators, customizable strategies, and a powerful backtesting framework. No dependencies, just pure simplicity. ✨ See how! 👀 by cinar *(2k ⭐)*
 - 🔌 ⭐ **[claude-stt](https://github.com/jarrodwatts/claude-stt)** ▶ Runs 🤖 R:🟡 M:🟠 — Speech-to-text input for Claude Code with live streaming dictation by jarrodwatts *(364 ⭐)*
 - 📄 🔷 **[OpenClaw-Skill](https://github.com/win4r/OpenClaw-Skill)** 🤖🧠 R:🔴 M:🟢 — A comprehensive agent skill providing installation, configuration, channel management, gateway operations, multi-agent routing, browser automation, plugin system setup, automation workflows, security hardening, and troubleshooting capabilities for OpenClaw, a self-hosted multi-channel AI agent gateway. by win4r *(314 ⭐)*
-- ⌨️ 🔷 **[MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — Kimi Code CLI is your next CLI agent. by MoonshotAI *(11.4k ⭐)*
+- ⌨️ 🔷 **[MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli)** ▶ Runs 🤖🧠 R:🟢 M:✅ — Kimi Code CLI is your next CLI agent. by MoonshotAI *(11.4k ⭐)*
 - 🔗 🔷 **[mcp-server-12306](https://github.com/drfccv/mcp-server-12306)** 🔧 R:🟢 M:🟢 — 12306 MCP Server​​ 是一个基于 ​​Model Context Protocol (MCP)​​ 的高性能火车票查询后端系统。它通过标准化接口提供官方 12306 的实时数据服务，包括余票查询、车站信息、列车经停站、中转换乘方案等核心功能。 by drfccv *(436 ⭐)*
 - 🔗 🔶 **[mcp-youtube-transcript](https://github.com/jkawamoto/mcp-youtube-transcript)** ▶ Runs 🔧 R:🟢 M:🟢 — MCP server retrieving transcripts of YouTube videos by jkawamoto *(510 ⭐)*
 - ⌨️ 🔷 **[tinte](https://github.com/Railly/tinte)** 🤖 R:🟡 M:🟢 — Agent-native design system infrastructure. Generate, compile, install, and preview design systems from one source of truth. by Railly *(639 ⭐)*
