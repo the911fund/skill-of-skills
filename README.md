@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,000,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-21 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-21 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- ⌨️ 🔷 **[NOCA](https://github.com/NVIDIA/NOCA)** 🤖🧠 R:🟡 M:🟢 — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. by NVIDIA *(4.8k ⭐)* — discovered Dec 21
+- 📦 ⭐ **[Skills](https://github.com/MengTo/Skills)** 🤖 R:🟡 M:🟢 — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. by MengTo *(12k ⭐)* — discovered Dec 21
 - 📦 ⭐ **[internet-court-skill](https://github.com/internet-court/internet-court-skill)** 🤖🧠 R:🟡 M:🟢 — The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent Skill / Claude Code plugin. by internet-court *(7.4k ⭐)* — discovered Dec 21
 - ⌨️ ⭐ **[mcpc](https://github.com/apify/mcpc)** 🤖🧠 R:🟡 M:🟢 — The most compatible MCP CLI client. Supports: Tools, Resources, Prompts, Completions, Tasks, Skills, stdio and streamable HTTP, MCP versions 2024-10-07 through 2026-07-28, persistent sessions, OAuth 2.1 with DCR, CIMD, client credentials, and ID-JAG, OS keychain, --json for code mode, grep for tool discovery, proxy for AI sandboxes, x402, and more. by apify *(1.1k ⭐)* — discovered Dec 21
 - ⌨️ ⭐ **[ima2-gen](https://github.com/lidge-ai/ima2-gen)** 🤖🧠 R:🟡 M:🟢 — Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers. by lidge-ai *(955 ⭐)* — discovered Dec 21
-- ⌨️ 🔷 **[azure-dev](https://github.com/Azure/azure-dev)** 🤖🧠 R:🟡 M:🟢 — A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor. by Azure *(580 ⭐)* — discovered Dec 20
-- 📚 ⭐ **[freehire](https://github.com/strelov1/freehire)** 🤖🖱️🧠 R:🟡 M:🟢 — Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension. by strelov1 *(4.1k ⭐)* — discovered Dec 20
 
 ---
 
@@ -894,7 +894,7 @@
 - 📦 🔷 **[product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and any SKILL.md agent. by Trystan-SA *(2.1k ⭐)*
 - ⌨️ 🔷 **[dev-browser](https://github.com/SawyerHood/dev-browser)** 🤖🧠 R:🟡 M:🟢 — A Claude Skill to give your agent the ability to use a web browser by SawyerHood *(6.8k ⭐)*
 - 📚 🔷 **[pingcap/tidb](https://github.com/pingcap/tidb)** 🤖🧠 R:🟡 M:🟢 — TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling. by pingcap *(40.8k ⭐)*
-- 📚 🔷 **[fara](https://github.com/microsoft/fara)** ▶ Runs 🔧 R:🟡 M:🟢 — Fara-7B: An Efficient Agentic Model for Computer Use by microsoft *(6.3k ⭐)*
+- 📚 🔷 **[fara](https://github.com/microsoft/fara)** ▶ Runs 🔧 R:🟡 M:🟠 — Fara-7B: An Efficient Agentic Model for Computer Use by microsoft *(6.3k ⭐)*
 - ⌨️ 🔷 **[terminaI](https://github.com/Prof-Harita/terminaI)** 🧠 R:⚫ M:🟢 — Open-source, local-first alternative to Cowork-style computer assistants: real PTY terminal ops, explicit approvals, JSONL audit logs. Windows + Linux + macOS. Model agnostic. by Prof-Harita *(428 ⭐)*
 - 🔌 🔷 **[superpowers-chrome](https://github.com/obra/superpowers-chrome)** 🤖 R:⚫ M:🟢 — Claude Code plugin for direct Chrome browser control via DevTools Protocol - zero dependencies by obra *(382 ⭐)*
 - 📦 🔷 **[buttercut](https://github.com/barefootford/buttercut)** 🤖 R:🔴 M:🟢 — Edit Video with Claude Code by barefootford *(638 ⭐)*
@@ -1271,6 +1271,7 @@
 - 📄 🔷 **[Kami](https://github.com/tw93/Kami)** 🤖 R:🟢 M:🟢 — 👩‍🚒 Good content deserves good paper. by tw93 *(12.9k ⭐)*
 - 📚 🔷 **[CADAM](https://github.com/Adam-CAD/CADAM)** 🖱️ R:🟢 M:🟢 — CADAM is the open source text-to-CAD web application by Adam-CAD *(5.5k ⭐)*
 - 📚 ⭐ **[rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server)** ✓ Loads clean 🤖🖱️🧠 R:🟡 M:🟢 — High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model providers, 8+ vector databases, and agent orchestration, all from your IDE. Includes VS Code extension, TypeScript/Python SDKs, and Docker deployment. by rocketride-org *(19.8k ⭐)*
+- ⌨️ 🔷 **[azure-dev](https://github.com/Azure/azure-dev)** 🤖🧠 R:🟡 M:🟢 — A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor. by Azure *(580 ⭐)*
 - ⌨️ ⭐ **[harbor](https://github.com/av/harbor)** 🤖🧠 R:⚫ M:🟢 — One command brings a complete pre-wired LLM stack with hundreds of services to explore. by av *(3.3k ⭐)*
 - 📚 🔷 **[microsoft/agent-lightning](https://github.com/microsoft/agent-lightning)** 🤖 R:🟡 M:🟢 — The absolute trainer to light up AI agents. by microsoft *(19.1k ⭐)*
 - ⌨️ 🔷 **[xming521/WeClone](https://github.com/xming521/WeClone)** ▶ Runs 🖱️ R:🟡 M:🟢 — 🚀 One-stop solution for creating your AI twin from chat history 💡 Fine-tune LLMs with your chat logs to capture your unique style, then bind to a chatbot to bring your digital self to life.   by xming521 *(18.5k ⭐)*
@@ -1802,6 +1803,7 @@
 - 📚 ⭐ **[agenticos](https://github.com/vstorm-co/agenticos)** 🤖🧠 R:🟡 M:🟢 — Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI. by vstorm-co *(1.1k ⭐)*
 - 📚 🔷 **[ax](https://github.com/google/ax)** 🔧 R:🔴 M:🟢 — Google's open agentic orchestration runtime by google *(15.4k ⭐)*
 - 📦 ⭐ **[agentii-investment-intelligence](https://github.com/agentii-ai/agentii-investment-intelligence)** 🤖 R:🟡 M:🟢 — Claude-type skills for institutional equity research — 25 AI agent skills with SEC   filings, XBRL financials, earnings calendars, DCF/comps/LBO models, and PPT   generation. Powered by agentii.ai data plane. Works with Claude Code, OpenCode,   Codex, OpenClaw, Goose. by agentii-ai *(218 ⭐)*
+- 📚 ⭐ **[freehire](https://github.com/strelov1/freehire)** 🤖🖱️🧠 R:🟡 M:🟢 — Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension. by strelov1 *(4.1k ⭐)*
 - 📦 ⭐ **[AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research. by Orchestra-Research *(15.3k ⭐)*
 - 📚 ⭐ **[laya](https://github.com/aayushch/laya)** 🤖 R:🔴 M:🟢 — Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK. by aayushch *(857 ⭐)*
 - 🔗 🔷 **[mcp](https://github.com/awslabs/mcp)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — Open source MCP Servers for AWS by awslabs *(10k ⭐)*
