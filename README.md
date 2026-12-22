@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,100,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-22 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-22 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -63,10 +63,10 @@
 
 > Quality-gated momentum — what's genuinely gaining traction right now.
 
+- 🔥 📦 ⭐ **[superpowers](https://github.com/obra/superpowers)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An agentic skills framework & software development methodology that works. by obra *(341.9k ⭐)*
 - 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(506.9k ⭐)*
 - 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🔴 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(326.4k ⭐)*
 - 🔥 📦 ⭐ **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(217.8k ⭐)*
-- 🔥 📦 ⭐ **[superpowers](https://github.com/obra/superpowers)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An agentic skills framework & software development methodology that works. by obra *(341.9k ⭐)*
 - 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(354.8k ⭐)*
 - 🔥 📚 ⭐ **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Write HTML. Render video. Built for agents. by heygen-com *(111.6k ⭐)*
 - 🔥 📚 🔷 **[t3code](https://github.com/pingdotgg/t3code)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — T3 Code is an agent harness control surface that enables remote control of coding agents like Claude Code, Codex, Cursor, Grok Build, OpenCode, and Google Antigravity through mobile, web, and desktop apps. It provides agent management, remote access, permission modes, keyboard shortcuts, project settings, and MCP integration for connecting outside agents. by pingdotgg *(107.9k ⭐)*
