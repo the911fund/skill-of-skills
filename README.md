@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,100,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-22 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-22 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 🔗 🔷 **[scansci-pdf](https://github.com/Rimagination/scansci-pdf)** 🤖🧠 R:🟡 M:🟢 — 用 DOI、arXiv 链接或文献清单批量下载可访问的论文 PDF，导出引用。Academic paper search, batch PDF download and citation export via MCP server, CLI or agent skill. by Rimagination *(1.3k ⭐)* — discovered Dec 22
+- 📚 🔷 **[Nubase](https://github.com/OtterMind/Nubase)** 🤖 R:🟡 M:🟢 — 🔥🔥🔥 Turn AI-written code into real apps. Nubase is an open-source, AI-native backend platform for AI Coding, agentic applications, and modern product teams: Memory, Database, Storage, and Auth in one self-hostable service. by OtterMind *(582 ⭐)* — discovered Dec 22
 - 📦 🔷 **[google-ads-skills](https://github.com/Ryze-AI-Adgent/google-ads-skills)** 🤖🧠 R:🟡 M:🟢 — Google Ads Claude skills by Ryze AI for account audits, search terms, Smart Bidding, and Performance Max. by Ryze-AI-Adgent *(270 ⭐)* — discovered Dec 22
+- 🔗 🔷 **[scansci-pdf](https://github.com/Rimagination/scansci-pdf)** 🤖🧠 R:🟡 M:🟢 — 用 DOI、arXiv 链接或文献清单批量下载可访问的论文 PDF，导出引用。Academic paper search, batch PDF download and citation export via MCP server, CLI or agent skill. by Rimagination *(1.3k ⭐)* — discovered Dec 22
 - ⌨️ 🔷 **[NOCA](https://github.com/NVIDIA/NOCA)** 🤖🧠 R:🟡 M:🟢 — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. by NVIDIA *(6.6k ⭐)* — discovered Dec 21
 - 📦 ⭐ **[Skills](https://github.com/MengTo/Skills)** 🤖 R:🟡 M:🟢 — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. by MengTo *(12.6k ⭐)* — discovered Dec 21
-- 📦 ⭐ **[internet-court-skill](https://github.com/internet-court/internet-court-skill)** 🤖🧠 R:🟡 M:🟢 — The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent Skill / Claude Code plugin. by internet-court *(7.4k ⭐)* — discovered Dec 21
 
 ---
 
@@ -206,6 +206,7 @@
 - 📚 🔷 **[univer](https://github.com/dream-num/univer)** ▶ Runs 🔧 R:🟡 M:🟢 — The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime. by dream-num *(32.7k ⭐)*
 - 📚 🔷 **[langflow](https://github.com/langflow-ai/langflow)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — Langflow is a powerful tool for building and deploying AI-powered agents and workflows. by langflow-ai *(157.4k ⭐)*
 - 🔗 ⭐ **[homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp)** 🤖🧠 R:🔴 M:🟢 — The Unofficial and Awesome Home Assistant MCP Server by homeassistant-ai *(8.5k ⭐)*
+- 📦 ⭐ **[internet-court-skill](https://github.com/internet-court/internet-court-skill)** 🤖🧠 R:🟡 M:🟢 — The trust layer for agent-to-agent commerce — natural-language mandates, ERC-7710 delegated permissions, x402 payments, escrow, and dispute resolution as one open, catch-all Agent Skill / Claude Code plugin. by internet-court *(7.4k ⭐)*
 - 📚 🔷 **[composio](https://github.com/ComposioHQ/composio)** 🤖🧠 R:🟢 M:🟢 — Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action. by ComposioHQ *(31.7k ⭐)*
 - 🔗 🔷 **[soundbox](https://github.com/mirli-ai/soundbox)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Free, open-source, local alternative to ElevenLabs and Suno. AI sound effects, music with lyrics, text-to-speech and voice cloning on your own GPU (Stable Audio, ACE-Step and more). No account, no credits, offline. Windows/macOS app, HTTP API and a 21-tool MCP server for Claude Code and Cursor. by mirli-ai *(542 ⭐)*
 - 📚 ⭐ **[topoteretes/cognee](https://github.com/topoteretes/cognee)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory across sessions with a self-hosted knowledge graph engine. by topoteretes *(34.1k ⭐)*
