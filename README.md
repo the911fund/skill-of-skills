@@ -7,9 +7,9 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,800+ skills** across 10 skill types · **520+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,100,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
+**1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,100,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-22 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-22 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 🔗 ⭐ **[aoci-code](https://github.com/aoci-spec/aoci-code)** 🧠 R:🟡 M:🟢 — A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence. by aoci-spec *(3.4k ⭐)* — discovered Dec 22
+- 📚 🔷 **[gui](https://github.com/brijr/gui)** 🤖🖱️🧠 R:🟡 M:🟢 — Design real interfaces with your own AI agents by brijr *(772 ⭐)* — discovered Dec 22
+- 📦 🔷 **[transitions.dev](https://github.com/Jakubantalik/transitions.dev)** 🤖 R:🟡 M:🟢 — UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow. by Jakubantalik *(7.2k ⭐)* — discovered Dec 22
 - 📚 🔷 **[Nubase](https://github.com/OtterMind/Nubase)** 🤖 R:🟡 M:🟢 — 🔥🔥🔥 Turn AI-written code into real apps. Nubase is an open-source, AI-native backend platform for AI Coding, agentic applications, and modern product teams: Memory, Database, Storage, and Auth in one self-hostable service. by OtterMind *(582 ⭐)* — discovered Dec 22
 - 📦 🔷 **[google-ads-skills](https://github.com/Ryze-AI-Adgent/google-ads-skills)** 🤖🧠 R:🟡 M:🟢 — Google Ads Claude skills by Ryze AI for account audits, search terms, Smart Bidding, and Performance Max. by Ryze-AI-Adgent *(270 ⭐)* — discovered Dec 22
-- 🔗 🔷 **[scansci-pdf](https://github.com/Rimagination/scansci-pdf)** 🤖🧠 R:🟡 M:🟢 — 用 DOI、arXiv 链接或文献清单批量下载可访问的论文 PDF，导出引用。Academic paper search, batch PDF download and citation export via MCP server, CLI or agent skill. by Rimagination *(1.3k ⭐)* — discovered Dec 22
-- ⌨️ 🔷 **[NOCA](https://github.com/NVIDIA/NOCA)** 🤖🧠 R:🟡 M:🟢 — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. by NVIDIA *(6.6k ⭐)* — discovered Dec 21
-- 📦 ⭐ **[Skills](https://github.com/MengTo/Skills)** 🤖 R:🟡 M:🟢 — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. by MengTo *(12.6k ⭐)* — discovered Dec 21
 
 ---
 
@@ -573,6 +573,7 @@
 - 📚 🔷 **[bunqueue](https://github.com/egeominotti/bunqueue)** 🤖🧠 R:⚫ M:🟢 — ⚡ High-performance job queue for Bun. SQLite by default, PostgreSQL multi-broker when you scale. DLQ, cron, SQLite S3 backups, and native MCP. No Redis. by egeominotti *(604 ⭐)*
 - 📚 🔷 **[BioClaw](https://github.com/Runchuan-BU/BioClaw)** 🤖 R:🔴 M:🟢 — AI-Powered Bioinformatics Research Assistant. Built on OpenClaw. by Runchuan-BU *(415 ⭐)*
 - 🔗 🔷 **[memtrace-public](https://github.com/syncable-dev/memtrace-public)** 🤖 R:🟡 M:🟢 — Structural memory for AI coding agents. Bi-temporal graph, MCP-native, zero LLM calls. Cursor · Claude Code · Codex · Hermes · VS Code · Windsurf. by syncable-dev *(516 ⭐)*
+- 🔗 🔷 **[scansci-pdf](https://github.com/Rimagination/scansci-pdf)** 🤖🧠 R:🟡 M:🟢 — 用 DOI、arXiv 链接或文献清单批量下载可访问的论文 PDF，导出引用。Academic paper search, batch PDF download and citation export via MCP server, CLI or agent skill. by Rimagination *(1.3k ⭐)*
 - 🔗 🔷 **[claude-context](https://github.com/zilliztech/claude-context)** 🤖🧠 R:🟢 M:🟢 — Code search MCP for Claude Code. Make entire codebase the context for any coding agent. by zilliztech *(12.8k ⭐)*
 - 📚 🔷 **[MCP-Nest](https://github.com/rekog-labs/MCP-Nest)** 🤖 R:🟡 M:🟢 — A NestJS module to effortlessly create Model Context Protocol (MCP) servers for exposing AI tools, resources, and prompts. by rekog-labs *(738 ⭐)*
 - 🔌 🔷 **[Shopify-AI-Toolkit](https://github.com/Shopify/Shopify-AI-Toolkit)** 🤖 R:🟡 M:🟢 — Agent plugins/extensions for CLIs and IDEs by Shopify *(677 ⭐)*
@@ -1175,6 +1176,7 @@
 - 📄 ⭐ **[huashu-design](https://github.com/alchaincyf/huashu-design)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent by alchaincyf *(32.7k ⭐)*
 - 📚 ⭐ **[OpenMontage](https://github.com/OpenMontageInc/OpenMontage)** 🤖🖱️🧠🏄 R:🔴 M:🟢 — World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio. by OpenMontageInc *(90.3k ⭐)*
 - 📦 ⭐ **[LifeOS](https://github.com/danielmiessler/LifeOS)** ✓ Loads clean 🤖🖱️🧠 R:🔴 M:🟢 — Agentic AI Infrastructure for magnifying HUMAN capabilities. by danielmiessler *(21k ⭐)*
+- 📦 ⭐ **[Skills](https://github.com/MengTo/Skills)** 🤖 R:🟡 M:🟢 — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. by MengTo *(12.6k ⭐)*
 - 📚 ⭐ **[open-design](https://github.com/nexu-io/open-design)** 🤖🧠 R:🔴 M:🟢 — 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / DeepSeek Harness / OpenCode & 20+ CLIs via BYOK. by nexu-io *(113k ⭐)*
 - 📄 🔷 **[archify](https://github.com/tt-a1i/archify)** ▶ Runs 🤖 R:🟡 M:🟢 — Any agent Skill: generate beautiful architecture diagrams with dark/light theme toggle and PNG/JPEG/WebP/SVG export by tt-a1i *(113.1k ⭐)*
 - 📚 ⭐ **[astryx](https://github.com/meta/astryx)** ▶ Runs 🤖 R:🟡 M:🟢 — An open source design system that's fully customizable and agent ready by meta *(36.9k ⭐)*
@@ -1734,6 +1736,7 @@
 - ⌨️ ⭐ **[ruflo](https://github.com/ruvnet/ruflo)** 🤖 R:⚫ M:🟢 — 🌊 The leading agent orchestration platform for Claude. Deploy intelligent multi-agent swarms, coordinate autonomous workflows, and build conversational AI systems. Features    enterprise-grade architecture, distributed swarm intelligence, RAG integration, and native Claude Code / Codex Integration by ruvnet *(84.9k ⭐)*
 - ⌨️ ⭐ **[gastown](https://github.com/gastownhall/gastown)** 🤖🖱️🧠 R:🔴 M:🟢 — Gas Town - multi-agent workspace manager by gastownhall *(19.2k ⭐)*
 - 📚 ⭐ **[AgentTeams](https://github.com/agentscope-ai/AgentTeams)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms. by agentscope-ai *(6.4k ⭐)*
+- ⌨️ 🔷 **[NOCA](https://github.com/NVIDIA/NOCA)** 🤖🧠 R:🟡 M:🟢 — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. by NVIDIA *(6.6k ⭐)*
 - 📚 ⭐ **[harvey](https://github.com/ethanplusai/sellbird)** ▶ Runs 🤖 R:🔴 M:🟢 — Autonomous AI sales agent powered by Claude Code or Codex. Finds prospects, writes cold emails, sends campaigns, handles replies, books meetings. No API keys needed — runs on your Claude or Codex subscriptions. by ethanplusai *(12.1k ⭐)*
 - 📚 🔷 **[magpie](https://github.com/yetone/magpie)** 🤖🧠 R:🟡 M:🟢 — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. by yetone *(51.1k ⭐)*
 - 🔗 ⭐ **[knolo-core](https://github.com/HiveForensics-AI/knolo-core)** 🤖🧠 R:🟡 M:🟢 — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. by HiveForensics-AI *(1.2k ⭐)*
