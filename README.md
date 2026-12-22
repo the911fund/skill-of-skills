@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,100,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-22 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-22 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -1624,7 +1624,7 @@
 - ⌨️ ⭐ **[HALO](https://github.com/context-labs/HALO)** 🤖 R:🟡 M:🟢 — Hierarchal Agent Loop Optimizer by context-labs *(1.2k ⭐)*
 - 📚 🔷 **[hermes-hudui](https://github.com/joeynyc/hermes-hudui)** 🤖🧠 R:🔴 M:🟢 — Web UI consciousness monitor for Hermes — the AI agent with persistent memory by joeynyc *(1.9k ⭐)*
 - 🧠 🔷 **[codex-redteam-mode](https://github.com/chAng-L19/codex-redteam-mode)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — 针对于红队攻击思维做出的red team模式(破限项目，封号概不负责）##可自行适配其他Agent。项目问题请提issue by chAng-L19 *(1.2k ⭐)*
-- ⌨️ 🔷 **[virattt/dexter](https://github.com/virattt/dexter)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — An autonomous agent for deep financial research by virattt *(28.1k ⭐)*
+- ⌨️ 🔷 **[virattt/dexter](https://github.com/virattt/dexter)** ✓ Loads clean 🤖🧠 R:🔴 M:✅ — An autonomous agent for deep financial research by virattt *(28.1k ⭐)*
 - 📄 🔷 **[gilfoyle](https://github.com/axiomhq/gilfoyle)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — An SRE agent that does what you can't. Queries your observability stack. Finds root causes. Doesn't panic. Doesn't guess. Doesn't care about your feelings. You're welcome. by axiomhq *(218 ⭐)*
 - 🔗 🔷 **[AdStrike](https://github.com/capture0x/AdStrike)** 🔧 R:⚫ M:🟢 — AI-powered modular Active Directory red-team framework for authorized penetration testing, AD enumeration, attack-path analysis,   Kerberos/ADCS workflows, reporting, operator automation, and MCP server integration. by capture0x *(523 ⭐)*
 - 🔗 🔷 **[autopentest-ai](https://github.com/bhavsec/autopentest-ai)** 🤖 R:⚫ M:✅ — Agentic Pentesting MCP server that discovers, exploits, and reports web application vulnerabilities. by bhavsec *(261 ⭐)*
