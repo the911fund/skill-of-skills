@@ -998,7 +998,6 @@
 - 📄 🔷 **[paper-search-pro](https://github.com/O0000-code/paper-search-pro)** 🤖 R:🟡 M:🟢 — Academic literature discovery as a Skill — Claude Code · Codex · any agent that loads SKILL.md. Five sources · four tiers · single-file Shadcn report. by O0000-code *(304 ⭐)*
 - 📦 🔷 **[data-analytics-skills](https://github.com/nimrodfisher/data-analytics-skills)** 🤖 R:🟢 M:🟢 — A comprehensive list of Claude & Codex skills for a wide range of data analytics tasks by nimrodfisher *(599 ⭐)*
 - 🔗 🔷 **[jxnxts/mcp-brasil](https://github.com/Mcp-Brasil/mcp-brasil)** 🔧 R:🟡 M:🟢 — MCP Server para 70 APIs públicas brasileiras by Mcp-Brasil *(1.9k ⭐)*
-- 📚 🔷 **[rejourney](https://github.com/rejourneyco/rejourney)** 🤖🖱️ R:🟢 M:🟢 — Rejourney is a open source, self-hostable/hosted observability tool for web and mobile apps. Focus on lightweight and performance. by rejourneyco *(283 ⭐)*
 - 📚 ⭐ **[maestro](https://github.com/its-maestro-baby/maestro)** ▶ Runs 🧠 R:🔴 M:✅ — The Bloomberg Terminal for CLI Agents, its Maestro Baby! by its-maestro-baby *(1.2k ⭐)*
 - 📚 🔷 **[LobsterBoard](https://github.com/Curbob/LobsterBoard)** 🔧 R:🟢 M:🟢 — OpenClaw Dashboard Builder - Create custom dashboards by Curbob *(986 ⭐)*
 - 🔗 🔷 **[thomasxm/CrowdSentinels-AI-MCP](https://github.com/thomasxm/CrowdSentinels-AI-MCP)** 🔧 R:🟡 M:🟢 — AI-powered threat hunting and incident response MCP server for Elasticsearch/OpenSearch by thomasxm *(205 ⭐)*
