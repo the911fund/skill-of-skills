@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,200,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-24 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-24 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 🔗 🔷 **[fast-anything](https://github.com/EL4CTEO/fast-anything)** 🤖🧠 R:🟡 M:🟢 — Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. by EL4CTEO *(8.2k ⭐)* — discovered Dec 24
+- 📦 🔷 **[tstack](https://github.com/t3dotgg/tstack)** 🤖 R:🟡 M:🟢 — The agent skills I use every day. Works with Claude Code and Codex. by t3dotgg *(5.4k ⭐)* — discovered Dec 24
 - 🔗 🔷 **[google-maps-scraper](https://github.com/gosom/google-maps-scraper)** 🤖🧠 R:🟡 M:🟢 — Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server. by gosom *(9k ⭐)* — discovered Dec 24
+- 🔗 🔷 **[fast-anything](https://github.com/EL4CTEO/fast-anything)** 🤖🧠 R:🟡 M:🟢 — Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. by EL4CTEO *(8.2k ⭐)* — discovered Dec 24
 - ⌨️ 🔷 **[zerolang](https://github.com/vercel-labs/zerolang)** 🤖🧠 R:🟡 M:🟢 — The toolchain for agent-written machine code by vercel-labs *(6k ⭐)* — discovered Dec 24
 - 🔗 🔷 **[openshorts](https://github.com/mutonby/openshorts)** 🤖 R:🟡 M:🟢 — Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents. by mutonby *(10.8k ⭐)* — discovered Dec 23
-- 📄 🔶 **[ptx-isa-markdown](https://github.com/technillogue/ptx-isa-markdown)** 🤖 R:🟡 M:🟠 — PTX ISA 9.1 documentation converted to searchable markdown. Includes Claude Code skill for CUDA development. by technillogue *(232 ⭐)* — discovered Dec 23
 
 ---
 
@@ -826,6 +826,7 @@
 - ⌨️ 🔶 **[agent_hub](https://github.com/Bitget-AI/agent_hub)** ▶ Runs 🔧 R:🟡 M:🟠 — Official Bitget Agent Hub — open-source AI toolkit connecting Claude, Cursor, Codex & ChatGPT to Bitget crypto trading (89 UTA v3 ops) and market analysis. Central installer for CLI, MCP, SDK, skills & signals. by Bitget-AI *(241 ⭐)*
 - 📄 🔶 **[ai-media-generator](https://github.com/Hao0321/ai-media-generator)** ✓ Loads clean 🤖 R:🔴 M:✅ — Zero-skill cinema. Senior-director prompts on autopilot. A Claude Code Skill for high-quality AI image / video / music prompt crafting and browser-based execution across 14+ generative platforms. by Hao0321 *(287 ⭐)*
 - 📚 🔶 **[Gennadiyev/STS2MCP](https://github.com/Gennadiyev/STS2MCP)** ▶ Runs 🤖🧠 R:🔴 M:✅ — Full agentic runs for Slay the Spire 2. A mod that exposes in-game state, and the MCP server for the mod. by Gennadiyev *(562 ⭐)*
+- 📄 🔶 **[ptx-isa-markdown](https://github.com/technillogue/ptx-isa-markdown)** 🤖 R:🟡 M:🟠 — PTX ISA 9.1 documentation converted to searchable markdown. Includes Claude Code skill for CUDA development. by technillogue *(232 ⭐)*
 - 🔗 🔶 **[better-icons](https://github.com/better-auth/better-icons)** ▶ Runs 🤖 R:🟡 M:✅ — Skill and MCP server for searching and retrieving icons by better-auth *(1.5k ⭐)*
 - 📄 🔶 **[pasky/chrome-cdp-skill](https://github.com/pasky/chrome-cdp-skill)** ✓ Loads clean 🤖 R:🔴 M:✅ — Give your AI agent access to your live Chrome session — works out of the box, connects to tabs you already have open by pasky *(3.3k ⭐)*
 - 📚 🔶 **[alfanous](https://github.com/Alfanous-team/alfanous)** ▶ Runs 🔧 R:🟢 M:✅ — Alfanous is an Arabic search engine API provides the simple and advanced search in Quran , more features and many interfaces... by Alfanous-team *(288 ⭐)*
@@ -1292,7 +1293,7 @@
 - 📚 ⭐ **[rocketride-org/rocketride-server](https://github.com/rocketride-org/rocketride-server)** ✓ Loads clean 🤖🖱️🧠 R:🟡 M:🟢 — High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model providers, 8+ vector databases, and agent orchestration, all from your IDE. Includes VS Code extension, TypeScript/Python SDKs, and Docker deployment. by rocketride-org *(19.8k ⭐)*
 - 📦 🔷 **[sf-skills](https://github.com/forcedotcom/sf-skills)** 🤖🧠 R:🟡 M:🟢 — Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. by forcedotcom *(1.8k ⭐)*
 - ⌨️ ⭐ **[vanzan01/claude-code-sub-agent-collective](https://github.com/vanzan01/claude-code-sub-agent-collective)** ▶ Runs 🤖🧠 R:⚫ M:🟠 —   🧠 Context Engineering Research - Not just another agent collection, but using research and context engineering to function as a collective. Hub-and-spoke coordination through Claude   Code. by vanzan01 *(526 ⭐)*
-- 📚 ⭐ **[spacedriveapp/spacebot](https://github.com/spacedriveapp/spacebot)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An AI agent for teams, communities, and multi-user environments. by spacedriveapp *(2.5k ⭐)*
+- 📚 ⭐ **[spacedriveapp/spacebot](https://github.com/spacedriveapp/spacebot)** ✓ Loads clean 🤖🧠 R:🟡 M:✅ — An AI agent for teams, communities, and multi-user environments. by spacedriveapp *(2.5k ⭐)*
 - 📚 🔷 **[agnosticui](https://github.com/AgnosticUI/agnosticui)** 🤖🖱️ R:🟡 M:🟢 — AgnosticUI Local (v2) is a CLI-based UI component library that copies components directly into your project. Works with AI tools, agent-driven UIs, and prompt-ready workflows. by AgnosticUI *(840 ⭐)*
 - ⌨️ ⭐ **[antinomyhq/forgecode](https://github.com/tailcallhq/forgecode)** 🤖🧠 R:🔴 M:🟢 — AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models by tailcallhq *(7.6k ⭐)*
 - 📚 🔷 **[Paper2Poster](https://github.com/Paper2Poster/Paper2Poster)** 🤖 R:🟢 M:🟢 — [NeurIPS 2025] Open-source Multi-agent Poster Generation from Papers by Paper2Poster *(4.1k ⭐)*
