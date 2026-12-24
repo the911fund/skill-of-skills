@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,200,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-24 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-24 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📚 🔷 **[deepeval](https://github.com/confident-ai/deepeval)** 🤖🧠 R:🟡 M:🟢 — The LLM Evaluation Framework by confident-ai *(20.5k ⭐)* — discovered Dec 24
+- 📦 🔷 **[demolab](https://github.com/google-gemini/demolab)** 🤖 R:🟡 M:🟢 — Skills, prompts, and scripts used to build and reproduce Gemini model demos by google-gemini *(9k ⭐)* — discovered Dec 24
 - 📦 🔷 **[tstack](https://github.com/t3dotgg/tstack)** 🤖 R:🟡 M:🟢 — The agent skills I use every day. Works with Claude Code and Codex. by t3dotgg *(5.4k ⭐)* — discovered Dec 24
 - 🔗 🔷 **[google-maps-scraper](https://github.com/gosom/google-maps-scraper)** 🤖🧠 R:🟡 M:🟢 — Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server. by gosom *(9k ⭐)* — discovered Dec 24
 - 🔗 🔷 **[fast-anything](https://github.com/EL4CTEO/fast-anything)** 🤖🧠 R:🟡 M:🟢 — Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. by EL4CTEO *(8.2k ⭐)* — discovered Dec 24
-- ⌨️ 🔷 **[zerolang](https://github.com/vercel-labs/zerolang)** 🤖🧠 R:🟡 M:🟢 — The toolchain for agent-written machine code by vercel-labs *(6k ⭐)* — discovered Dec 24
-- 🔗 🔷 **[openshorts](https://github.com/mutonby/openshorts)** 🤖 R:🟡 M:🟢 — Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents. by mutonby *(10.8k ⭐)* — discovered Dec 23
 
 ---
 
@@ -205,6 +205,7 @@
 - 📚 🔷 **[univer](https://github.com/dream-num/univer)** ▶ Runs 🔧 R:🟡 M:🟢 — The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime. by dream-num *(32.8k ⭐)*
 - 📚 🔷 **[llama_index](https://github.com/run-llama/llama_index)** ▶ Runs 🧠 R:🟢 M:🟢 — LlamaIndex is the leading document agent and OCR platform by run-llama *(53.4k ⭐)*
 - ⌨️ ⭐ **[hcom](https://github.com/aannoo/hcom)** 🤖 R:⚫ M:🟢 — Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi by aannoo *(735 ⭐)*
+- 🔗 🔷 **[openshorts](https://github.com/mutonby/openshorts)** 🤖 R:🟡 M:🟢 — Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents. by mutonby *(10.8k ⭐)*
 - 📦 ⭐ **[modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src)** 🤖🧠 R:🟡 M:🟢 — This repository provides source code and tools for Modern Web Guidance, a set of skills that embed web platform expertise, best practices, and browser compatibility data into coding agents. It covers authoring, calibrating, and evaluating guidance on modern browser APIs, CSS layout, user experience patterns, performance, and accessibility to steer agents away from legacy code patterns toward native web platform solutions. by GoogleChrome *(13.1k ⭐)*
 - 📚 🔷 **[mastra](https://github.com/mastra-ai/mastra)** 🤖🖱️🧠 R:🔴 M:🟢 — Mastra is the modern TypeScript framework for AI-powered applications and agents. by mastra-ai *(30.4k ⭐)*
 - 📚 🔷 **[NVIDIA/OpenShell](https://github.com/ai-openshell/openshell)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — OpenShell is the safe, private runtime for autonomous AI agents. by ai-openshell *(22.7k ⭐)*
@@ -1847,6 +1848,7 @@
 - 🔗 ⭐ **[codex-acp](https://github.com/agentclientprotocol/codex-acp)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — ACP server implementation that exposes Codex CLI functionality for smoother client and IDE integration. by agentclientprotocol *(655 ⭐)*
 - ⌨️ 🔷 **[tuios](https://github.com/Gaurav-Gosain/tuios)** 🤖🧠 R:🟡 M:🟢 — A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. by Gaurav-Gosain *(7k ⭐)*
 - 📚 🔷 **[agency-agents-app](https://github.com/msitarzewski/agency-agents-app)** 🤖🧠 R:🟡 M:🟢 — Agency Agents is a small, native app for browsing, installing, and tracking the agent personas from msitarzewski/agency-agents across the AI coding tools you actually use. by msitarzewski *(1.2k ⭐)*
+- ⌨️ 🔷 **[zerolang](https://github.com/vercel-labs/zerolang)** 🤖🧠 R:🟡 M:🟢 — The toolchain for agent-written machine code by vercel-labs *(6k ⭐)*
 - 🔗 ⭐ **[toolkit](https://github.com/getsentry/toolkit)** 🤖🖱️🧠 R:🟡 M:🟢 — Agentic tooling for Sentry by getsentry *(1k ⭐)*
 - 📦 ⭐ **[AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** 🤖🖱️🧠 R:🟡 M:🟢 — Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files. by Marker-Inc-Korea *(6.1k ⭐)*
 - ⌨️ ⭐ **[Albatross](https://github.com/morganlinton/Albatross)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Open source, terminal-first AI coding agent with fully transparent multi-model routing. Local (Ollama, LM Studio, MLX, llama.cpp) or cloud, your keys, one TUI. No black box. by morganlinton *(250 ⭐)*
