@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,200,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-24 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-24 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -1714,7 +1714,7 @@
 - 📚 🔷 **[oneclickvirt](https://github.com/oneclickvirt/oneclickvirt)** 🤖 R:🔴 M:🟢 — Universal Virtualization Management Platform   可扩展的通用虚拟化管理平台，支持 Proxmox VE / LXD (GPU) / Incus (GPU) / Docker / Podman / Containerd / Qemu / Kubevirt by oneclickvirt *(392 ⭐)*
 - 📚 🔷 **[dotfiles](https://github.com/harperreed/dotfiles)** 🤖🧠 R:🟡 M:🟢 — Dotfiles. Managed by YADM by harperreed *(344 ⭐)*
 - 📚 🔷 **[rossoctl](https://github.com/rossoctl/rossoctl)** 🤖 R:🟡 M:🟢 — Main rossoctl repo - installer, UI and docs by rossoctl *(307 ⭐)*
-- 📚 🔷 **[ledger](https://github.com/peterjthomson/ledger)** ✓ Loads clean 🤖🖱️🧠 R:🟡 M:🟢 — A modernised git interface for improved agent and human collaboration, review and control by peterjthomson *(329 ⭐)*
+- 📚 🔷 **[ledger](https://github.com/peterjthomson/ledger)** ✓ Loads clean 🤖🖱️🧠 R:🟡 M:✅ — A modernised git interface for improved agent and human collaboration, review and control by peterjthomson *(329 ⭐)*
 - 📚 🔷 **[cursor-byok](https://github.com/leookun/cursor-byok)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Infinite BYOK in Cursor  https://github.com/leookun/cursor-byok/releases by leookun *(3.2k ⭐)*
 - ⌨️ 🔷 **[coasts](https://github.com/coast-guard/coasts)** ✓ Loads clean 🧠 R:🔴 M:✅ — Localhost service isolation and orchestration for git worktrees. by coast-guard *(436 ⭐)*
 - 📚 🔷 **[claude-code-webui](https://github.com/sugyan/claude-code-webui)** 🤖🔧 R:🟡 M:✅ — Web-based interface for Claude CLI with streaming chat responses by sugyan *(1.1k ⭐)*
