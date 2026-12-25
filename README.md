@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,300,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-25 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-25 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📚 🔷 **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** 🤖🧠 R:🟡 M:🟢 — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 by ccch1mneyyy *(76.5k ⭐)* — discovered Dec 25
 - 📄 🔷 **[family-migration-story](https://github.com/f/family-migration-story)** 🤖 R:🟡 M:🟢 — Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i by f *(373 ⭐)* — discovered Dec 25
 - 📚 🔷 **[moneymatter](https://github.com/letehaha/moneymatter)** 🤖 R:🟡 M:🟢 — Open-source, self-hosted budget tracker and personal finance app. Bank sync, multi-currency, investments, and a built-in MCP server for Claude and ChatGPT. by letehaha *(340 ⭐)* — discovered Dec 25
 - 📦 🔷 **[lusor](https://github.com/lusor-ai/lusor)** 🤖🧠 R:🟡 M:🟢 — Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud. by lusor-ai *(896 ⭐)* — discovered Dec 25
 - 📚 🔷 **[deepeval](https://github.com/confident-ai/deepeval)** 🤖🧠 R:🟡 M:🟢 — The LLM Evaluation Framework by confident-ai *(20.5k ⭐)* — discovered Dec 24
-- 📦 🔷 **[demolab](https://github.com/google-gemini/demolab)** 🤖 R:🟡 M:🟢 — Skills, prompts, and scripts used to build and reproduce Gemini model demos by google-gemini *(9k ⭐)* — discovered Dec 24
 
 ---
 
@@ -1895,6 +1895,7 @@
 - 🔗 🔷 **[oracle3-prediction-market-agent](https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Oracle3: open-source trading engine and MCP server for prediction markets. Finds fee-adjusted no-arbitrage violations across related event contracts and trades them live on Kalshi, Polymarket and Solana, or on paper, under pre-trade risk limits. 13 MCP tools, JSON CLI, agent skills, 600+ tests. by YichengYang-Ethan *(647 ⭐)*
 - 📦 🔷 **[claudex-loop](https://github.com/chaseai-yt/council)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude Code skill: four-phase plan hardening (recon, interrogate, Codex adversarial review, cross-model build & inspection) — two AI models harden your plan before a line of code exists, then swap jobs to build it. Whoever built it never grades it. by chaseai-yt *(4k ⭐)*
 - 🔌 ⭐ **[claude-elixir-phoenix](https://github.com/oliver-kriska/claude-elixir-phoenix)** 🤖 R:🔴 M:🟢 — Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integration. Plan features with parallel research agents, execute with automatic verification, review with 4-agent parallel audits, and capture learnings as reusable knowledge. by oliver-kriska *(582 ⭐)*
+- 📦 🔷 **[demolab](https://github.com/google-gemini/demolab)** 🤖 R:🟡 M:🟢 — Skills, prompts, and scripts used to build and reproduce Gemini model demos by google-gemini *(9k ⭐)*
 - ⌨️ ⭐ **[mcptoon](https://github.com/activeing123/mcptoon)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — One zero-dependency CLI for every MCP server and agent skill. Token optimization, tool discovery and context compression: 71,929 -> 581 tokens (-99.2%, measured), schemas stay out of context. One config for Claude Code, Codex, Cursor, every agent. 341KB, pure Python. | 零依赖 CLI：管所有 MCP 工具与技能，工具发现省 99.2% token。 by activeing123 *(453 ⭐)*
 - 📦 ⭐ **[newsjack](https://github.com/elvisun/newsjack)** 🤖🧠 R:🟡 M:🟢 — The open-source skills that turn your agent into a full PR team. by elvisun *(1.8k ⭐)*
 - ⌨️ ⭐ **[aiblueprint](https://github.com/Melvynx/aiblueprint)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — AIBlueprint CLI for setting up Claude Code configurations by Melvynx *(271 ⭐)*
