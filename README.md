@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,300,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-25 04:30 UTC; the badges above are live)*
+*(counts as of 2026-12-25 06:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -63,10 +63,10 @@
 
 > Quality-gated momentum — what's genuinely gaining traction right now.
 
-- 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🔴 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(328.2k ⭐)*
 - 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(510.0k ⭐)*
-- 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(357.0k ⭐)*
+- 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🔴 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(328.2k ⭐)*
 - 🔥 📚 🔷 **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** 🤖🧠 R:🟡 M:🟢 — DeepSeek Harness: Everything is a Plugin. by deepseek-ai *(299.9k ⭐)*
+- 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(357.0k ⭐)*
 - 🔥 📝 🔷 **[f/prompts.chat](https://github.com/f/prompts.chat)** 🤖🧠 R:🟢 M:🟢 — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. by f *(181.2k ⭐)*
 - 🔥 📦 ⭐ **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(219.4k ⭐)*
 - 🔥 📚 ⭐ **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Write HTML. Render video. Built for agents. by heygen-com *(113.5k ⭐)*
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📄 🔷 **[family-migration-story](https://github.com/f/family-migration-story)** 🤖 R:🟡 M:🟢 — Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i by f *(373 ⭐)* — discovered Dec 25
+- 📚 🔷 **[moneymatter](https://github.com/letehaha/moneymatter)** 🤖 R:🟡 M:🟢 — Open-source, self-hosted budget tracker and personal finance app. Bank sync, multi-currency, investments, and a built-in MCP server for Claude and ChatGPT. by letehaha *(340 ⭐)* — discovered Dec 25
 - 📦 🔷 **[lusor](https://github.com/lusor-ai/lusor)** 🤖🧠 R:🟡 M:🟢 — Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud. by lusor-ai *(896 ⭐)* — discovered Dec 25
 - 📚 🔷 **[deepeval](https://github.com/confident-ai/deepeval)** 🤖🧠 R:🟡 M:🟢 — The LLM Evaluation Framework by confident-ai *(20.5k ⭐)* — discovered Dec 24
 - 📦 🔷 **[demolab](https://github.com/google-gemini/demolab)** 🤖 R:🟡 M:🟢 — Skills, prompts, and scripts used to build and reproduce Gemini model demos by google-gemini *(9k ⭐)* — discovered Dec 24
-- 📦 🔷 **[tstack](https://github.com/t3dotgg/tstack)** 🤖 R:🟡 M:🟢 — The agent skills I use every day. Works with Claude Code and Codex. by t3dotgg *(5.4k ⭐)* — discovered Dec 24
-- 🔗 🔷 **[fast-anything](https://github.com/EL4CTEO/fast-anything)** 🤖🧠 R:🟡 M:🟢 — Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. by EL4CTEO *(8.2k ⭐)* — discovered Dec 24
 
 ---
 
@@ -880,7 +880,7 @@
 - 🔌 🔷 **[claude-hud](https://github.com/jarrodwatts/claude-hud)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress by jarrodwatts *(29.4k ⭐)*
 - 🔗 🔶 **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** 🤖 R:🟡 M:🟢 — Playwright MCP server by microsoft *(41.4k ⭐)*
 - 📄 ⭐ **[playwright-skill](https://github.com/lackeyjb/playwright-skill)** 🤖 R:🔴 M:🟢 — Claude Code Skill for browser automation with Playwright. Model-invoked - Claude autonomously writes and executes custom automation for testing and validation. by lackeyjb *(3.4k ⭐)*
-- 📚 ⭐ **[SeleniumBase](https://github.com/seleniumbase/SeleniumBase)** ▶ Runs 🧠 R:🔴 M:🟢 — 📊 Python APIs for Web Automation, Testing, and Scraping. CDP Mode launches a stealth browser that bypasses bot-detection/CAPTCHAs. Adds stealth to Playwright and has an MCP server for AI agents. by seleniumbase *(13.3k ⭐)*
+- 📚 ⭐ **[SeleniumBase](https://github.com/seleniumbase/SeleniumBase)** 🧠 R:🔴 M:🟢 — 📊 Python APIs for Web Automation, Testing, and Scraping. CDP Mode launches a stealth browser that bypasses bot-detection/CAPTCHAs. Adds stealth to Playwright and has an MCP server for AI agents. by seleniumbase *(13.3k ⭐)*
 - ⌨️ 🔷 **[claude-code-safety-net](https://github.com/kenryu42/cc-safety-net)** 🤖 R:🟡 M:🟢 — A Claude Code plugin that acts as a safety net, catching destructive git and filesystem commands before they execute. by kenryu42 *(2.3k ⭐)*
 - 📚 🔷 **[ADR](https://github.com/uber/ADR)** 🔧 R:🔴 M:🟢 — ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber. by uber *(2.2k ⭐)*
 - 📚 ⭐ **[backlot](https://github.com/brekkylab/backlot)** 🤖🧠 R:🟡 M:🟢 — A local emulator for enterprise SaaS APIs — Slack, Gmail, Google Drive, GitHub, Jira, Notion, S3 and more — with the real response shapes, pagination, auth and per-document ACLs, over a corpus you supply. by brekkylab *(236 ⭐)*
@@ -901,6 +901,7 @@
 - 📚 🔷 **[langwatch](https://github.com/langwatch/langwatch)** 🤖🔧 R:⚫ M:🟢 — The platform for LLM evaluations and AI agent testing by langwatch *(5.1k ⭐)*
 - 🧩 🔷 **[RPA](https://github.com/A9T9/RPA)** ▶ Runs 🔧 R:🟡 M:🟢 — Browser and desktop automation with an MCP server for AI assistants. Record macros or write JavaScript to automate websites, extract data, and control desktop apps with OCR and image recognition. by A9T9 *(2.1k ⭐)*
 - ⌨️ 🔷 **[trailblaze](https://github.com/block/trailblaze)** 🤖 R:🔴 M:🟢 — AI-driven UI testing framework. by block *(344 ⭐)*
+- 🔗 🔷 **[fast-anything](https://github.com/EL4CTEO/fast-anything)** 🤖🧠 R:🟡 M:🟢 — Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. by EL4CTEO *(8.2k ⭐)*
 - 📚 ⭐ **[Intent-Lab/VisionClaw](https://github.com/Intent-Lab/VisionClaw)** 🤖 R:🟡 M:🟢 — Real-time AI assistant for Meta Ray-Ban smart glasses -- voice + vision + agentic actions via Gemini Live and OpenClaw by Intent-Lab *(2.7k ⭐)*
 - ⌨️ 🔷 **[es617/claude-replay](https://github.com/es617/claude-replay)** 🔧 R:🟢 M:🟢 — Convert AI coding agent sessions (Claude Code, Cursor, Codex, Gemini, OpenCode) into self-contained, embeddable HTML  replays by es617 *(866 ⭐)*
 - 🔗 🔷 **[argent](https://github.com/software-mansion/argent)** 🤖 R:🟡 M:🟢 — An agentic toolkit to control, debug, and profile iOS and Android apps. Made by Software Mansion. by software-mansion *(3.4k ⭐)*
@@ -1271,7 +1272,7 @@
 - ⌨️ 🔷 **[bradygaster/squad](https://github.com/github/squad)** 🤖🧠 R:🔴 M:🟢 — Squad: AI agent teams for any project by github *(3.5k ⭐)*
 - 📚 🔷 **[open-saas](https://github.com/wasp-lang/open-saas)** 🤖🧠 R:🟢 M:🟢 — A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework. by wasp-lang *(16.6k ⭐)*
 - 📚 🔷 **[CADAM](https://github.com/Adam-CAD/CADAM)** 🖱️ R:🟢 M:🟢 — CADAM is the open source text-to-CAD web application by Adam-CAD *(5.5k ⭐)*
-- 📚 🔷 **[skill-recorder](https://github.com/microsoft/skill-recorder)** ✓ Loads clean 🔧 R:🟡 M:🟢 — Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout, Microsoft Copilot Cowork, or Copilot Studio. by microsoft *(6k ⭐)*
+- 📚 🔷 **[skill-recorder](https://github.com/microsoft/skill-recorder)** 🔧 R:🟡 M:🟢 — Desktop app that records your on-screen work session and uses the GitHub Copilot SDK to reconstruct it as an intent + ordered steps, then builds a reusable Skill or Automation for Microsoft Autopilots like Scout, Microsoft Copilot Cowork, or Copilot Studio. by microsoft *(6k ⭐)*
 - 📦 🔷 **[ai-design-skills](https://github.com/elayadesign/ai-design-skills)** ✓ Loads clean 🤖 R:🟢 M:🟢 — A collection of self-contained design skills for AI coding tools including Claude Code, Cursor, Codex, and Windsurf. Includes landing-page-design skill for building landing pages from intake questions through page structure, conversion copy, and visual systems with customizable typography, spacing, radius, and motion. by elayadesign *(17.9k ⭐)*
 - ⌨️ ⭐ **[antinomyhq/forgecode](https://github.com/tailcallhq/forgecode)** 🤖🧠 R:🔴 M:🟢 — AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models by tailcallhq *(7.6k ⭐)*
 - 📚 🔷 **[open-slide](https://github.com/open-slide/open-slide)** 🤖🧠 R:🟡 M:🟢 — A slide framework built for agents. by open-slide *(10.4k ⭐)*
@@ -1677,7 +1678,7 @@
 - 📚 🔷 **[Olares](https://github.com/beclab/Olares)** 🤖 R:🟡 M:🟢 — Open-Source Personal Cloud OS for Always-On Agents by beclab *(5.4k ⭐)*
 - ⌨️ 🔷 **[eugene1g/agent-safehouse](https://github.com/eugene1g/agent-safehouse)** 🤖🧠 R:🟡 M:🟢 — Sandbox your local AI agents so they can read/write only what they need by eugene1g *(2.2k ⭐)*
 - 📚 🔷 **[compozy](https://github.com/compozy/compozy)** 🤖🧠 R:🔴 M:🟢 — An operating system for AI agents. Plug in the agent CLIs you already use (Claude Code, Codex, Gemini CLI, Cursor) and they become a team: they split the work, hand tasks to each other, run automated on jobs and loops, and share one project memory. You steer everything from the browser. by compozy *(3k ⭐)*
-- 📚 🔷 **[nightingale](https://github.com/ccfos/nightingale)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. by ccfos *(13.6k ⭐)*
+- 📚 🔷 **[nightingale](https://github.com/ccfos/nightingale)** 🤖 R:🟡 M:🟢 — Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. by ccfos *(13.6k ⭐)*
 - 📚 🔷 **[semaphore](https://github.com/semaphoreui/semaphore)** 🤖 R:🔴 M:🟢 — Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools. by semaphoreui *(14.6k ⭐)*
 - 📚 🔷 **[ODS](https://github.com/Osmantic/ODS)** 🤖🧠 R:🔴 M:🟢 — Turn your PC, Mac, or Linux box into an AI server.  LLM inference, chat UI, voice, agents, workflows, RAG, and image generation. by Osmantic *(8.3k ⭐)*
 - 📚 ⭐ **[club-3090](https://github.com/noonghunna/club-3090)** 🤖🧠 R:🟡 M:🟢 — Community recipes for serving LLMs on RTX 3090/4090/5090 CUDA gpus. Multi-engine (vLLM, llama.cpp, ik_llama) and model-agnostic. Currently shipping Qwen3.6-27B Qwen3.6 35B Gemma 4 26B Gemma 4 31B configs for 1× and 2× cards. by noonghunna *(2.6k ⭐)*
@@ -1838,7 +1839,7 @@
 - 📚 ⭐ **[rivet](https://github.com/rivet-dev/rivet)** ✓ Loads clean 🤖 R:🟢 M:🟢 — The orchestrator for agentic workloads. A fast, high-density and scalable orchestrator for every workload an agent needs. by rivet-dev *(7.1k ⭐)*
 - 📚 🔷 **[cc-desk-tunnel](https://github.com/sun168567/cc-desk-tunnel)** 🔧 R:🟡 M:🟢 — 在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal by sun168567 *(1.9k ⭐)*
 - 📚 🔷 **[VoltAgent/voltagent](https://github.com/VoltAgent/voltagent)** 🤖🖱️🧠 R:🟡 M:🟢 — AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework by VoltAgent *(11.2k ⭐)*
-- 📚 ⭐ **[agor](https://github.com/preset-io/agor)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Multiplayer AI: Bring your team and agents together by preset-io *(1.5k ⭐)*
+- 📚 ⭐ **[agor](https://github.com/preset-io/agor)** 🤖🧠 R:🔴 M:🟢 — Multiplayer AI: Bring your team and agents together by preset-io *(1.5k ⭐)*
 - 📚 ⭐ **[osaurus](https://github.com/osaurus-ai/osaurus)** 🤖🖱️🧠 R:🔴 M:🟢 — Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift. by osaurus-ai *(8.3k ⭐)*
 - 📦 🔷 **[Gravitas](https://github.com/udaysharmadev/Gravitas)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence. by udaysharmadev *(1.3k ⭐)*
 - 📚 🔷 **[starnet](https://github.com/androoAGI/starnet)** 🔧 R:🔴 M:🟢 — A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run. by androoAGI *(2.1k ⭐)*
@@ -1947,6 +1948,7 @@
 - 🔗 🔷 **[gram](https://github.com/speakeasy-api/gram)** 🤖🖱️🧠 R:🟢 M:🟢 — The AI control plane for every agent in your enterprise, built around an enterprise-grade MCP gateway. Give each team one governed path to its MCP servers, provisioned by role from the IdP you already run, with security policy enforced on every action. by speakeasy-api *(288 ⭐)*
 - 📦 🔷 **[operator-memory](https://github.com/aerovato/operator-memory)** 🤖 R:🔴 M:🟢 — The self-improving context engine for coding agents. by aerovato *(546 ⭐)*
 - ⌨️ 🔷 **[lazyskills](https://github.com/alvinunreal/lazyskills)** 🤖🧠 R:🟡 M:🟢 — mission control for agent skills by alvinunreal *(345 ⭐)*
+- 📦 🔷 **[tstack](https://github.com/t3dotgg/tstack)** 🤖 R:🟡 M:🟢 — The agent skills I use every day. Works with Claude Code and Codex. by t3dotgg *(5.4k ⭐)*
 - 📦 🔷 **[claudia](https://github.com/kbanc85/claudia)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Terminal-based AI chief of staff. Remembers relationships, tracks commitments, helps you think strategically. Runs on Claude Code. by kbanc85 *(310 ⭐)*
 - 📦 🔷 **[ASPIRE](https://github.com/NVlabs/ASPIRE)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — ASPIRE: Agentic /Skills Discovery for Robotics by NVlabs *(1.2k ⭐)*
 - 🔗 🔶 **[colab-mcp](https://github.com/googlecolab/colab-mcp)** ▶ Runs 🔧 R:🟡 M:✅ — An MCP server for interacting with Google Colab by googlecolab *(2.1k ⭐)*
