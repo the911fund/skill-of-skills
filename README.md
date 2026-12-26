@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,400,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-26 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-26 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📚 ⭐ **[Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** 🤖🧠 R:🟡 M:🟢 — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). by yushui2022 *(664 ⭐)* — discovered Dec 26
 - 📦 🔷 **[qaskills](https://github.com/PramodDutta/qaskills)** 🤖🧠 R:🟡 M:🟢 — QA Skills Directory QA Skills is a curated directory of testing-specific skills for AI coding agents (Claude Code, Cursor, Copilot, etc.). by PramodDutta *(259 ⭐)* — discovered Dec 26
 - 📚 🔷 **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** 🤖🧠 R:🟡 M:🟢 — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 by ccch1mneyyy *(78k ⭐)* — discovered Dec 25
 - 📄 🔷 **[family-migration-story](https://github.com/f/family-migration-story)** 🤖 R:🟡 M:🟢 — Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i by f *(375 ⭐)* — discovered Dec 25
 - 📚 🔷 **[moneymatter](https://github.com/letehaha/moneymatter)** 🤖 R:🟡 M:🟢 — Open-source, self-hosted budget tracker and personal finance app. Bank sync, multi-currency, investments, and a built-in MCP server for Claude and ChatGPT. by letehaha *(342 ⭐)* — discovered Dec 25
-- 📦 🔷 **[lusor](https://github.com/lusor-ai/lusor)** 🤖🧠 R:🟡 M:🟢 — Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud. by lusor-ai *(1.1k ⭐)* — discovered Dec 25
 
 ---
 
@@ -1764,6 +1764,7 @@
 - 📚 ⭐ **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Secure, Fast, and Extensible Sandbox runtime for AI agents. by opensandbox-group *(18.6k ⭐)*
 - 📚 ⭐ **[agenticSeek](https://github.com/Fosowl/agenticSeek)** 🔧 R:🔴 M:🟢 — Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. by Fosowl *(27.8k ⭐)*
 - 📚 🔷 **[FounderOS-DEMO](https://github.com/Bennettxai/FounderOS)** 🤖 R:🟡 M:🟢 — An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard. by Bennettxai *(2.3k ⭐)*
+- 📦 🔷 **[lusor](https://github.com/lusor-ai/lusor)** 🤖🧠 R:🟡 M:🟢 — Bring agents to mobile. Scrape, crawl, map and interact with every screen. Use with your phone or get a real iPhones and Androids in the cloud. by lusor-ai *(1.1k ⭐)*
 - 📚 ⭐ **[awesome-codex-plugins](https://github.com/hashgraph-online/awesome-codex-plugins)** 🤖🧠 R:🟢 M:🟢 — A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace.  See live plugins at: https://hol.org/plugins/best-codex-plugins by hashgraph-online *(1.8k ⭐)*
 - 📚 ⭐ **[cmux](https://github.com/manaflow-ai/cmux)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability. by manaflow-ai *(29.3k ⭐)*
 - 📦 🔷 **[khazix-skills](https://github.com/KKKKhazix/khazix-skills)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — 数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents by KKKKhazix *(24.7k ⭐)*
@@ -1955,7 +1956,7 @@
 - 🔗 🔶 **[colab-mcp](https://github.com/googlecolab/colab-mcp)** ▶ Runs 🔧 R:🟡 M:✅ — An MCP server for interacting with Google Colab by googlecolab *(2.1k ⭐)*
 - 📚 🔷 **[netclode](https://github.com/angristan/netclode)** 🧠 R:⚫ M:🟢 — Self hosted cloud coding agent with k3s + kata containers + cloud hypervisor microVMs + tailscale + any harness + a nice iOS app by angristan *(269 ⭐)*
 - 📦 🔷 **[claude-code-showcase](https://github.com/ChrisWiles/claude-code-showcase)** 🤖 R:🟡 M:🟠 — Comprehensive Claude Code project configuration example with hooks, skills, agents, commands, and GitHub Actions workflows by ChrisWiles *(6.1k ⭐)*
-- 📚 🔷 **[langchat](https://github.com/LangChat/langchat)** ✓ Loads clean 🤖 R:🟡 M:🟢 — LangChat 是由 LangChat Team 开发的开源 AI Agent 应用平台，支持多模型、Agent、知识库 RAG、Skills、MCP 与智能问数。 by LangChat *(1.4k ⭐)*
+- 📚 🔷 **[langchat](https://github.com/LangChat/langchat)** ✓ Loads clean 🤖 R:🟡 M:🟠 — LangChat 是由 LangChat Team 开发的开源 AI Agent 应用平台，支持多模型、Agent、知识库 RAG、Skills、MCP 与智能问数。 by LangChat *(1.4k ⭐)*
 - ⌨️ 🔷 **[GitBot](https://github.com/gitbot-hq/GitBot)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Create reusable bots powered by Claude Code, Codex, or OpenCode. Run them locally across your repositories with persistent threads and permissions you control. by gitbot-hq *(252 ⭐)*
 - 📚 🔷 **[go_binance_futures](https://github.com/sorry510/go_binance_futures)** 🤖🧠 R:⚫ M:🟢 — AI agent + 币安合约量化 + 模拟交易 + 历史回测 by sorry510 *(266 ⭐)*
 - 📚 🔷 **[aeon](https://github.com/aeonfun/diel-cloud)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — The most autonomous AI agent framework: runs unattended on GitHub Actions, self-healing skills, drives Claude Code, Grok, Codex & more. No approval loops. Configure once, forget forever. by aeonfun *(807 ⭐)*
