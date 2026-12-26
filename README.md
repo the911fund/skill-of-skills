@@ -7,9 +7,9 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,400,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
+**1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,400,000+ ⭐.
 
-*(counts as of 2026-12-26 21:25 UTC; the badges above are live)*
+*(counts as of 2026-12-26 22:57 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -342,6 +342,7 @@
 - 📚 ⭐ **[tidy3d](https://github.com/flexcompute/tidy3d)** 🤖🧠 R:🟢 M:🟢 — fast, large scale photonic simulation platform by flexcompute *(384 ⭐)*
 - 📚 🔷 **[TraderAlice/OpenAlice](https://github.com/TraderAlice/OpenAlice)** 🤖🧠 R:⚫ M:🟢 — Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit. by TraderAlice *(7.6k ⭐)*
 - ⌨️ 🔷 **[rclone](https://github.com/rclone/rclone)** 🤖🧠 R:🟢 M:🟢 — "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files by rclone *(62k ⭐)*
+- 📚 🔷 **[ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub)** 🤖🧠 R:🟢 M:🟢 — In-depth tutorials on LLMs, RAGs and real-world AI agent applications. by patchy631 *(42.5k ⭐)*
 - 📄 🔷 **[prompt-master](https://github.com/nidhinjs/prompt-master)** 🤖 R:🟢 M:🟢 — A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention by nidhinjs *(17.4k ⭐)*
 - 🔗 🔷 **[DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP)** 🤖 R:⚫ M:🟢 — This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities by wonderwhy-er *(10.7k ⭐)*
 - 📚 🔷 **[Kong/insomnia](https://github.com/Kong/insomnia)** 🤖🧠 R:🟡 M:🟢 — The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage. by Kong *(40.2k ⭐)*
@@ -771,6 +772,7 @@
 - 🔗 🔷 **[atlas-mcp-server](https://github.com/cyanheads/atlas-mcp-server)** 🤖📟 R:🟡 M:🔴 — A Model Context Protocol (MCP) server for ATLAS, a Neo4j-powered task management system for LLM Agents - implementing a three-tier architecture (Projects, Tasks, Knowledge) to manage complex workflows. Now with Deep Research. by cyanheads *(483 ⭐)*
 - ⌨️ 🔶 **[podwise-cli](https://github.com/hardhackerlabs/podwise-cli)** 🤖 R:🟡 M:🟢 — CLI client for podwise.ai — turn any podcast episode into AI-powered insights, designed for use in AI agents and skills workflows. by hardhackerlabs *(423 ⭐)*
 - 📦 🔶 **[cnki-skills](https://github.com/cookjohn/cnki-skills)** ✓ Loads clean 🤖 R:🟢 M:🟠 — CNKI (中国知网) skills for Claude Code — search, browse journals, download PDFs, export to Zotero via Chrome DevTools MCP by cookjohn *(1.2k ⭐)*
+- 📚 🔷 **[SketchForge-3D](https://github.com/Formsmith746/SketchForge-3D)** ▶ Runs 🤖 R:🟢 M:✅ — A local-first browser 3D design editor for building, cutting, importing STL files, and exporting models. by Formsmith746 *(1.2k ⭐)*
 - 📦 🔶 **[comfyui-custom-node-skills](https://github.com/jtydhr88/comfyui-custom-node-skills)** 🤖 R:🟢 M:🟢 — A curated collection of [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/skills) for developing ComfyUI custom nodes. These skills give Claude comprehensive knowledge of the ComfyUI node system, covering both the V3 (recommended) and V1 (legacy) APIs. by jtydhr88 *(330 ⭐)*
 - 📄 🔷 **[claude-skill-homeassistant](https://github.com/komal-SkyNET/claude-skill-homeassistant)** ✓ Loads clean 🤖 R:🟡 M:🟠 — Claude Code skill to supercharge and manage all Home Assistant workflows by komal-SkyNET *(988 ⭐)*
 - 📚 🔷 **[waiterxiaoyy/Deep-Dive-Claude-Code](https://github.com/waiterxiaoyy/Deep-Dive-Claude-Code)** ✓ Loads clean 🔧 R:🟡 M:🟠 — 🔍 Source code leak? Production code? 13 chapters breaking down Claude Code's production-grade architecture layer by layer — the most visual + agent simulator + source code analysis by waiterxiaoyy *(292 ⭐)*
@@ -825,6 +827,7 @@
 - 📦 🔶 **[realkimbarrett/advertising-skills](https://github.com/realkimbarrett/advertising-skills)** 🤖🧠 R:🟢 M:🟠 — Advertising Skills for Open Claw, Claude Code & AI agents. Direct response, paid ads, funnels, and copy systems. by realkimbarrett *(798 ⭐)*
 - ⌨️ 🔶 **[openvibe](https://github.com/vitalops/openvibe)** ▶ Runs 🔧 R:🔴 M:✅ — Modular Auto-GPT Framework by vitalops *(1.5k ⭐)*
 - 🔗 🔶 **[o3-search-mcp](https://github.com/yoshiko-pg/o3-search-mcp)** 🤖 R:🟡 M:✅ — MCP server for OpenAI o3 web search by yoshiko-pg *(286 ⭐)*
+- 📚  **[mcp-servers-hub](https://github.com/apappascs/mcp-servers-hub)** 🔧 R:🟢 M:🟢 — Discover the most comprehensive and up-to-date collection of MCP servers in the market. This repository serves as a centralized hub, offering an extensive catalog of open-source and proprietary MCP servers, complete with features, documentation links, and contributors. by apappascs *(330 ⭐)*
 - 📦 🔶 **[tufte-vdqi-plugin](https://github.com/gnurio/tufte-vdqi-plugin)** ✓ Loads clean 🤖 R:🟢 M:🟠 — Give your AI agents the skill of visualizing data the way Edward Tufte intended. by gnurio *(367 ⭐)*
 - 📚 🔶 **[agent.exe](https://github.com/corbt/agent.exe)** 🔧 R:⚫ M:🔴 — Electron app that gives Claude 3.5 Sonnet direct computer control via Anthropic's computer use APIs to execute tasks like browsing, clicking, typing, and taking screenshots on your local machine. by corbt *(3.5k ⭐)*
 - ⌨️ 🔶 **[agent_hub](https://github.com/Bitget-AI/agent_hub)** ▶ Runs 🔧 R:🟡 M:🟠 — Official Bitget Agent Hub — open-source AI toolkit connecting Claude, Cursor, Codex & ChatGPT to Bitget crypto trading (89 UTA v3 ops) and market analysis. Central installer for CLI, MCP, SDK, skills & signals. by Bitget-AI *(242 ⭐)*
