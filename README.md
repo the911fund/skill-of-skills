@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,400,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-26 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-26 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -1839,7 +1839,7 @@
 - 📦 ⭐ **[orchestkit](https://github.com/yonatangross/orchestkit)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — OrchestKit: free and open source skills and agents for Claude Code, Cursor, Codex and five more coding agents, plus hooks in Claude Code. 115 skills, 36 agents, 163 hooks. Install `ork` for stable (v10.x). by yonatangross *(327 ⭐)*
 - ⌨️ 🔷 **[claude-swap](https://github.com/realiti4/claude-swap)** ▶ Runs 🧠 R:🟡 M:🟢 — Switch between multiple Claude Code accounts, with automatic rate-limit rotation, usage dashboard, and parallel sessions by realiti4 *(5.5k ⭐)*
 - 📚 🔷 **[dograh](https://github.com/dograh-hq/dograh)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support. by dograh-hq *(6.5k ⭐)*
-- ⌨️ ⭐ **[copperhead](https://github.com/copperheadhq/copperhead)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Hardware as fast as software. by copperheadhq *(795 ⭐)*
+- ⌨️ ⭐ **[copperhead](https://github.com/copperheadhq/copperhead)** 🤖🧠 R:🔴 M:🟢 — Hardware as fast as software. by copperheadhq *(795 ⭐)*
 - 🔗 🔷 **[mcp](https://github.com/awslabs/mcp)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — Open source MCP Servers for AWS by awslabs *(10.1k ⭐)*
 - 📚 🔷 **[Octopus-SI-OS](https://github.com/miuuyy/Octopus-SI-OS)** ✓ Loads clean 🧠 R:⚫ M:🟢 — A self-evolving agentic OS. A new architecture for agent execution, built on operating-system principles, with the harness as a path toward superintelligence. by miuuyy *(1.7k ⭐)*
 - 📚 ⭐ **[agor](https://github.com/preset-io/agor)** 🤖🧠 R:🔴 M:🟢 — Multiplayer AI: Bring your team and agents together by preset-io *(1.5k ⭐)*
@@ -1888,7 +1888,7 @@
 - 🔗 🔷 **[nao](https://github.com/getnao/nao)** 🤖🧠 R:🟡 M:🟢 — 👾 nao is an open source analytics agent. (1) Create context with nao-core cli, (2) deploy nao chat interface for everyone by getnao *(2.1k ⭐)*
 - 📚 🔷 **[geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill)** 🤖🧠 R:🟡 M:🟢 — Open-source GEO engine by Auriti Labs, behind GeoReady (geoready.dev): audits how ready a site is for AI answer engines (crawler access, structured data, content, discovery) and samples citations. CLI, Python, MCP. by Auriti-Labs *(1.5k ⭐)*
 - 🔌 ⭐ **[claude-elixir-phoenix](https://github.com/oliver-kriska/claude-elixir-phoenix)** 🤖 R:🔴 M:🟢 — Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integration. Plan features with parallel research agents, execute with automatic verification, review with 4-agent parallel audits, and capture learnings as reusable knowledge. by oliver-kriska *(582 ⭐)*
-- 📚 ⭐ **[node-banana](https://github.com/shrimbly/node-banana)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Free and open node based generative workflows. by shrimbly *(1.7k ⭐)*
+- 📚 ⭐ **[node-banana](https://github.com/shrimbly/node-banana)** 🤖🧠 R:🟡 M:🟢 — Free and open node based generative workflows. by shrimbly *(1.7k ⭐)*
 - 📦 🔷 **[Claude-Skills](https://github.com/borghei/Claude-Skills)** 🤖🖱️🧠🏄📟 R:🟡 M:🟢 — 403 AI skills, 76 expert agents, and 973 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants. by borghei *(1.4k ⭐)*
 - 📦 ⭐ **[newsjack](https://github.com/elvisun/newsjack)** 🤖🧠 R:🟡 M:🟢 — The open-source skills that turn your agent into a full PR team. by elvisun *(1.8k ⭐)*
 - ⌨️ ⭐ **[aiblueprint](https://github.com/Melvynx/aiblueprint)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — AIBlueprint CLI for setting up Claude Code configurations by Melvynx *(271 ⭐)*
