@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,400,000+ ⭐.
 
-*(counts as of 2026-12-27 09:25 UTC; the badges above are live)*
+*(counts as of 2026-12-27 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -63,9 +63,9 @@
 
 > Quality-gated momentum — what's genuinely gaining traction right now.
 
+- 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(511.8k ⭐)*
 - 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🔴 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(329.8k ⭐)*
 - 🔥 📦 ⭐ **[mattpocock/skills](https://github.com/mattpocock/skills)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Skills for Real Engineers. Straight from my .claude directory. by mattpocock *(358.1k ⭐)*
-- 🔥 🔗 🔷 **[rea](https://github.com/morluto/rea)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer anything with agents, from app behavior down to native binaries. by morluto *(511.8k ⭐)*
 - 🔥 ⌨️ 🔷 **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** ▶ Runs 🤖 R:🔴 M:🟢 — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. by Panniantong *(125.3k ⭐)*
 - 🔥 📚 ⭐ **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Write HTML. Render video. Built for agents. by heygen-com *(114.5k ⭐)*
 - 🔥 📚 🔷 **[t3code](https://github.com/pingdotgg/t3code)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — T3 Code is an agent harness control surface that enables remote control of coding agents like Claude Code, Codex, Cursor, Grok Build, OpenCode, and Google Antigravity through mobile, web, and desktop apps. It provides agent management, remote access, permission modes, keyboard shortcuts, project settings, and MCP integration for connecting outside agents. by pingdotgg *(113.4k ⭐)*
