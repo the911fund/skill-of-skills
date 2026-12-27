@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,400,000+ ⭐.
 
-*(counts as of 2026-12-27 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-27 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📚 🔷 **[ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)** 🔧 R:🟡 M:🟢 — Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) by anhao *(11.9k ⭐)* — discovered Dec 27
 - 📄 🔷 **[ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)** 🤖 R:🟡 M:🟢 — Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. by DenisSergeevitch *(3.6k ⭐)* — discovered Dec 27
 - 🔗 🔷 **[ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** ▶ Runs 🔧 R:🟡 M:🟢 — A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office services through the Graph API by Softeria *(1.2k ⭐)* — discovered Dec 27
 - 🔌 🔷 **[autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code. by mattprusak *(1.7k ⭐)* — discovered Dec 27
 - 📚 ⭐ **[Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). by yushui2022 *(879 ⭐)* — discovered Dec 26
-- 📦 🔷 **[qaskills](https://github.com/PramodDutta/qaskills)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — QA Skills Directory QA Skills is a curated directory of testing-specific skills for AI coding agents (Claude Code, Cursor, Copilot, etc.). by PramodDutta *(261 ⭐)* — discovered Dec 26
 
 ---
 
@@ -1922,6 +1922,7 @@
 - 📚 🔷 **[mindfs](https://github.com/a9gent/mindfs)** 🔧 R:⚫ M:🟢 — Access your personal AI agents and workstation data anywhere, anytime through MindFS. by a9gent *(1.9k ⭐)*
 - 🔗 ⭐ **[agent-call](https://github.com/XiyaoWang0519/agent-call)** 🖱️🧠 R:🟡 M:🟢 — Open-source MCP server for safe, stateful AI-agent phone calls with OpenAI Realtime and Twilio. by XiyaoWang0519 *(233 ⭐)*
 - ⌨️ ⭐ **[jinn](https://github.com/hristo2612/jinn)** 🤖🧠 R:🟡 M:🟢 — Lightweight AI gateway daemon orchestrating Claude Code, Codex, Hermes, Grok and Antigravity CLI. by hristo2612 *(330 ⭐)*
+- 📦 🔷 **[qaskills](https://github.com/PramodDutta/qaskills)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — QA Skills Directory QA Skills is a curated directory of testing-specific skills for AI coding agents (Claude Code, Cursor, Copilot, etc.). by PramodDutta *(261 ⭐)*
 - 📦 🔷 **[ai-employees](https://github.com/markfulton/ai-employees)** 🤖🧠 R:🔴 M:🟢 — Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10 other harnesses. They drive your browser the way you do and improve every run. You own the files. by markfulton *(987 ⭐)*
 - 📚 🔷 **[desktop-cc-gui](https://github.com/zhukunpenglinyutong/desktop-cc-gui)** 🤖🧠 R:🟡 M:🟢 — Multi-engine AI coding desktop client (Tauri). Claude Code, Codex, Gemini, OpenCode, DeepSeek Harness and more in one GUI. by zhukunpenglinyutong *(4.7k ⭐)*
 - 📚 ⭐ **[pi-dispatch](https://github.com/edgehero/pi-dispatch)** ✓ Loads clean 🤖🧠 R:⚫ M:🟢 — Go from sitting next to one AI coding agent to running many in the background. Dark engineering with the pi coding agent: self-hosted, each job in a sealed Docker or Podman container, spending limits checked before anything is spent, and one live page for all of it. by edgehero *(206 ⭐)*
