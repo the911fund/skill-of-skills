@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,400,000+ ⭐.
 
-*(counts as of 2026-12-27 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-27 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
+- 📄 🔷 **[ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)** 🤖 R:🟡 M:🟢 — Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. by DenisSergeevitch *(3.6k ⭐)* — discovered Dec 27
 - 🔗 🔷 **[ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** ▶ Runs 🔧 R:🟡 M:🟢 — A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office services through the Graph API by Softeria *(1.2k ⭐)* — discovered Dec 27
 - 🔌 🔷 **[autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code. by mattprusak *(1.7k ⭐)* — discovered Dec 27
 - 📚 ⭐ **[Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). by yushui2022 *(879 ⭐)* — discovered Dec 26
 - 📦 🔷 **[qaskills](https://github.com/PramodDutta/qaskills)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — QA Skills Directory QA Skills is a curated directory of testing-specific skills for AI coding agents (Claude Code, Cursor, Copilot, etc.). by PramodDutta *(261 ⭐)* — discovered Dec 26
-- 📚 🔷 **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 by ccch1mneyyy *(80.2k ⭐)* — discovered Dec 25
 
 ---
 
@@ -1749,6 +1749,7 @@
 - 📚 ⭐ **[harvey](https://github.com/ethanplusai/sellbird)** ▶ Runs 🤖 R:🔴 M:🟢 — Autonomous AI sales agent powered by Claude Code or Codex. Finds prospects, writes cold emails, sends campaigns, handles replies, books meetings. No API keys needed — runs on your Claude or Codex subscriptions. by ethanplusai *(12.8k ⭐)*
 - ⌨️ 🔷 **[NOCA](https://github.com/NVIDIA/NOCA)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. by NVIDIA *(13.4k ⭐)*
 - ⌨️ ⭐ **[gastown](https://github.com/gastownhall/gastown)** 🤖🖱️🧠 R:🔴 M:🟢 — Gas Town - multi-agent workspace manager by gastownhall *(19.2k ⭐)*
+- 📚 🔷 **[dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** ✓ Loads clean 🤖🧠 R:🔴 M:🟢 — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 by ccch1mneyyy *(80.2k ⭐)*
 - 📚 ⭐ **[AgentTeams](https://github.com/agentscope-ai/AgentTeams)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms. by agentscope-ai *(6.4k ⭐)*
 - 📚 🔷 **[magpie](https://github.com/yetone/magpie)** 🤖🧠 R:⚫ M:🟢 — Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. by yetone *(52.6k ⭐)*
 - 📦 ⭐ **[elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Open-source plugin for designing and reviewing software with agents by google *(28.4k ⭐)*
