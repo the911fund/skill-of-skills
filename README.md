@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,400,000+ ⭐.
 
-*(counts as of 2026-12-27 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-27 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -107,7 +107,7 @@
 - 📚 ⭐ **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Write HTML. Render video. Built for agents. by heygen-com *(114.5k ⭐)*
 - ⌨️ ⭐ **[gemini-cli](https://github.com/google-gemini/gemini-cli)** ▶ Runs 🤖🧠 R:⚫ M:🟢 — An open-source AI agent that brings the power of Gemini directly into your terminal. by google-gemini *(110.3k ⭐)*
 - 📚 ⭐ **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** ▶ Runs 🤖 R:🟡 M:🟢 — "Vibe-Trading: Your Personal Trading Agent" by HKUDS *(44k ⭐)*
-- ⌨️ ⭐ **[earendil-works/pi](https://github.com/earendil-works/pi)** 🤖🧠 R:🟡 M:🟢 — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI by earendil-works *(129.9k ⭐)*
+- ⌨️ ⭐ **[earendil-works/pi](https://github.com/earendil-works/pi)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI by earendil-works *(129.9k ⭐)*
 - 🔗 ⭐ **[sculta](https://github.com/wrong-nebula/sculta)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server by wrong-nebula *(39.6k ⭐)*
 - 📦 ⭐ **[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Universal SEO skill for Claude Code. 25 sub-skills + 18 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, backlinks, local SEO, maps intelligence, semantic clustering, e-commerce SEO, international SEO, Google APIs, and PDF/Excel reporting. Optional DataForSEO, Firecrawl, and Banana extensions. by AgriciDaniel *(37k ⭐)*
 - 📚 🔷 **[openai-python](https://github.com/openai/openai-python)** ✓ Loads clean 🔧 R:🟢 M:🟢 — The official Python library for the OpenAI API by openai *(32.5k ⭐)*
@@ -1454,7 +1454,7 @@
 - 📄 ⭐ **[impeccable](https://github.com/pbakaus/impeccable)** ▶ Runs 🤖🖱️🧠 R:🟡 M:🟢 — The design language that makes your AI harness better at design. by pbakaus *(131.3k ⭐)*
 - 🔄 ⭐ **[awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents by awslabs *(7.5k ⭐)*
 - 📦 ⭐ **[ponytail](https://github.com/DietrichGebert/ponytail)** ✓ Loads clean 🤖🖱️🧠📟 R:🟡 M:🟢 — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. by DietrichGebert *(220.1k ⭐)*
-- ⌨️ ⭐ **[open-code-review](https://github.com/alibaba/open-code-review)** 🤖 R:🟡 M:🟢 — Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. by alibaba *(61.9k ⭐)*
+- ⌨️ ⭐ **[open-code-review](https://github.com/alibaba/open-code-review)** ▶ Runs 🤖 R:🟡 M:🟢 — Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. by alibaba *(61.9k ⭐)*
 - 🔗 ⭐ **[tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph)** 🤖🧠 R:🟡 M:🟢 — Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. by tirth8205 *(33.3k ⭐)*
 - ⌨️ 🔷 **[codex-security](https://github.com/openai/codex-security)** ▶ Runs 🤖 R:🟡 M:🟢 — OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security by openai *(14.9k ⭐)*
 - 🔄 🔷 **[claude-code-security-review](https://github.com/anthropics/claude-code-security-review)** 🤖 R:🟡 M:🟢 — An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities. by anthropics *(7.5k ⭐)*
