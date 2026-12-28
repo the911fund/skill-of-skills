@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,500,000+ ⭐.
 
-*(counts as of 2026-12-28 06:25 UTC; the badges above are live)*
+*(counts as of 2026-12-28 09:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -121,8 +121,8 @@
 - 📚 🔷 **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** 🤖🧠 R:🟡 M:🟢 — DeepSeek Harness: Everything is a Plugin. by deepseek-ai *(301.3k ⭐)*
 - 📚 🔷 **[whisper](https://github.com/openai/whisper)** ▶ Runs 🔧 R:🟢 M:✅ — Robust Speech Recognition via Large-Scale Weak Supervision by openai *(116.4k ⭐)*
 - 📚 🔷 **[typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)** ✓ Loads clean 🤖 R:🟢 M:🟢 — The official TypeScript SDK for Model Context Protocol servers and clients by modelcontextprotocol *(14k ⭐)*
-- 🔌 ⭐ **[plugins](https://github.com/cursor/plugins)** 🤖🧠 R:🟡 M:🟢 — Cursor plugin specification and official plugins by cursor *(28.1k ⭐)*
-- 📚 🔷 **[openai-cookbook](https://github.com/openai/openai-cookbook)** 🤖🧠 R:🟢 M:🟢 — Examples and guides for using the OpenAI API by openai *(78.8k ⭐)*
+- 🔌 ⭐ **[plugins](https://github.com/cursor/plugins)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Cursor plugin specification and official plugins by cursor *(28.1k ⭐)*
+- 📚 🔷 **[openai-cookbook](https://github.com/openai/openai-cookbook)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Examples and guides for using the OpenAI API by openai *(78.8k ⭐)*
 - 📚 ⭐ **[xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A lightweight desktop app to manage, sync, and organize AI agent skills across 15+ coding tools — Cursor, Claude Code, Codex, Copilot, and more. by xingkongliang *(8.3k ⭐)*
 - 🔗 ⭐ **[context-mode](https://github.com/mksglu/context-mode)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Privacy-first. MCP is the protocol for tool access. We're the virtualization layer for context. by mksglu *(44.9k ⭐)*
 - 📚 ⭐ **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)** ▶ Runs 🤖 R:🟡 M:🟢 — Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki. by Tencent *(40.1k ⭐)*
@@ -931,7 +931,7 @@
 
 ## 📊 Data Fetching & Analysis
 
-- 📄 🔷 **[last30days-skill](https://github.com/mvanhorn/last30days-skill)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Claude Code skill that researches any topic across Reddit + X from the last 30 days, then writes copy-paste-ready prompts by mvanhorn *(88.2k ⭐)*
+- 📄 🔷 **[last30days-skill](https://github.com/mvanhorn/last30days-skill)** ▶ Runs 🤖 R:🟢 M:🟢 — Claude Code skill that researches any topic across Reddit + X from the last 30 days, then writes copy-paste-ready prompts by mvanhorn *(88.2k ⭐)*
 - 🔌 ⭐ **[gbrain](https://github.com/garrytan/gbrain)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Garry's Opinionated OpenClaw/Hermes Agent Brain by garrytan *(34.9k ⭐)*
 - 📚 ⭐ **[dozzle](https://github.com/amir20/dozzle)** ✓ Loads clean 🤖 R:🔴 M:🟢 — Realtime log viewer for containers.  Supports Docker, Swarm and K8s. by amir20 *(15.2k ⭐)*
 - ⌨️ ⭐ **[seo-audit-skill](https://github.com/seo-skills/seo-audit-skill)** 🤖🧠 R:🟡 M:🟢 — A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more. by seo-skills *(1.3k ⭐)*
@@ -1050,7 +1050,7 @@
 - 📚 ⭐ **[paperclip](https://github.com/paperclipai/paperclip)** 🤖🧠 R:🟡 M:🟢 — The open-source app everyone uses to manage agents at work by paperclipai *(124.8k ⭐)*
 - 📄 ⭐ **[santifer/career-ops](https://github.com/career-ops-hq/career-ops)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing. by career-ops-hq *(91.1k ⭐)*
 - ⌨️ ⭐ **[oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more. by Yeachan-Heo *(34k ⭐)*
-- 📚 ⭐ **[pi-web](https://github.com/agegr/pi-web)** 🧠 R:🔴 M:🟢 — Web UI for the pi coding agent by agegr *(9.6k ⭐)*
+- 📚 ⭐ **[pi-web](https://github.com/agegr/pi-web)** ▶ Runs 🧠 R:🔴 M:🟢 — Web UI for the pi coding agent by agegr *(9.6k ⭐)*
 - 📚 ⭐ **[paseo](https://github.com/getpaseo/paseo)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Manage agents remotely from your phone, desktop and CLI by getpaseo *(29.1k ⭐)*
 - 🔄 ⭐ **[ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)** ✓ Loads clean 🤖 R:🟡 M:🟢 — AI-powered job application framework built on Claude Code. Fork it, fill in your profile, and let Claude evaluate jobs, tailor CVs, write cover letters, and prepare you for interviews. by ai-job-search-dev *(77.3k ⭐)*
 - ⌨️ 🔷 **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** ▶ Runs 🤖 R:🔴 M:🟢 — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. by Panniantong *(127.1k ⭐)*
@@ -1186,8 +1186,8 @@
 - 📄 ⭐ **[huashu-design](https://github.com/alchaincyf/huashu-design)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 84 种带样张的风格库 · 越用越懂你的外观账本与设计体检 · HTML-native design skill for Claude Code, Codex, Cursor & any agent by alchaincyf *(32.9k ⭐)*
 - 📦 ⭐ **[LifeOS](https://github.com/danielmiessler/LifeOS)** ✓ Loads clean 🤖🖱️🧠 R:🔴 M:🟢 — Agentic AI Infrastructure for magnifying HUMAN capabilities. by danielmiessler *(21.1k ⭐)*
 - 📚 ⭐ **[astryx](https://github.com/meta/astryx)** ▶ Runs 🤖 R:🟡 M:🟢 — An open source design system that's fully customizable and agent ready by meta *(38.1k ⭐)*
-- 📄 ⭐ **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** 🤖 R:🟢 M:🟢 — AI video skill for Claude Code & Codex — cinematic product videos with Remotion: 152 shot recipe cards, 209 motion previews, a production-ready template by Vincentwei1021 *(29.5k ⭐)*
-- 📚 ⭐ **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** 🔧 R:🟢 M:🟢 — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. by msitarzewski *(178.4k ⭐)*
+- 📄 ⭐ **[video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** ✓ Loads clean 🤖 R:🟢 M:🟢 — AI video skill for Claude Code & Codex — cinematic product videos with Remotion: 152 shot recipe cards, 209 motion previews, a production-ready template by Vincentwei1021 *(29.5k ⭐)*
+- 📚 ⭐ **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** ✓ Loads clean 🔧 R:🟢 M:🟢 — A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. by msitarzewski *(178.4k ⭐)*
 - 📦 ⭐ **[agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts. by 0x0funky *(9.3k ⭐)*
 - 📄 🔷 **[archify](https://github.com/tt-a1i/archify)** ▶ Runs 🤖 R:🟡 M:🟢 — Any agent Skill: generate beautiful architecture diagrams with dark/light theme toggle and PNG/JPEG/WebP/SVG export by tt-a1i *(114.7k ⭐)*
 - 📚 ⭐ **[open-design](https://github.com/nexu-io/open-design)** 🤖🧠 R:🔴 M:🟢 — 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. 🤖 Claude Code / Codex / Cursor / DeepSeek Harness / OpenCode & 20+ CLIs via BYOK. by nexu-io *(113.8k ⭐)*
@@ -1197,7 +1197,7 @@
 - 📄 🔷 **[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — AI generates a real, editable PowerPoint from any document — native shapes & animations, speaker notes voiced as audio narration, and the option to follow your own .pptx template, not slide images · by Hugo He by hugohe3 *(87.3k ⭐)*
 - 📚 🔷 **[t3code](https://github.com/pingdotgg/t3code)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — T3 Code is an agent harness control surface that enables remote control of coding agents like Claude Code, Codex, Cursor, Grok Build, OpenCode, and Google Antigravity through mobile, web, and desktop apps. It provides agent management, remote access, permission modes, keyboard shortcuts, project settings, and MCP integration for connecting outside agents. by pingdotgg *(114.4k ⭐)*
 - 📦 ⭐ **[Skills](https://github.com/MengTo/Skills)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. by MengTo *(14.4k ⭐)*
-- 📄 🔷 **[diagram-design](https://github.com/cathrynlavery/diagram-design)** 🤖 R:🟢 M:🟢 — 29 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop. by cathrynlavery *(84.4k ⭐)*
+- 📄 🔷 **[diagram-design](https://github.com/cathrynlavery/diagram-design)** ▶ Runs 🤖 R:🟢 M:🟢 — 29 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop. by cathrynlavery *(84.4k ⭐)*
 - 📚 🔷 **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** 🤖🧠 R:🟡 M:🟢 — 100+ AI Agent & RAG apps you can actually run — clone, customize, ship. by Shubhamsaboo *(149.7k ⭐)*
 - 📚 🔷 **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click by THU-MAIC *(49.5k ⭐)*
 - 📦 🔷 **[awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. by gamedev-skills *(18.7k ⭐)*
