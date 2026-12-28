@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,500,000+ ⭐.
 
-*(counts as of 2026-12-28 18:25 UTC; the badges above are live)*
+*(counts as of 2026-12-28 21:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -1542,7 +1542,7 @@
 - 📚 🔶 **[webfuse-com/awesome-claude](https://github.com/webfuse-com/awesome-claude)** 🔧 R:🟢 M:🟢 — A curated list of awesome things related to Anthropic Claude by webfuse-com *(1.8k ⭐)*
 - 📝 🔷 **[Claude-Command-Suite](https://github.com/qdhenry/Claude-Command-Suite)** ✓ Loads clean 🤖 R:🟡 M:✅ — Professional slash commands for Claude Code that provide   structured workflows for software development tasks including   code review, feature creation, security auditing, and architectural analysis. by qdhenry *(1.4k ⭐)*
 - 📚 🔷 **[programing-best-practices](https://github.com/dereknguyen269/programing-best-practices)** 🤖 R:🟢 M:🟢 — Awesome Programming Best Practices for Beginners by dereknguyen269 *(680 ⭐)*
-- 📝 🔶 **[dontriskit/awesome-ai-system-prompts](https://github.com/dontriskit/awesome-ai-system-prompts)** ✓ Loads clean 🧠 R:🟢 M:🟢 — 🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI.  by dontriskit *(6.4k ⭐)*
+- 📝 🔶 **[dontriskit/awesome-ai-system-prompts](https://github.com/dontriskit/awesome-ai-system-prompts)** ✓ Loads clean 🧠 R:🟢 M:🟠 — 🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI.  by dontriskit *(6.4k ⭐)*
 - 📚 🔶 **[ai-boost/awesome-a2a](https://github.com/ai-boost/awesome-a2a)** 🔧 R:🟢 M:🟢 — Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place. by ai-boost *(729 ⭐)*
 - 🧩 🔷 **[burp-ai-agent](https://github.com/six2dez/burp-ai-agent)** 🤖🧠 R:🟡 M:🟢 — Burp Suite extension that adds built-in MCP tooling, AI-assisted analysis, privacy controls, passive and active scanning and more by six2dez *(1.6k ⭐)*
 - 🔄 🔷 **[vijaythecoder/awesome-claude-agents](https://github.com/vijaythecoder/awesome-claude-agents)** 🤖🧠 R:🔴 M:🔴 — An orchestrated sub agent dev team powered by claude code by vijaythecoder *(4.4k ⭐)*
