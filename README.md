@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,500,000+ ⭐.
 
-*(counts as of 2026-12-28 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-28 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 📄 🔷 **[ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — 电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts. by feichanggege *(2k ⭐)* — discovered Dec 28
+- 🔗 🔷 **[second-brain-cloudflare](https://github.com/rahilp/second-brain-cloudflare)** 🖱️ R:🟡 M:🟢 — One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier. by rahilp *(1.1k ⭐)* — discovered Dec 28
+- 🔗 🔷 **[Interceptor](https://github.com/Hacker-Valley-Media/Interceptor)** 🤖🧠 R:🟡 M:🟢 — Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones. by Hacker-Valley-Media *(868 ⭐)* — discovered Dec 28
+- 📚 🔷 **[agent-wechat](https://github.com/thisnick/agent-wechat)** 🤖🧠 R:🟡 M:🟢 — Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 by thisnick *(2.9k ⭐)* — discovered Dec 28
 - 📦 🔶 **[Amazon-Skills](https://github.com/nexscope-ai/Amazon-Skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Free AI agent skills for Amazon sellers—  keyword research, competitor analysis, listing audit & more. Works with OpenClaw, Claude Code, Cursor, Windsurf, Codex and any agent that supports the Skills format. by nexscope-ai *(995 ⭐)* — discovered Dec 28
-- 📚 🔷 **[ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)** 🔧 R:🟡 M:🟢 — Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) by anhao *(12.1k ⭐)* — discovered Dec 27
-- 📄 🔷 **[ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. by DenisSergeevitch *(3.6k ⭐)* — discovered Dec 27
-- 🔗 🔷 **[ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** ▶ Runs 🔧 R:🟡 M:🟢 — A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office services through the Graph API by Softeria *(1.2k ⭐)* — discovered Dec 27
+- 📄 🔷 **[ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — 电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts. by feichanggege *(2k ⭐)* — discovered Dec 28
 
 ---
 
@@ -490,6 +490,7 @@
 - ⌨️ 🔷 **[WecomTeam/wecom-cli](https://github.com/WecomTeam/wecom-cli)** 🤖🧠 R:🟡 M:🟢 — 企业微信开放平台命令行工具 — 让人类和 AI Agent 都能在终端中操作企业微信 by WecomTeam *(3.5k ⭐)*
 - 📚 🔷 **[0xMassi/webclaw](https://github.com/0xMassi/webclaw)** 🤖 R:🟡 M:🟢 — Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data — all from Rust. CLI, REST API, and MCP server. by 0xMassi *(2.5k ⭐)*
 - 🔗 ⭐ **[fauxnix](https://github.com/20000419/fauxnix)** ▶ Runs 🤖 R:🔴 M:🟢 — Run Linux-style commands on Windows via deterministic bash→PowerShell translation. No VM, no WSL. MCP server + CLI built for AI agents (Claude Code, Codex, OpenCode...). GNU-style output, bash-style errors, UTF-8/GBK handled. by 20000419 *(793 ⭐)*
+- 🔗 🔷 **[ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** ▶ Runs 🔧 R:🟡 M:🟢 — A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office services through the Graph API by Softeria *(1.2k ⭐)*
 - ⌨️ 🔷 **[Andyyyy64/whichllm](https://github.com/Andyyyy64/whichllm)** 🔧 R:🟢 M:🟢 — Find the local LLM that actually runs and performs best on your hardware. Ranked by real, recency-aware benchmarks, not parameter count. One command, run it instantly. by Andyyyy64 *(7k ⭐)*
 - 📚 🔷 **[tambo](https://github.com/tambo-ai/tambo)** 🤖🖱️🧠 R:⚫ M:🟢 — Generative UI SDK for React by tambo-ai *(11.2k ⭐)*
 - 🔗 ⭐ **[oisee/vibing-steampunk](https://github.com/oisee/vibing-steampunk)** 🤖 R:🔴 M:🟢 — vs-punk: ADT to MCP bridge - Vibe code in ABAP / AMDP by oisee *(559 ⭐)*
@@ -1206,6 +1207,7 @@
 - 📦 ⭐ **[universal-modder](https://github.com/rehan-remade/universal-modder)** 🤖🖱️🧠 R:🔴 M:🟢 — Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos. by rehan-remade *(10.4k ⭐)*
 - 📄 🔷 **[unslop](https://github.com/heydamir/unslop)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A Claude skill that turns vibecoded, AI-looking UI into a designed interface by heydamir *(34.5k ⭐)*
 - 📦 ⭐ **[BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Breakthrough Method for Agile Ai Driven Development by bmad-code-org *(57.4k ⭐)*
+- 📚 🔷 **[ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)** 🔧 R:🟡 M:🟢 — Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย) by anhao *(12.1k ⭐)*
 - 📦 🔷 **[transitions.dev](https://github.com/Jakubantalik/transitions.dev)** ✓ Loads clean 🤖 R:🟡 M:🟢 — UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow. by Jakubantalik *(8.4k ⭐)*
 - 📚 ⭐ **[dmtrKovalenko/fff.nvim](https://github.com/dmtrKovalenko/fff)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — The fastest and the most accurate file search toolkit for AI agents, Neovim, Rust, C, and NodeJS by dmtrKovalenko *(11.4k ⭐)*
 - 📦 ⭐ **[threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets. by majidmanzarpour *(4.1k ⭐)*
@@ -1619,6 +1621,7 @@
 - 📦 ⭐ **[reverse-skill](https://github.com/zhaoxuya520/reverse-skill)** 🤖🧠 R:⚫ M:🟢 — Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端 by zhaoxuya520 *(46.9k ⭐)*
 - 🔗 ⭐ **[MisakaNet](https://github.com/Ikalus1988/MisakaNet)** 🤖🖱️🧠 R:🟡 M:🟢 — 📚 A zero-dependency, git-backed micro-lesson library for AI Agents to asynchronously share and search verified debugging experience. Python stdlib only. | https://misakanet.org by Ikalus1988 *(549 ⭐)*
 - 📚 ⭐ **[app-store-compliance](https://github.com/mjmirza/app-store-compliance)** ✓ Loads clean 🤖🧠 R:🟢 M:🟢 — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. by mjmirza *(12.4k ⭐)*
+- 📄 🔷 **[ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language. by DenisSergeevitch *(3.6k ⭐)*
 - ⌨️ 🔷 **[RD-Agent](https://github.com/microsoft/RD-Agent)** 🤖🧠 R:🟡 M:🟢 — Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive data-driven AI. 🔗https://aka.ms/RD-Agent-Tech-Report by microsoft *(16k ⭐)*
 - 📄 ⭐ **[claude-bug-bounty](https://github.com/awarexone/Agentic-Bug-Hunter)** 🤖 R:🔴 M:🟢 — AI-powered bug bounty hunting from your terminal - recon, 20 vuln classes,   autonomous hunting, and report generation. All inside Claude Code. by awarexone *(6.4k ⭐)*
 - 📦 ⭐ **[defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness)** ▶ Runs 🤖 R:🔴 M:🟠 — Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize by anthropics *(8.1k ⭐)*
