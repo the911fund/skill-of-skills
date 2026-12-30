@@ -7,9 +7,9 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,600,000+ ⭐.
+**1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,600,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-30 04:30 UTC; the badges above are live)*
+*(counts as of 2026-12-30 06:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -49,7 +49,7 @@
 - 🔥 📚 ⭐ **[openai/openai-agents-python](https://github.com/openai/openai-agents-python)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — A lightweight, powerful framework for multi-agent workflows by openai *(31.7k ⭐)*
 - 🔥 ⌨️ ⭐ **[sandbox-runtime](https://github.com/anthropics/sandbox-runtime)** ▶ Runs 🔧 R:🟢 M:🟢 — A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. by anthropics *(8.8k ⭐)*
 - 🔥 📚 ⭐ **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Python SDK for building agents with Claude that supports querying Claude Code, running tools (Read, Write, Edit, Bash), managing permissions, defining custom tools as MCP servers, and bidirectional interactive conversations through ClaudeSDKClient. by anthropics *(8.9k ⭐)*
-- 🔥 ⌨️ ⭐ **[hermes-agent](https://github.com/NousResearch/hermes-agent)** 🧠 R:🟡 M:🟢 — The agent that grows with you by NousResearch *(277.6k ⭐)*
+- 🔥 ⌨️ ⭐ **[hermes-agent](https://github.com/NousResearch/hermes-agent)** ▶ Runs 🧠 R:🟡 M:🟢 — The agent that grows with you by NousResearch *(277.6k ⭐)*
 - 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🔴 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(331.8k ⭐)*
 - 🔥 ⌨️ ⭐ **[graphify](https://github.com/Graphify-Labs/graphify)** 🤖🧠 R:🟡 M:🟢 — AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph. by Graphify-Labs *(166.6k ⭐)*
 - 🔥 ⌨️ ⭐ **[reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. by kalil0321 *(15.5k ⭐)*
@@ -69,18 +69,18 @@
 - 🔥 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🔴 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(331.8k ⭐)*
 - 🔥 📦 ⭐ **[superpowers](https://github.com/obra/superpowers)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — An agentic skills framework & software development methodology that works. by obra *(345.6k ⭐)*
 - 🔥 📚 🔷 **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** 🤖🧠 R:🟡 M:🟢 — DeepSeek Harness: Everything is a Plugin. by deepseek-ai *(302.5k ⭐)*
-- 🔥 ⌨️ ⭐ **[hermes-agent](https://github.com/NousResearch/hermes-agent)** 🧠 R:🟡 M:🟢 — The agent that grows with you by NousResearch *(277.6k ⭐)*
+- 🔥 ⌨️ ⭐ **[hermes-agent](https://github.com/NousResearch/hermes-agent)** ▶ Runs 🧠 R:🟡 M:🟢 — The agent that grows with you by NousResearch *(277.6k ⭐)*
 - 🔥 ⌨️ ⭐ **[graphify](https://github.com/Graphify-Labs/graphify)** 🤖🧠 R:🟡 M:🟢 — AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph. by Graphify-Labs *(166.6k ⭐)*
 
 ---
 
 ## 🆕 Latest
 
+- 📦 🔷 **[learn-skills.dev](https://github.com/NeverSight/learn-skills.dev)** 🤖 R:🟡 M:🟢 — Curated high-quality AI Agent Skills. Search, install, copy and share. Works with Claude Code, Cursor, OpenClaw, and other AI coding tools. by NeverSight *(230 ⭐)* — discovered Dec 30
+- 📦 🔶 **[skilless.ai](https://github.com/BrikerMan/skilless.ai)** ✓ Loads clean 🤖 R:🟡 M:🟠 — skilless.ai gives your AI Agents real data capabilities - web search, web scraping, video download/subtitle extraction, and media processing. One-line install, works with OpenCode, Cursor, Claude Code, and any AI agent that reads skill files. by BrikerMan *(229 ⭐)* — discovered Dec 30
 - 📚 🔷 **[reui](https://github.com/keenthemes/reui)** 🤖 R:🟡 M:🟢 — Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns! by keenthemes *(4.8k ⭐)* — discovered Dec 29
-- 📦 🔷 **[product-shots](https://github.com/motiful/product-shots)** ✓ Loads clean 🤖 R:🟡 M:🟠 — Open-source Claude Code skills that turn one product photo into a full set of e-commerce visuals — main images, A+ detail pages, multi-angle shoots, social posts, and ad creatives. For cross-border sellers on Amazon, Shopify, TikTok Shop. by motiful *(406 ⭐)* — discovered Dec 29
-- 📦 🔷 **[seo-skills](https://github.com/seranking/seo-skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more. by seranking *(241 ⭐)* — discovered Dec 29
 - 🔗 🔷 **[x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper)** ▶ Runs 🤖 R:🟡 M:🟢 — X (Twitter) scraper API, MCP server and Claude skill. Search tweets and export followers. Not affiliated with X Corp. by Xquik-dev *(242 ⭐)* — discovered Dec 29
-- ⌨️ 🔷 **[toolport](https://github.com/btsouth/toolport)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — One setup for every coding agent. Check agent configs, plaintext secrets, drift, skills, and token usage with npx @toolport/cli, plus a local MCP gateway and desktop app. by btsouth *(254 ⭐)* — discovered Dec 29
+- 📦 🔷 **[seo-skills](https://github.com/seranking/seo-skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more. by seranking *(241 ⭐)* — discovered Dec 29
 
 ---
 
@@ -89,7 +89,7 @@
 - 📦 🔷 **[Claude Plugins Official](https://github.com/anthropics/claude-plugins-official)** 🤖 R:🟢 M:🟢 — Official, Anthropic-managed directory of high quality Claude Code Plugins. by anthropics *(50.9k ⭐)*
 - 📚 ⭐ **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Python SDK for building agents with Claude that supports querying Claude Code, running tools (Read, Write, Edit, Bash), managing permissions, defining custom tools as MCP servers, and bidirectional interactive conversations through ClaudeSDKClient. by anthropics *(8.9k ⭐)*
 - 📄 🔷 **[claude-cookbooks](https://github.com/anthropics/claude-cookbooks)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. by anthropics *(57k ⭐)*
-- ⌨️ ⭐ **[hermes-agent](https://github.com/NousResearch/hermes-agent)** 🧠 R:🟡 M:🟢 — The agent that grows with you by NousResearch *(277.6k ⭐)*
+- ⌨️ ⭐ **[hermes-agent](https://github.com/NousResearch/hermes-agent)** ▶ Runs 🧠 R:🟡 M:🟢 — The agent that grows with you by NousResearch *(277.6k ⭐)*
 - 📦 ⭐ **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🤖🖱️🧠 R:🔴 M:🟢 — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. by affaan-m *(331.8k ⭐)*
 - ⌨️ ⭐ **[graphify](https://github.com/Graphify-Labs/graphify)** 🤖🧠 R:🟡 M:🟢 — AI coding assistant skill (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, and more). Turn any folder of code, SQL schemas, R scripts, shell scripts, docs, papers, images, or videos into a queryable knowledge graph. App code + database schema + infrastructure in one graph. by Graphify-Labs *(166.6k ⭐)*
 - ⌨️ ⭐ **[reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. by kalil0321 *(15.5k ⭐)*
@@ -1049,7 +1049,7 @@
 - ⌨️ 🔷 **[skills](https://github.com/vercel-labs/skills)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — The open agent skills tool - npx skills by vercel-labs *(45.7k ⭐)*
 - 🔌 ⭐ **[claude-mem](https://github.com/thedotmack/claude-mem)** ▶ Runs 🤖 R:🔴 M:🟢 — A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions. by thedotmack *(124.6k ⭐)*
 - 📚 ⭐ **[paperclip](https://github.com/paperclipai/paperclip)** 🤖🧠 R:🟡 M:🟢 — The open-source app everyone uses to manage agents at work by paperclipai *(125.3k ⭐)*
-- ⌨️ ⭐ **[oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more. by Yeachan-Heo *(34k ⭐)*
+- ⌨️ ⭐ **[oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex)** 🤖🧠 R:🔴 M:🟢 — OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more. by Yeachan-Heo *(34k ⭐)*
 - 📄 ⭐ **[santifer/career-ops](https://github.com/career-ops-hq/career-ops)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing. by career-ops-hq *(91.6k ⭐)*
 - 📚 ⭐ **[paseo](https://github.com/getpaseo/paseo)** ▶ Runs 🤖🧠 R:🔴 M:🟢 — Manage agents remotely from your phone, desktop and CLI by getpaseo *(29.3k ⭐)*
 - 🔄 ⭐ **[ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)** ✓ Loads clean 🤖 R:🟡 M:🟢 — AI-powered job application framework built on Claude Code. Fork it, fill in your profile, and let Claude evaluate jobs, tailor CVs, write cover letters, and prepare you for interviews. by ai-job-search-dev *(77.4k ⭐)*
@@ -1398,6 +1398,7 @@
 - 📚 🔷 **[extract-design-system](https://github.com/arvindrk/extract-design-system)** ▶ Runs 🤖🖱️ R:🟢 M:✅ — Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI. by arvindrk *(435 ⭐)*
 - 📚 🔷 **[agents-radar](https://github.com/duanyytop/agents-radar)** 🤖🧠 R:🟢 M:🟢 — Daily AI ecosystem digest from 10 sources (GitHub, ArXiv, HN, HuggingFace, Product Hunt, Dev.to, Lobste.rs). Bilingual ZH/EN reports via GitHub Actions. by duanyytop *(1.2k ⭐)*
 - 📚 🔶 **[SpringBlade](https://github.com/chillzhuang/SpringBlade)** 🤖 R:🟡 M:🟢 — SpringBlade 是一个由商业级项目升级优化而来的SpringCloud分布式微服务架构、SpringBoot单体式微服务架构并存的综合型项目，采用Java17 API重构了业务代码，完全遵循阿里巴巴编码规范。采用Spring Boot 3.5 、Spring Cloud 2025 、Mybatis 等核心技术，同时提供基于React和Vue的两个前端框架用于快速搭建企业级的SaaS多租户微服务平台。 by chillzhuang *(7k ⭐)*
+- 📦 🔷 **[product-shots](https://github.com/motiful/product-shots)** ✓ Loads clean 🤖 R:🟡 M:🟠 — Open-source Claude Code skills that turn one product photo into a full set of e-commerce visuals — main images, A+ detail pages, multi-angle shoots, social posts, and ad creatives. For cross-border sellers on Amazon, Shopify, TikTok Shop. by motiful *(406 ⭐)*
 - 📚 🔷 **[penso/arbor](https://github.com/penso/arbor)** 🤖🧠 R:🟡 M:🟢 — Run agentic coding workflows in a fully native desktop app for Git worktrees, terminals, and diffs. by penso *(841 ⭐)*
 - 📚 🔷 **[my-neovim-pluginlist](https://github.com/yutkat/my-neovim-pluginlist)** 🤖🧠 R:🟡 M:🟢 — My personal list of Neovim plugins by yutkat *(831 ⭐)*
 - 📄 🔷 **[Pensieve](https://github.com/kingkongshot/Pensieve)** ✓ Loads clean 🤖 R:🟡 M:🟠 — tore your decisions and principles. Claude reads them to make better choices. by kingkongshot *(2.5k ⭐)*
@@ -1706,6 +1707,7 @@
 - 🔌 ⭐ **[cross-code-organizer](https://github.com/mcpware/cross-code-organizer)** 🤖 R:🟡 M:🟢 — Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP servers, skills, memories, agents, sessions, security scanning, context budget, and backups. by mcpware *(400 ⭐)*
 - 📚 ⭐ **[sandboxed.sh](https://github.com/Th0rgal/orb)** 🤖🧠 R:⚫ M:🟢 — Self-hosted orchestrator for AI autonomous agents. Run Claude Code & Open Code in isolated linux workspaces. Manage your skills, configs and encrypted secrets with a git repo. by Th0rgal *(741 ⭐)*
 - 📚 🔷 **[bytebase](https://github.com/bytebase/bytebase)** 🤖🧠 R:🔴 M:🟢 — Database governance built for humans and agents — controlling changes and access across every major database. by bytebase *(14.8k ⭐)*
+- ⌨️ 🔷 **[toolport](https://github.com/btsouth/toolport)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — One setup for every coding agent. Check agent configs, plaintext secrets, drift, skills, and token usage with npx @toolport/cli, plus a local MCP gateway and desktop app. by btsouth *(254 ⭐)*
 - ⌨️ ⭐ **[jikkou](https://github.com/streamthoughts/jikkou)** 🤖🧠 R:🟢 M:🟢 — The Open source Resource as Code framework for Apache Kafka. Jikkou helps you implement GitOps for Kafka at scale! by streamthoughts *(318 ⭐)*
 - ⌨️ 🔷 **[eugene1g/agent-safehouse](https://github.com/eugene1g/agent-safehouse)** 🤖🧠 R:🟡 M:🟢 — Sandbox your local AI agents so they can read/write only what they need by eugene1g *(2.2k ⭐)*
 - ⌨️ 🔷 **[zylos-core](https://github.com/zylos-ai/zylos-core)** 🤖 R:🔴 M:🟢 — 🐙 Give your AI a life — open-source agent infrastructure for team collaboration. by zylos-ai *(1.2k ⭐)*
