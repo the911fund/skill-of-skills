@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,600,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2026-12-30 12:25 UTC; the badges above are live)*
+*(counts as of 2026-12-30 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 📦 🔷 **[learn-skills.dev](https://github.com/NeverSight/learn-skills.dev)** 🤖 R:🟡 M:🟢 — Curated high-quality AI Agent Skills. Search, install, copy and share. Works with Claude Code, Cursor, OpenClaw, and other AI coding tools. by NeverSight *(230 ⭐)* — discovered Dec 30
+- 📦 ⭐ **[blender-skills](https://github.com/EL4CTEO/blender-skills)** 🤖🧠 R:🟡 M:🟢 — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA. by EL4CTEO *(8.4k ⭐)* — discovered Dec 30
+- 📚 🔷 **[openidea](https://github.com/l0ng-ai/openidea)** 🤖🧠 R:🟡 M:🟢 — Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. by l0ng-ai *(18.1k ⭐)* — discovered Dec 30
 - 📦 🔶 **[skilless.ai](https://github.com/BrikerMan/skilless.ai)** ✓ Loads clean 🤖 R:🟡 M:🟠 — skilless.ai gives your AI Agents real data capabilities - web search, web scraping, video download/subtitle extraction, and media processing. One-line install, works with OpenCode, Cursor, Claude Code, and any AI agent that reads skill files. by BrikerMan *(229 ⭐)* — discovered Dec 30
+- 📦 🔷 **[learn-skills.dev](https://github.com/NeverSight/learn-skills.dev)** 🤖 R:🟡 M:🟢 — Curated high-quality AI Agent Skills. Search, install, copy and share. Works with Claude Code, Cursor, OpenClaw, and other AI coding tools. by NeverSight *(230 ⭐)* — discovered Dec 30
 - 📚 🔷 **[reui](https://github.com/keenthemes/reui)** 🤖 R:🟡 M:🟢 — Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns! by keenthemes *(4.8k ⭐)* — discovered Dec 29
-- 🔗 🔷 **[x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper)** ▶ Runs 🤖 R:🟡 M:🟢 — X (Twitter) scraper API, MCP server and Claude skill. Search tweets and export followers. Not affiliated with X Corp. by Xquik-dev *(242 ⭐)* — discovered Dec 29
-- 📦 🔷 **[seo-skills](https://github.com/seranking/seo-skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more. by seranking *(241 ⭐)* — discovered Dec 29
 
 ---
 
@@ -653,6 +653,7 @@
 - 📚 🔷 **[Diagnostics](https://github.com/AvdLee/Diagnostics)** 🤖 R:🟢 M:🟢 — Allow users to easily share Diagnostics with your support team to improve the flow of fixing bugs. by AvdLee *(1.3k ⭐)*
 - 🔗 🔷 **[mcp-server](https://github.com/mapbox/mcp-server)** ▶ Runs 🤖🧠 R:🟢 M:🟢 — Mapbox Model Context Protocol (MCP) server by mapbox *(381 ⭐)*
 - 🔗 🔷 **[CloudBase-MCP](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit)** 🤖 R:🟡 M:🟢 — CloudBase MCP - Connect CloudBase to your AI Agent.     Go from AI prompt to live app. by TencentCloudBase *(1.2k ⭐)*
+- 📦 🔷 **[seo-skills](https://github.com/seranking/seo-skills)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more. by seranking *(241 ⭐)*
 - 🧩 🔷 **[Claude-code-ChatInWindows](https://github.com/LKbaba/Claude-code-ChatInWindows)** 🤖 R:🟡 M:🟢 — Full-featured GUI for Claude Code CLI in VS Code — Windows (no WSL) & macOS. Third-party API, MCP plugins, Skills, Hooks, real-time token tracking. Actively maintained. by LKbaba *(230 ⭐)*
 - 📄 🔷 **[statewright/statewright](https://github.com/statewright/statewright)** 🤖 R:🔴 M:🟢 — State machine guardrails for AI agents by statewright *(512 ⭐)*
 - ⌨️ 🔷 **[figma-use](https://github.com/dannote/figma-use)** 🤖 R:🟡 M:🟢 — Control Figma from the command line. Full read/write access for AI agents — create shapes, text, components, set styles, export images. 100+ commands. by dannote *(621 ⭐)*
@@ -680,6 +681,7 @@
 - 🔗 🔷 **[shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server)** ▶ Runs 🤖 R:🟢 M:🟢 — A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue & React Native by Jpisnice *(3.1k ⭐)*
 - ⌨️ 🔷 **[trice](https://github.com/rokath/trice)** 🧠 R:🟢 M:🟢 — 🟢 Super-fast, tiny C/C++ tracing with printf look-and-feel, even in interrupts ⚡, plus real-time PC logging 💻 by rokath *(1k ⭐)*
 - 📚 🔶 **[VibeVoice](https://github.com/microsoft/VibeVoice)** 🔧 R:🟢 M:🟢 — Open-Source Frontier Voice AI by microsoft *(58k ⭐)*
+- 🔗 🔷 **[x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper)** ▶ Runs 🤖 R:🟡 M:🟢 — X (Twitter) scraper API, MCP server and Claude skill. Search tweets and export followers. Not affiliated with X Corp. by Xquik-dev *(242 ⭐)*
 - 🔗 🔷 **[mcp-openapi-server](https://github.com/ivo-toby/mcp-openapi-server)** 🤖🖱️🧠 R:🟡 M:🟢 — MCP Server (Model Context Protocol) for turning OpenAPI specifications into a MCP Resource by ivo-toby *(302 ⭐)*
 - 📚 🔷 **[agent-systems-handbook](https://github.com/Prompthon-IO/agent-systems-handbook)** 🤖🧠 R:🟢 M:🟢 — A practical AI agents handbook covering agent systems, agentic workflows, LangGraph, MCP/A2A, context engineering, agent memory, evaluation, observability, and multi-agent architecture. Current trend focus: Gemini Interactions API and managed agents, emerging agent runtimes, and production AI workflow patterns. by Prompthon-IO *(311 ⭐)*
 - 📄 🔷 **[eze-is/web-access](https://github.com/eze-is/web-access)** ✓ Loads clean 🤖 R:🔴 M:🟢 — 给 Claude Code 装上完整联网能力的 skill：三层通道调度 + 浏览器 CDP + 并行分治 by eze-is *(9.6k ⭐)*
