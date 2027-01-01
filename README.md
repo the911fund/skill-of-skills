@@ -9,7 +9,7 @@
 
 **1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,700,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2027-01-01 09:25 UTC; the badges above are live)*
+*(counts as of 2027-01-01 12:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -842,7 +842,7 @@
 - 📚 🔶 **[run-llama/agentfs-claude](https://github.com/run-llama/agentfs-claude)** 🧠 R:🟡 M:🔴 — Run Claude Code/Codex within AgentFS, orchestrated by LlamaIndex Workflows by run-llama *(322 ⭐)*
 - ⌨️ 🔶 **[coding-tool](https://github.com/CooperJiang/coding-tool)** ▶ Runs 🧠 R:🟡 M:🔴 — claudecode|codex|gemini  cli增强工具。 by CooperJiang *(413 ⭐)*
 - 📚 🔶 **[agent-skills-discovery-rfc](https://github.com/cloudflare/agent-skills-discovery-rfc)** 🔧 R:🟢 M:🟠 — A mechanism for discovering Agent Skills using the .well-known URI path prefix as specified in RFC 8615 for discovering Agent Skills. by cloudflare *(423 ⭐)*
-- ⌨️ 🔶 **[Puzld.ai](https://github.com/MedChaouch/Puzld.ai)** ▶ Runs 🔧 R:🔴 M:✅ — Multi-LLM orchestration framework by MedChaouch *(269 ⭐)*
+- ⌨️ 🔶 **[Puzld.ai](https://github.com/MedChaouch/Puzld.ai)** ▶ Runs 🔧 R:🔴 M:🔴 — Multi-LLM orchestration framework by MedChaouch *(269 ⭐)*
 - 🔗 🔶 **[f2c-mcp](https://github.com/f2c-ai/f2c-mcp)** 🤖🔧 R:🟡 M:🔴 — F2C MCP Server by f2c-ai *(416 ⭐)*
 - ⌨️ 🔶 **[cc-cli](https://github.com/cjh-store/cc-cli)** ▶ Runs 🔧 R:🔴 M:✅ — claude code工具集合 by cjh-store *(320 ⭐)*
 - 🔗 🔶 **[mcp-code-graph](https://github.com/diffbot/mcp-code-graph)** ▶ Runs 🤖 R:🟡 M:🔴 — MCP Server for code graph analysis and visualization by CodeGPT by diffbot *(404 ⭐)*
@@ -1348,7 +1348,7 @@
 - 📚 🔷 **[DeadWaveWave/opencove](https://github.com/DeadWaveWave/opencove)** 🧠 R:🟡 M:🟢 — Your infinite canvas workspace for agents, tasks, knowledge, and research. An infinite canvas for Claude Code, Codex, terminals, tasks, and notes. by DeadWaveWave *(1.7k ⭐)*
 - 📚 🔷 **[flipped-aurora/gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin)** 🤖🖱️ R:🔴 M:🟢 — 🚀Vite+Vue3+Gin拥有AI辅助的基础开发平台，企业级业务AI+开发解决方案，内置mcp辅助服务，内置skills管理，支持TS和JS混用。它集成了JWT鉴权、权限管理、动态路由、显隐可控组件、分页封装、多点登录拦截、资源权限、上传下载、代码生成器、表单生成器和可配置的导入导出等开发必备功能。 by flipped-aurora *(25.2k ⭐)*
 - 🔄 🔷 **[SamurAIGPT/llm-wiki-agent](https://github.com/SamurAIGPT/llm-wiki-agent)** 🤖🧠 R:🟡 M:🟢 — A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and maintains a persistent interlinked wiki. Works with Claude Code, Codex, OpenCode, Gemini CLI. No API key needed. by SamurAIGPT *(3.8k ⭐)*
-- 📦 🔶 **[replica-skill](https://github.com/Jakeschincariol/replica-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT. by Jakeschincariol *(13.4k ⭐)*
+- 📦 🔶 **[replica-skill](https://github.com/Jakeschincariol/replica-skill)** ✓ Loads clean 🤖 R:🟡 M:🟠 — Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT. by Jakeschincariol *(13.4k ⭐)*
 - 📚 🔷 **[quiknode-labs/qn-guide-examples](https://github.com/quiknode-labs/qn-guide-examples)** 🤖 R:🟡 M:🟢 — A collection of example applications from QuickNode's Technical Guides by quiknode-labs *(276 ⭐)*
 - 📄 🔷 **[gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills)** 🤖🧠 R:🟡 M:🟢 — Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled styles. | 把任何 .pptx 模板"抄"成你的 PPT：gpt-image-2 仿版式、你换内容，另含 10 套精选风格。Claude Code / OpenClaw skill.  by JuneYaooo *(1.6k ⭐)*
 - 📚 🔷 **[sdk-generator](https://github.com/appwrite/sdk-generator)** 🤖🧠 R:🟢 M:🟢 — Generating SDKs for multiple programming languages and platforms ⚙️ by appwrite *(328 ⭐)*
