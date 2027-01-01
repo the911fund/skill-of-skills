@@ -7,9 +7,9 @@
 [![Ranking](https://img.shields.io/badge/ranked-quality--first-ff7a45)](https://skills.911fund.io/analytics)
 [![Verified working](https://img.shields.io/endpoint?url=https%3A%2F%2Fskills.911fund.io%2Fapi%2Fv1%2Fbadge%2Fverified-count)](https://skills.911fund.io/tools?verified=any)
 
-**1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,700,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
+**1,800+ skills** across 10 skill types · **530+** at the **Curated** tier (⭐ quality ≥120) · indexed repos total 24,800,000+ ⭐. Intake items awaiting classification are included in the skills total but excluded from the skill-type breakdown.
 
-*(counts as of 2027-01-01 12:25 UTC; the badges above are live)*
+*(counts as of 2027-01-01 15:25 UTC; the badges above are live)*
 
 ✅ **Verified working:** stars say a repo is popular; this says it works. Each skill, plugin and MCP server is installed at a pinned commit in a fresh Claude Managed Agents sandbox, and a deterministic harness records whether it runs or loads clean. [How it works](#verified-working)
 
@@ -76,11 +76,11 @@
 
 ## 🆕 Latest
 
-- 🔗 🔷 **[remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks)** ▶ Runs 🤖 R:🟡 M:🟢 — Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By Victor Kuznetsov. by wiltodelta *(7k ⭐)* — discovered Jan 1
+- 📚 🔷 **[Agents](https://github.com/GetStream/Agents)** 🤖🖱️🧠 R:🟡 M:🟢 — Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI. by GetStream *(8.3k ⭐)* — discovered Jan 1
+- 📚 🔶 **[react-bits](https://github.com/DavidHDev/react-bits)** 🔧 R:🟡 M:🟢 — The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. by DavidHDev *(56.1k ⭐)* — discovered Jan 1
 - 🔌 🔷 **[rust-anything](https://github.com/erkamyaman/rust-anything)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. by erkamyaman *(19k ⭐)* — discovered Jan 1
-- 📄 🔷 **[stickman-video-director](https://github.com/doorlessai/stickman-video-director)** ✓ Loads clean 🤖 R:🟡 M:🟢 — AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT). by doorlessai *(15.9k ⭐)* — discovered Jan 1
 - 📦 🔶 **[seed-skill](https://github.com/Jakeschincariol/seed-skill)** ✓ Loads clean 🤖 R:🟡 M:🟢 — 11 Claude skills that take your startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and a closer that books your investor calls. by Jakeschincariol *(544 ⭐)* — discovered Jan 1
-- 📦 ⭐ **[blender-skills](https://github.com/EL4CTEO/blender-skills)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA. by EL4CTEO *(8.7k ⭐)* — discovered Dec 30
+- 📄 🔷 **[stickman-video-director](https://github.com/doorlessai/stickman-video-director)** ✓ Loads clean 🤖 R:🟡 M:🟢 — AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT). by doorlessai *(15.9k ⭐)* — discovered Jan 1
 
 ---
 
@@ -117,6 +117,7 @@
 - 📚 ⭐ **[xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager)** ✓ Loads clean 🤖 R:🟡 M:🟢 — A lightweight desktop app to manage, sync, and organize AI agent skills across 15+ coding tools — Cursor, Claude Code, Codex, Copilot, and more. by xingkongliang *(8.4k ⭐)*
 - ⌨️ ⭐ **[jackwener/opencli](https://github.com/jackwener/OpenCLI)** ▶ Runs 🤖 R:🔴 M:🟢 — Make Any Website into CLI & Use your logged-in browser by AI agent.  by jackwener *(34k ⭐)*
 - 📦 ⭐ **[AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)** ✓ Loads clean 🤖🧠 R:🟡 M:🟢 — Universal SEO skill for Claude Code. 25 sub-skills + 18 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, backlinks, local SEO, maps intelligence, semantic clustering, e-commerce SEO, international SEO, Google APIs, and PDF/Excel reporting. Optional DataForSEO, Firecrawl, and Banana extensions. by AgriciDaniel *(37.4k ⭐)*
+- 📦 ⭐ **[blender-skills](https://github.com/EL4CTEO/blender-skills)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA. by EL4CTEO *(8.7k ⭐)*
 - 📦 ⭐ **[Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills)** ✓ Loads clean 🤖 R:🟢 M:🟢 — Academic Research Skills for Claude Code: research → write → review → revise → finalize by Imbad0202 *(62.3k ⭐)*
 - 📚 🔷 **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** ▶ Runs 🤖🧠 R:🟡 M:🟢 — DeepSeek Harness: Everything is a Plugin. by deepseek-ai *(303.4k ⭐)*
 - 📚 🔷 **[openai-python](https://github.com/openai/openai-python)** ✓ Loads clean 🔧 R:🟢 M:🟢 — The official Python library for the OpenAI API by openai *(32.5k ⭐)*
@@ -533,6 +534,7 @@
 - 📚 🔷 **[morphir](https://github.com/finos/morphir)** 🤖🧠 R:🟡 M:🟢 — A universal language for business and technology by finos *(223 ⭐)*
 - 🔗 ⭐ **[rails-mcp-server](https://github.com/maquina-app/rails-mcp-server)** 🔧 R:🟡 M:🟢 — A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large Language Models) to interact with Rails projects through the Model Context Protocol. by maquina-app *(574 ⭐)*
 - 🧩 🔷 **[codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim)** 🤖🧠 R:🟡 M:🟢 — ✨ AI Coding, Vim Style by olimorris *(7k ⭐)*
+- 🔗 🔷 **[remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks)** ▶ Runs 🤖 R:🟡 M:🟢 — Remove visible and invisible AI watermarks from images, video, audio, text, and SVG, and strip AI provenance metadata. CLI, Python library, MCP server, and agent skill for SynthID, C2PA, and more. By Victor Kuznetsov. by wiltodelta *(7k ⭐)*
 - 📦 🔷 **[swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills)** 🤖🧠 R:🟢 M:🟢 — Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks by dpearson2699 *(1.4k ⭐)*
 - 📚 🔷 **[haiku.rag](https://github.com/ggozad/haiku.rag)** 🤖 R:🟡 M:🟢 — Opinionated agentic RAG powered by LanceDB, Pydantic AI, and Docling by ggozad *(695 ⭐)*
 - 🔗 🔷 **[google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp)** 🤖 R:🟡 M:🟢 — Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace / G Suite MCP Server & CLI Tool by taylorwilsdon *(3.7k ⭐)*
@@ -719,7 +721,7 @@
 - 📚 🔷 **[a-evolve](https://github.com/A-EVO-Lab/a-evolve)** 🤖 R:🔴 M:🟢 — The official repository of "Position: Agentic Evolution is the Path to Evolving LLMs". by A-EVO-Lab *(888 ⭐)*
 - 📚 🔷 **[UnrealBridge](https://github.com/TornLux/UnrealBridge)** 🤖 R:🔴 M:🟢 — Typed control surface for Unreal Engine that lets AI agents introspect assets, author Blueprints/AnimBPs,   and edit levels — with reactive events and undoable writes. by TornLux *(322 ⭐)*
 - 📦 🔷 **[full-stack-skills](https://github.com/partme-ai/full-stack-skills)** 🤖 R:🟡 M:🟢 — 这是一个免费的全栈开发所需的技能市场，提供各种实用的 AI 技能集合，支持多种平台。 by partme-ai *(765 ⭐)*
-- 🔗 🔷 **[shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server)** ▶ Runs 🤖 R:🟢 M:🟢 — A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue & React Native by Jpisnice *(3.1k ⭐)*
+- 🔗 🔷 **[shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server)** ▶ Runs 🤖 R:🟢 M:✅ — A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue & React Native by Jpisnice *(3.1k ⭐)*
 - 🔗 🔷 **[x-twitter-scraper](https://github.com/Xquik-dev/x-twitter-scraper)** ▶ Runs 🤖 R:🟡 M:🟢 — X (Twitter) scraper API, MCP server and Claude skill. Search tweets and export followers. Not affiliated with X Corp. by Xquik-dev *(243 ⭐)*
 - 🔌 🔷 **[plugins-for-claude-natives](https://github.com/team-attention/plugins-for-claude-natives)** 🤖🧠 R:🔴 M:🟠 — Claude Code plugins for power users by team-attention *(835 ⭐)*
 - 📚 🔷 **[geo-mcp-servers](https://github.com/sparkgeo/geo-mcp-servers)** ✓ Loads clean 🤖 R:🟢 M:🟢 — A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observation work — geocoding, routing, PostGIS, STAC/imagery, QGIS/ArcGIS, weather, and the commercial location platforms. by sparkgeo *(285 ⭐)*
